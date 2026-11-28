@@ -2,7 +2,7 @@
   "format": "meme-site-studio/site@1",
   "name": "super intelligence satellites",
   "ticker": "SIS",
-  "template": "ut-hyperinu",
+  "template": "c49-sprotty",
   "domain": "sisafellites.lol",
   "ca": "TBA",
   "chain": "solana",
@@ -10,7 +10,7 @@
   "theme_preset": "",
   "theme_primary": "#9945ff",
   "theme_secondary": "#14f195",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -27,7 +27,7 @@
   ],
   "tagline": "",
   "about": "Superintelligence satellites start answering questions before you ask. Too late. They already know!!",
-  "x_url": "",
+  "x_url": "https://x.com/sisatellites_x",
   "tg_url": "",
   "ref_x_url": "",
   "socials": [],
@@ -59,7 +59,7 @@
   },
   "site_slug": "sis",
   "project_id": "pmx101it1fa4m8",
-  "exported_at": "2026-11-28T22:46:04.772Z",
+  "exported_at": "2026-11-28T22:53:28.557Z",
   "make_videos": false,
   "videos": []
 }
