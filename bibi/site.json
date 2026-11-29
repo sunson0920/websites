@@ -2,7 +2,7 @@
   "format": "meme-site-studio/site@1",
   "name": "Binance Bibi",
   "ticker": "BIBI",
-  "template": "c67-maya-samoyed",
+  "template": "c61-miao-lacquer",
   "domain": "bibimeme.site",
   "ca": "0xf57e0d59b90a91d54235a220290748c422732fa7",
   "chain": "bsc",
@@ -10,7 +10,7 @@
   "theme_preset": "",
   "theme_primary": "#9945ff",
   "theme_secondary": "#14f195",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -74,7 +74,7 @@
   },
   "site_slug": "bibi",
   "project_id": "pmx26vrg8h7aa8",
-  "exported_at": "2026-11-29T19:42:55.475Z",
+  "exported_at": "2026-11-29T19:50:47.407Z",
   "make_videos": false,
   "videos": []
 }
