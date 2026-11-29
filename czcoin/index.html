@@ -2949,16 +2949,15 @@ if(!window.__RM){var f=D.querySelector('.mani-figure');D.querySelector('.hero').
 (function(){
   document.querySelectorAll('.x-embeds .embed-card').forEach(function(card){
     var fb=card.querySelector('.embed-fallback');
-    var bq=card.querySelector('blockquote.twitter-tweet');
-    function showFb(){if(fb)fb.classList.add('on');if(bq)bq.style.display='none'}
     function hasEmbed(){return !!(card.querySelector('iframe')||card.querySelector('.twitter-tweet-rendered'))}
+    function hideFb(){if(fb)fb.classList.remove('on')}
+    function showFb(){if(!hasEmbed() && fb)fb.classList.add('on')}
     var tries=0;
     var iv=setInterval(function(){
       tries++;
-      if(hasEmbed()){clearInterval(iv);if(fb)fb.classList.remove('on');return}
-      if(tries>=10){clearInterval(iv);showFb()}
+      if(hasEmbed()){clearInterval(iv);hideFb();return}
+      if(tries>=20){clearInterval(iv);showFb()}
     },400);
-    setTimeout(function(){if(!hasEmbed())showFb()},4500);
   });
 })();
 
