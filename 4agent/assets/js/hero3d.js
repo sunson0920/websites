@@ -1,4 +1,4 @@
-/* Binance AI — 3D hero.
+/* Binance BIBI — 3D hero.
    The logo floats as a glossy 3D diamond (logo texture on a gold extruded body),
    gold coins and cut diamonds orbit it, layered gold dust drifts behind, and an
    additive glow stands in for bloom. Mouse = parallax, scroll = camera dolly.

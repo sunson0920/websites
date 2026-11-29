@@ -829,7 +829,7 @@ picture{display:contents}
   50%{filter:drop-shadow(0 16px 34px rgba(255,220,120,.65)) brightness(1.16)}
 }
 
-/* ── Binance AI refresh: gold #F0B90B on black, 3D backgrounds ── */
+/* ── Binance BIBI refresh: gold #F0B90B on black, 3D backgrounds ── */
 :root{--violet:#F0B90B;--magenta:#FCD535;--void:#000}
 .hero,.lore,.token,.buy{position:relative;isolation:isolate}
 .hero::before,.lore::before,.token::before,.buy::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-size:cover;background-position:center}
