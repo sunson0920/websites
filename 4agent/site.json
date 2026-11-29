@@ -1,13 +1,13 @@
 {
-  "name": "Binance Mascot",
+  "name": "Binance BIBI",
   "ticker": "BIBI",
   "chain": "BNB Chain",
-  "ca": "0xe9e6830e5123f92df2a534a73271c79b69bdd537",
+  "ca": "0xc81644a47150d45432c4783b7580498bbda74348",
   "links": {
     "x": "https://x.com/bibimemex",
-    "buy": "https://pancakeswap.finance/swap?chain=bsc&outputCurrency=0xe9e6830e5123f92df2a534a73271c79b69bdd537",
-    "chart": "https://dexscreener.com/bsc/0xe9e6830e5123f92df2a534a73271c79b69bdd537",
-    "explorer": "https://bscscan.com/token/0xe9e6830e5123f92df2a534a73271c79b69bdd537",
+    "buy": "https://pancakeswap.finance/swap?chain=bsc&outputCurrency=0xc81644a47150d45432c4783b7580498bbda74348",
+    "chart": "https://dexscreener.com/bsc/0xc81644a47150d45432c4783b7580498bbda74348",
+    "explorer": "https://bscscan.com/token/0xc81644a47150d45432c4783b7580498bbda74348",
     "telegram": ""
   },
   "theme": {

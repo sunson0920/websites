@@ -1,4 +1,4 @@
-/* Binance Mascot — premium layer: tilt + glare cards, staggered reveals, sparkle
+/* Binance BIBI — premium layer: tilt + glare cards, staggered reveals, sparkle
    field, gold confetti on copy/buy, count-up numbers. Event-driven only; motion
    is transform/opacity. Reduced motion: nothing moves, everything is shown. */
 (() => {
