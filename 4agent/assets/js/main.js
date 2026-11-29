@@ -1,10 +1,10 @@
-/* Binance BIBI — BIBI on BNB Chain.
+/* Binance Bibi — BIBI on BNB Chain.
    One rAF loop drives the field; everything else is event-driven. */
 (() => {
   'use strict';
 
   // BEP-20 contract. Posted on this page and on https://x.com/bibimemex.
-  const CONTRACT = '0xc81644a47150d45432c4783b7580498bbda74348';
+  const CONTRACT = '0xeaa121b22d2a5cf4065394718f734a9e2848f021';
   const LIVE_CA = /^0x[a-fA-F0-9]{40}$/.test(CONTRACT);
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const coarse = matchMedia('(pointer: coarse)').matches;
@@ -329,7 +329,7 @@
         const url = typeof item === 'string' ? '' : (item.url || '');
         const src = (file.startsWith('data:') || file.startsWith('/') || file.startsWith('http'))
           ? file : '/assets/img/community/' + file;
-        const alt = author ? `Binance BIBI art · ${author}` : 'Binance BIBI art';
+        const alt = author ? `Binance Bibi art · ${author}` : 'Binance Bibi art';
         const idx = lbItems.length;
         lbItems.push({ src, alt, author, url });
 
