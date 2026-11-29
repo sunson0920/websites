@@ -166,3 +166,16 @@ body{font-family:var(--body);letter-spacing:-.005em}
 .stats{border-color:rgba(240,185,11,.3)}
 .stat{background:linear-gradient(180deg,rgba(240,185,11,.1),rgba(0,0,0,.7))}
 .stat .v{color:var(--gold-3)}
+
+/* three X embeds: 1 col on mobile, 2 + centered 3rd on tablet, 3 across on desktop */
+@media (min-width:760px){
+  .embed-row{grid-template-columns:1fr 1fr}
+  .embed-row .embed-card:nth-child(3){grid-column:1 / -1;max-width:550px}
+}
+@media (min-width:1200px){
+  .quote-sec .wrap{max-width:max(var(--wrap),1320px)}
+  .embed-row{grid-template-columns:repeat(3,1fr);gap:20px}
+  .embed-row .embed-card:nth-child(3){grid-column:auto}
+  .embed-card{padding:22px 16px 18px}
+}
+.embed-card:nth-child(3)::before{animation-duration:11s}
