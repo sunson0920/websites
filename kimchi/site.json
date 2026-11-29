@@ -59,9 +59,9 @@
     "assets/char3.webp"
   ],
   "backgrounds": [
-    "assets/gpt-bg1.webp",
-    "assets/gpt-bg2.webp",
-    "assets/gpt-bg3.webp"
+    "assets/bg1.webp",
+    "assets/bg2.webp",
+    "assets/bg3.webp"
   ],
   "resolved": {
     "dex_name": "Pump.fun",
@@ -76,5 +76,6 @@
   "project_id": "pmx2bkwwbiqxc5",
   "exported_at": "2026-11-29T20:59:15.505Z",
   "make_videos": false,
-  "videos": []
+  "videos": [],
+  "image_source": "x:@kimchi1x"
 }
