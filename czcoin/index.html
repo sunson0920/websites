@@ -504,7 +504,7 @@ html.reduced-motion .mx3d-tilt{transform:none!important}
 /* ===== c09-manifesting ===== */
 
 /* ===== clone kit (shared lower sections; tokens set per site) ===== */
-:root{--bg1:url(assets/gpt-bg1.webp?v=ed45d9ae);--bg2:url(assets/gpt-bg2.webp?v=5b62338a);--bg3:url(assets/gpt-bg3.webp?v=2fbe8f13)}
+:root{--bg1:url(assets/gpt-bg1.webp?v=aa63cc29);--bg2:url(assets/gpt-bg2.webp?v=edda114f);--bg3:url(assets/gpt-bg3.webp?v=a32dd390)}
 html{scroll-behavior:smooth;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--fb);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
@@ -1271,6 +1271,22 @@ a .dexic,button .dexic{width:1.35em;height:1.35em;flex:none;display:inline-block
 html[data-theme-mode="preset"],html[data-theme-mode="custom"]{--acc:var(--theme-1);--acc2:var(--theme-2);--btnfg:var(--theme-ink);--gold:var(--theme-1);--gold-bright:var(--theme-2);--gold-deep:var(--theme-1)}
 
 
+
+/* X embeds: two posts, side by side on desktop, stacked on mobile */
+.x-embeds{position:relative;padding:80px 0 88px;z-index:2}
+.x-embeds .eyebrow{text-align:center}
+.x-embeds .sec-title{text-align:center;margin:0 0 36px}
+.embed-row{display:grid;grid-template-columns:1fr;gap:22px;margin:0 auto;align-items:start;max-width:1100px}
+@media (min-width:1000px){.embed-row{grid-template-columns:1fr 1fr}}
+.embed-card{margin:0 auto;max-width:550px;width:100%;padding:22px 16px 18px;border-radius:18px;border:1px solid color-mix(in srgb,var(--gold,#d4af37) 55%,transparent);background:rgba(0,0,0,.55);box-shadow:0 30px 70px -30px color-mix(in srgb,var(--gold,#d4af37) 50%,transparent)}
+.embed-in{max-width:550px;margin:0 auto;display:flex;justify-content:center;min-height:120px}
+.embed-in .twitter-tweet{margin:0 auto!important}
+.embed-cta{text-align:center;margin-top:14px}
+.embed-cta a{display:inline-flex;align-items:center;gap:8px}
+.embed-fallback{display:none;text-align:center;padding:22px 14px 8px;color:var(--mute,var(--mut,#9aa3c7))}
+.embed-fallback.on{display:block}
+.embed-fallback b{display:block;color:var(--ink,#fff);margin-bottom:8px}
+
 </style>
 <link rel="canonical" href="https://czcoin.site/">
 <meta property="og:url" content="https://czcoin.site/">
@@ -1290,8 +1306,8 @@ html[data-theme-mode="preset"],html[data-theme-mode="custom"]{--acc:var(--theme-
     <div class="wordmark-wrap">
       <h1 class="wordmark gold-grad" id="wm">CZCOIN</h1>
       <div class="hero-tagline"><span>BELIEVE&nbsp;IT.</span><span>LIVE&nbsp;IT.</span></div>
-      <div class="mani-figure"><img class="gchar" src="assets/char1.webp?v=3f3be9f4" alt="CZCOIN walking forward" width="290" height="290" fetchpriority="high"></div>
-      <div class="mani-reflection" aria-hidden="true"><img class="gchar" src="assets/char2.webp?v=190a1b83" alt=""></div>
+      <div class="mani-figure"><img class="gchar" src="assets/char1.webp?v=0f305676" alt="CZCOIN walking forward" width="290" height="290" fetchpriority="high"></div>
+      <div class="mani-reflection" aria-hidden="true"><img class="gchar" src="assets/char2.webp?v=bf73d853" alt=""></div>
     </div>
   </div>
   <div class="hero-scroll">Scroll</div>
@@ -1306,10 +1322,35 @@ html[data-theme-mode="preset"],html[data-theme-mode="custom"]{--acc:var(--theme-
         <p>CZ-coin ($CZ) is a community meme token inspired by the culture, catchphrases, and builder mindset that grew around one of the best-known names in crypto.</p>
         <div class="cta-row"><a class="btn-gold solid" data-buy href="https://pancakeswap.finance/" target="_blank" rel="noopener"><img class="dexic" src="assets/dex.png?v=866163d3" alt="PancakeSwap"> Buy $CZCOIN <span class="arrow">↗</span> <span class="dexon">on PancakeSwap</span></a><a class="btn-gold" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">Chart <span class="arrow">↗</span></a></div>
       </div>
-      <div class="about-card"><img class="gchar" src="assets/char3.webp?v=58dff444" alt="CZCOIN with a golden halo, arms open, receiving" loading="lazy"><i class="halo" aria-hidden="true"></i></div>
+      <div class="about-card"><img class="gchar" src="assets/char3.webp?v=fa430d2e" alt="CZCOIN with a golden halo, arms open, receiving" loading="lazy"><i class="halo" aria-hidden="true"></i></div>
     </div>
   </div>
 </section>
+
+<section class="x-embeds" id="xposts">
+  <div class="wrap">
+    <div class="eyebrow reveal rv">$CZCOIN</div>
+    <h2 class="sec-title gold-grad reveal rv">On The Ground</h2>
+    <div class="embed-row">
+      <div class="embed-card reveal rv">
+        <div class="embed-in">
+          <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true"><a href="https://twitter.com/0xBeyondLee/status/2126264467134763347">View post on X</a></blockquote>
+        </div>
+        <div class="embed-fallback"><b>@0xBeyondLee</b><p>View this post on X if the embed does not load.</p></div>
+        <div class="embed-cta"><a class="btn-gold" href="https://x.com/0xBeyondLee/status/2126264467134763347" target="_blank" rel="noopener">View on X <span class="arrow">↗</span></a></div>
+      </div>
+      <div class="embed-card reveal rv">
+        <div class="embed-in">
+          <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true"><a href="https://twitter.com/TCryptochicks/status/2126253672745033882">View post on X</a></blockquote>
+        </div>
+        <div class="embed-fallback"><b>@TCryptochicks</b><p>View this post on X if the embed does not load.</p></div>
+        <div class="embed-cta"><a class="btn-gold" href="https://x.com/TCryptochicks/status/2126253672745033882" target="_blank" rel="noopener">View on X <span class="arrow">↗</span></a></div>
+      </div>
+    </div>
+  </div>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</section>
+
 <section class="channels" id="community">
   <div class="wrap">
     <h2 class="channels-rule reveal rv" style="font-weight:400;font-size:12px">Frequency&nbsp;&nbsp;//&nbsp;&nbsp;CZCOIN</h2>
@@ -1354,7 +1395,7 @@ html[data-theme-mode="preset"],html[data-theme-mode="custom"]{--acc:var(--theme-
 
 <section id="memes" class="ck-sec ck-memes "><div class="ck-w">
 <p class="ck-kick rv">Section 03 // The Archive</p><h2 class="ck-h2 rv">Visions, Made Real</h2>
-<div class="ck-gal rv-stagger"><button class="ck-card" type="button" data-i="0"><img class="gimg" src="assets/meme1.webp?v=72fb981e" alt="CZCOIN meme 1" loading="lazy" width="480" height="480"><span>#01 manifest it</span></button><button class="ck-card" type="button" data-i="1"><img class="gimg" src="assets/meme2.webp?v=253d2bd2" alt="CZCOIN meme 2" loading="lazy" width="480" height="480"><span>#02 live it</span></button><button class="ck-card" type="button" data-i="2"><img class="gimg" src="assets/meme3.webp?v=85473342" alt="CZCOIN meme 3" loading="lazy" width="480" height="480"><span>#03 high frequency</span></button><button class="ck-card" type="button" data-i="3"><img class="gimg" src="assets/meme4.webp?v=906c71d7" alt="CZCOIN meme 4" loading="lazy" width="480" height="480"><span>#04 aligned</span></button><button class="ck-card" type="button" data-i="4"><img class="gimg" src="assets/meme5.webp?v=61336bfb" alt="CZCOIN meme 5" loading="lazy" width="480" height="480"><span>#05 the universe provides</span></button><button class="ck-card" type="button" data-i="5"><img class="gimg" src="assets/meme6.webp?v=9453798f" alt="CZCOIN meme 6" loading="lazy" width="480" height="480"><span>#06 believe</span></button><button class="ck-card" type="button" data-i="6"><img class="gimg" src="assets/meme7.webp?v=d45bd335" alt="CZCOIN meme 7" loading="lazy" width="480" height="480"><span>#07 multiply</span></button><button class="ck-card" type="button" data-i="7"><img class="gimg" src="assets/meme8.webp?v=83f2026b" alt="CZCOIN meme 8" loading="lazy" width="480" height="480"><span>#08 the other side</span></button></div></div></section>
+<div class="ck-gal rv-stagger"><button class="ck-card" type="button" data-i="0"><img class="gimg" src="assets/meme1.webp?v=1520c08f" alt="CZCOIN meme 1" loading="lazy" width="480" height="480"><span>#01 manifest it</span></button><button class="ck-card" type="button" data-i="1"><img class="gimg" src="assets/meme2.webp?v=37b12c99" alt="CZCOIN meme 2" loading="lazy" width="480" height="480"><span>#02 live it</span></button><button class="ck-card" type="button" data-i="2"><img class="gimg" src="assets/meme3.webp?v=523487bd" alt="CZCOIN meme 3" loading="lazy" width="480" height="480"><span>#03 high frequency</span></button><button class="ck-card" type="button" data-i="3"><img class="gimg" src="assets/meme4.webp?v=9fb533f0" alt="CZCOIN meme 4" loading="lazy" width="480" height="480"><span>#04 aligned</span></button><button class="ck-card" type="button" data-i="4"><img class="gimg" src="assets/meme5.webp?v=06b9e404" alt="CZCOIN meme 5" loading="lazy" width="480" height="480"><span>#05 the universe provides</span></button><button class="ck-card" type="button" data-i="5"><img class="gimg" src="assets/meme6.webp?v=51a7da21" alt="CZCOIN meme 6" loading="lazy" width="480" height="480"><span>#06 believe</span></button><button class="ck-card" type="button" data-i="6"><img class="gimg" src="assets/meme7.webp?v=d0c2169b" alt="CZCOIN meme 7" loading="lazy" width="480" height="480"><span>#07 multiply</span></button><button class="ck-card" type="button" data-i="7"><img class="gimg" src="assets/meme8.webp?v=e57a8218" alt="CZCOIN meme 8" loading="lazy" width="480" height="480"><span>#08 the other side</span></button></div></div></section>
 <section id="chart" class="ck-sec ck-chartsec "><div class="ck-w">
 <p class="ck-kick rv">Section 04 // The Chart</p><h2 class="ck-h2 rv">Watch It Manifest</h2>
 <div class="ck-chart rv"><iframe id="ckFrame" title="CZCOIN chart" loading="lazy" data-src="https://dexscreener.com/bsc?embed=1&amp;loadChartSettings=0&amp;trades=0&amp;tabs=0&amp;info=0&amp;chartLeftToolbar=0&amp;chartTheme=dark&amp;theme=dark&amp;chartStyle=1&amp;chartType=usd&amp;interval=15"></iframe><div class="ov" id="ckOv"><img src="assets/logo.webp?v=29c8164a" alt="" loading="lazy"><p>CHART ACTIVATES AT LAUNCH</p><a class="btn btn-ghost sm" href="https://dexscreener.com/bsc" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2v16h16v2H3zm4 11l4-4 3 3 5-6 1.5 1.3L14 16l-3-3-2.6 2.6z"/></svg> DexScreener</a></div></div></div></section>
@@ -2900,6 +2941,26 @@ if(!window.__RM){var f=D.querySelector('.mani-figure');D.querySelector('.hero').
 })();
 
 
+
+</script>
+<script>
+
+/* X embed fallback: show a link if widgets.js never hydrates a card */
+(function(){
+  document.querySelectorAll('.x-embeds .embed-card').forEach(function(card){
+    var fb=card.querySelector('.embed-fallback');
+    var bq=card.querySelector('blockquote.twitter-tweet');
+    function showFb(){if(fb)fb.classList.add('on');if(bq)bq.style.display='none'}
+    function hasEmbed(){return !!(card.querySelector('iframe')||card.querySelector('.twitter-tweet-rendered'))}
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(hasEmbed()){clearInterval(iv);if(fb)fb.classList.remove('on');return}
+      if(tries>=10){clearInterval(iv);showFb()}
+    },400);
+    setTimeout(function(){if(!hasEmbed())showFb()},4500);
+  });
+})();
 
 </script>
 </body>
