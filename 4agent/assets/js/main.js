@@ -1,4 +1,4 @@
-/* Binance BIBI — BIBI on BNB Chain.
+/* Binance Mascot — BIBI on BNB Chain.
    One rAF loop drives the field; everything else is event-driven. */
 (() => {
   'use strict';
@@ -329,7 +329,7 @@
         const url = typeof item === 'string' ? '' : (item.url || '');
         const src = (file.startsWith('data:') || file.startsWith('/') || file.startsWith('http'))
           ? file : '/assets/img/community/' + file;
-        const alt = author ? `Binance BIBI art · ${author}` : 'Binance BIBI art';
+        const alt = author ? `Binance Mascot art · ${author}` : 'Binance Mascot art';
         const idx = lbItems.length;
         lbItems.push({ src, alt, author, url });
 
