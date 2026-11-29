@@ -1,10 +1,10 @@
 {
   "format": "meme-site-studio/site@1",
   "name": "Binance Bibi",
-  "ticker": "Bibi",
+  "ticker": "BIBI",
   "template": "c67-maya-samoyed",
   "domain": "bibimeme.site",
-  "ca": "TBA",
+  "ca": "0xf57e0d59b90a91d54235a220290748c422732fa7",
   "chain": "bsc",
   "theme_mode": "original",
   "theme_preset": "",
@@ -26,8 +26,8 @@
     }
   ],
   "tagline": "",
-  "about": "Fan page for Binance Bibi, supporting $Bibi ",
-  "x_url": "https://x.com/bibimemebsc",
+  "about": "Fan page for Binance Bibi, supporting $BIBI",
+  "x_url": "https://x.com/bibimemebnb",
   "tg_url": "",
   "ref_x_url": "",
   "socials": [],
@@ -67,14 +67,14 @@
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://pancakeswap.finance/",
-    "chart_page": "https://dexscreener.com/bsc",
-    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xf57e0d59b90a91d54235a220290748c422732fa7",
+    "chart_page": "https://dexscreener.com/bsc/0xf57e0d59b90a91d54235a220290748c422732fa7",
+    "chart_embed": "https://dexscreener.com/bsc/0xf57e0d59b90a91d54235a220290748c422732fa7?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "BNB Chain"
   },
   "site_slug": "bibi",
   "project_id": "pmx26vrg8h7aa8",
-  "exported_at": "2026-11-29T18:48:33.865Z",
+  "exported_at": "2026-11-29T19:42:55.475Z",
   "make_videos": false,
   "videos": []
 }
