@@ -3,8 +3,8 @@
 (() => {
   'use strict';
 
-  // BEP-20 contract. Posted on this page and on https://x.com/bibionai.
-  const CONTRACT = '0xcomingsoon';
+  // BEP-20 contract. Posted on this page and on https://x.com/bibimemex.
+  const CONTRACT = '0xe9e6830e5123f92df2a534a73271c79b69bdd537';
   const LIVE_CA = /^0x[a-fA-F0-9]{40}$/.test(CONTRACT);
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const coarse = matchMedia('(pointer: coarse)').matches;

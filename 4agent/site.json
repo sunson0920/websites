@@ -2,12 +2,12 @@
   "name": "Binance Mascot",
   "ticker": "BIBI",
   "chain": "BNB Chain",
-  "ca": "0xcomingsoon",
+  "ca": "0xe9e6830e5123f92df2a534a73271c79b69bdd537",
   "links": {
-    "x": "https://x.com/bibionai",
-    "buy": "",
-    "chart": "",
-    "explorer": "",
+    "x": "https://x.com/bibimemex",
+    "buy": "https://pancakeswap.finance/swap?chain=bsc&outputCurrency=0xe9e6830e5123f92df2a534a73271c79b69bdd537",
+    "chart": "https://dexscreener.com/bsc/0xe9e6830e5123f92df2a534a73271c79b69bdd537",
+    "explorer": "https://bscscan.com/token/0xe9e6830e5123f92df2a534a73271c79b69bdd537",
     "telegram": ""
   },
   "theme": {
