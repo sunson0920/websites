@@ -184,3 +184,5 @@ body{font-family:var(--body);letter-spacing:-.005em}
 .cards > .card{min-width:0}
 .card .v,.card .s{overflow-wrap:anywhere;word-break:break-word}
 #ca-text,.foot-ca{overflow-wrap:anywhere;word-break:break-all}
+.steps > .step{min-width:0}
+.step p,.chain-note,.ca-warn{overflow-wrap:anywhere}
