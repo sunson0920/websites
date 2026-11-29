@@ -179,3 +179,8 @@ body{font-family:var(--body);letter-spacing:-.005em}
   .embed-card{padding:22px 16px 18px}
 }
 .embed-card:nth-child(3)::before{animation-duration:11s}
+
+/* the live 42-char CA must wrap inside its card instead of widening the grid */
+.cards > .card{min-width:0}
+.card .v,.card .s{overflow-wrap:anywhere;word-break:break-word}
+#ca-text,.foot-ca{overflow-wrap:anywhere;word-break:break-all}
