@@ -59,9 +59,16 @@
     "assets/char3.webp"
   ],
   "backgrounds": [
-    "assets/gpt-bg1.webp",
-    "assets/gpt-bg2.webp",
-    "assets/gpt-bg3.webp"
+    "assets/bg-hero.webp",
+    "assets/bg-omen.webp",
+    "assets/bg-coin.webp",
+    "assets/bg-walk.webp",
+    "assets/bg-family.webp",
+    "assets/bg-laws.webp",
+    "assets/bg-number.webp",
+    "assets/bg-album.webp",
+    "assets/bg-ritual.webp",
+    "assets/bg-yours.webp"
   ],
   "resolved": {
     "dex_name": "Pump.fun",
@@ -76,5 +83,6 @@
   "project_id": "pmx2bkwwbiqxc5",
   "exported_at": "2026-11-29T23:10:50.016Z",
   "make_videos": false,
-  "videos": []
+  "videos": [],
+  "image_source": "x:@kimchi1x"
 }
