@@ -10,7 +10,7 @@
   "theme_preset": "",
   "theme_primary": "#9945ff",
   "theme_secondary": "#14f195",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -27,7 +27,7 @@
   ],
   "tagline": "",
   "about": "",
-  "x_url": "",
+  "x_url": "https://x.com/kimchimemesol",
   "tg_url": "",
   "ref_x_url": "",
   "socials": [],
@@ -59,7 +59,7 @@
   },
   "site_slug": "kimchi",
   "project_id": "pmx2bkwwbiqxc5",
-  "exported_at": "2026-11-29T20:56:51.236Z",
+  "exported_at": "2026-11-29T20:59:15.505Z",
   "make_videos": false,
   "videos": []
 }
