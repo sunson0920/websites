@@ -4,7 +4,7 @@
   "ticker": "MEME",
   "template": "c51-flora-floor",
   "domain": "memecoinbnb.lol",
-  "ca": "TBA",
+  "ca": "0xd07d42c77fcf705ef366f9c1b275ba0ef9747777",
   "chain": "bsc",
   "theme_mode": "preset",
   "theme_preset": "bnb-gold",
@@ -67,14 +67,14 @@
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://pancakeswap.finance/",
-    "chart_page": "https://dexscreener.com/bsc",
-    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xd07d42c77fcf705ef366f9c1b275ba0ef9747777",
+    "chart_page": "https://dexscreener.com/bsc/0xd07d42c77fcf705ef366f9c1b275ba0ef9747777",
+    "chart_embed": "https://dexscreener.com/bsc/0xd07d42c77fcf705ef366f9c1b275ba0ef9747777?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "BNB Chain"
   },
   "site_slug": "meme",
   "project_id": "pmx2ysra70d0ht",
-  "exported_at": "2026-11-30T07:48:38.180Z",
+  "exported_at": "2026-11-30T08:01:38.590Z",
   "make_videos": false,
   "videos": []
 }
