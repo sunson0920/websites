@@ -6,11 +6,11 @@
   "domain": "memecoinbnb.lol",
   "ca": "TBA",
   "chain": "bsc",
-  "theme_mode": "original",
-  "theme_preset": "",
-  "theme_primary": "#9945ff",
-  "theme_secondary": "#14f195",
-  "domain_status": "not_connected",
+  "theme_mode": "preset",
+  "theme_preset": "bnb-gold",
+  "theme_primary": "#f0b90b",
+  "theme_secondary": "#f8d12f",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -27,7 +27,7 @@
   ],
   "tagline": "",
   "about": "THE Memecoin.\nOne Coin. Four Chains. Endless Rewards",
-  "x_url": "",
+  "x_url": "https://x.com/memecoinbnb_x",
   "tg_url": "",
   "ref_x_url": "",
   "socials": [],
@@ -59,7 +59,7 @@
   },
   "site_slug": "meme",
   "project_id": "pmx2ysra70d0ht",
-  "exported_at": "2026-11-30T07:46:48.395Z",
+  "exported_at": "2026-11-30T07:48:38.180Z",
   "make_videos": false,
   "videos": []
 }
