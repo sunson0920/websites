@@ -7467,7 +7467,7 @@
     },
     62077: (e) => {
       "use strict";
-      e.exports = "/app/static/logo.png";
+      e.exports = "/app/static/logo.png?v=6c2d7860";
     },
     62160: (e, t, s) => {
       "use strict";
