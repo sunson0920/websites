@@ -270,3 +270,77 @@ marquee {
     width: 5vw;
   }
 }
+
+/* X post embed */
+.xposts {
+  padding: 6vw 4vw 8vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.xposts h2 {
+  font-family: "Luckiest Guy", Brocil, sans-serif;
+  font-size: 4vw;
+  color: #000;
+  text-align: center;
+  margin: 0 0 3vw;
+  letter-spacing: 0.04em;
+}
+
+.xp-card {
+  width: min(550px, 92vw);
+  min-width: 0;
+  position: relative;
+  background: #fff;
+  border: 0.25vw solid #000;
+  border-radius: 3vw;
+  box-shadow: 0 0.6vw 0 0 #000;
+  padding: 2vw 1.6vw 1.4vw;
+}
+
+.xp-card .twitter-tweet {
+  margin: 0 auto !important;
+  max-width: 100% !important;
+}
+
+.xp-card iframe {
+  max-width: 100% !important;
+}
+
+.xp-link {
+  display: block;
+  margin-top: 1.2vw;
+  text-align: center;
+  font-size: 1.6vw;
+  color: #000;
+  overflow-wrap: anywhere;
+}
+
+.xp-link:hover {
+  color: #c00;
+}
+
+@media screen and (max-width: 760px) {
+  .xposts {
+    padding: 10vw 4vw 12vw;
+  }
+
+  .xposts h2 {
+    font-size: 7vw;
+    margin-bottom: 6vw;
+  }
+
+  .xp-card {
+    border: 1px solid #000;
+    border-radius: 5vw;
+    box-shadow: 0 3px 0 0 #000;
+    padding: 4vw 3vw 3vw;
+  }
+
+  .xp-link {
+    font-size: 3.6vw;
+    margin-top: 3vw;
+  }
+}
