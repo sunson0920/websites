@@ -4,13 +4,13 @@
   "ticker": "DOG",
   "template": "c17-raresaiga",
   "domain": "dogcoinsol.lol",
-  "ca": "TBA",
+  "ca": "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
   "chain": "solana",
   "theme_mode": "preset",
   "theme_preset": "solana",
   "theme_primary": "#9945ff",
   "theme_secondary": "#14f195",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -27,7 +27,7 @@
   ],
   "tagline": "",
   "about": "$DOG — just a frog-faced dog on a coin, floating through space. 🪙\n",
-  "x_url": "",
+  "x_url": "https://x.com/dogcoinosol",
   "tg_url": "",
   "ref_x_url": "https://x.com/FolkPepe200/status/2127475290045620236",
   "socials": [],
@@ -74,14 +74,14 @@
     "dex_name": "Pump.fun",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://pump.fun/",
-    "chart_page": "https://dexscreener.com/solana",
-    "chart_embed": "https://dexscreener.com/solana?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://pump.fun/coin/5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+    "chart_page": "https://dexscreener.com/solana/5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+    "chart_embed": "https://dexscreener.com/solana/5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "Solana"
   },
   "site_slug": "dog",
   "project_id": "pmx3myw0s86ufb",
-  "exported_at": "2026-11-30T19:03:25.403Z",
+  "exported_at": "2026-11-30T19:27:38.120Z",
   "make_videos": false,
   "videos": []
 }
