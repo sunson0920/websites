@@ -2,7 +2,7 @@
   "format": "meme-site-studio/site@1",
   "name": "memecoin",
   "ticker": "MEME",
-  "template": "c51-flora-floor",
+  "template": "c20-chootherescue",
   "domain": "memecoinbnb.lol",
   "ca": "0xd07d42c77fcf705ef366f9c1b275ba0ef9747777",
   "chain": "bsc",
@@ -80,7 +80,7 @@
   },
   "site_slug": "meme",
   "project_id": "pmx2ysra70d0ht",
-  "exported_at": "2026-11-30T08:01:38.590Z",
+  "exported_at": "2026-11-30T08:14:14.163Z",
   "make_videos": false,
   "videos": []
 }
