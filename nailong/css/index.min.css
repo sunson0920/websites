@@ -2084,3 +2084,9 @@ button {
     padding-bottom: 15.625rem;
   }
 }
+
+/* CA wrap: prevent horizontal scroll on long contract addresses */
+.tokenomics__ca{max-width:100%;width:100%;box-sizing:border-box;flex-wrap:wrap}
+.tokenomics__ca-body{max-width:calc(100% - 4.375rem);min-width:0;flex:1 1 auto;box-sizing:border-box}
+.tokenomics__ca-body span,#tokenValue{display:block;overflow-wrap:anywhere;word-break:break-all;white-space:normal;max-width:100%;min-width:0;line-height:1.25}
+.wrapper,.page{overflow-x:clip}
