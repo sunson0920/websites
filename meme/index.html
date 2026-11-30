@@ -506,7 +506,7 @@ html.reduced-motion .mx3d-tilt{transform:none!important}
 /* ===== c20-chootherescue ===== */
 
 /* ===== clone kit (shared lower sections; tokens set per site) ===== */
-:root{--bg1:url(assets/gpt-bg1.webp?v=7e2f7de5);--bg2:url(assets/gpt-bg2.webp?v=d543884b);--bg3:url(assets/gpt-bg3.webp?v=2d9d61c7)}
+:root{--bg1:url(assets/gpt-bg1.webp?v=7e2f7de5);--bg2:url(assets/gpt-bg2.webp?v=d543884b);--bg3:url(assets/gpt-bg3.webp?v=2d9d61c7);--bg4:url(assets/gpt-bg4.webp?v=b7bbbb83);--bg5:url(assets/gpt-bg5.webp?v=a3bf8e2e);--bg6:url(assets/gpt-bg6.webp?v=c19b9e87);--bg7:url(assets/gpt-bg7.webp?v=78fe27d4);--bg8:url(assets/gpt-bg8.webp?v=5c0b4b88);--bg9:url(assets/gpt-bg9.webp?v=f463b0ac);--bg10:url(assets/gpt-bg10.webp?v=b49a539f);--bg11:url(assets/gpt-bg11.webp?v=02ac10a4);--bg12:url(assets/gpt-bg12.webp?v=502ea741)}
 html{scroll-behavior:smooth;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--fb);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
@@ -744,6 +744,72 @@ html[data-theme-mode="preset"],html[data-theme-mode="custom"]{--acc:var(--theme-
 </style>
 <link rel="canonical" href="https://memecoinbnb.lol/">
 <meta property="og:url" content="https://memecoinbnb.lol/">
+
+<style id="meme-bg-fix">
+/* Show campaign photos on every band. The c20 hero bg was hidden on mobile
+   and only 3 spots used --bg1/2/3 at mid opacity. */
+.c-hbg{
+  display:block !important;
+  opacity:.88 !important;
+  mix-blend-mode:normal !important;
+  background:var(--bg1) center 60%/cover;
+}
+.c-hbg::after{
+  content:"";
+  position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42) 70%,rgba(0,0,0,.55));
+}
+@media(max-width:860px){
+  .c-hbg{display:block !important;opacity:.9 !important;}
+  .hero.c-hero{background:#000;}
+}
+.c-big::before{opacity:.85 !important;}
+.bg-slot{
+  position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-size:cover;background-position:center;
+  opacity:1 !important;mix-blend-mode:normal !important;
+}
+.bg-slot.wash-light::after,
+.bg-slot.wash-dark::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+}
+.bg-slot.wash-light::after{
+  background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,.58));
+}
+.bg-slot.wash-dark::after{
+  background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,.5));
+}
+.slot-two{background-image:var(--bg2)}
+.slot-four{background-image:var(--bg4)}
+.slot-five{background-image:var(--bg5)}
+.slot-six{background-image:var(--bg6)}
+.slot-seven{background-image:var(--bg7)}
+.slot-eight{background-image:var(--bg8)}
+.slot-nine{background-image:var(--bg9)}
+.slot-ten{background-image:var(--bg10)}
+.slot-eleven{background-image:var(--bg11)}
+.slot-twelve{background-image:var(--bg12)}
+/* Full-bleed photos on the narrow #burn wrapper */
+section#burn.c-w{max-width:none;position:relative;overflow:hidden;padding:40px 0;}
+section#burn.c-w > *:not(.bg-slot){max-width:1216px;margin-left:auto;margin-right:auto;padding-left:16px;padding-right:16px;position:relative;z-index:1;}
+#story,#data,.c-press,.ck-sec,.c-cta,footer.c-foot{position:relative;overflow:hidden;}
+#story > .stick, #data > *, .c-press > *, .ck-sec > *:not(.bg-slot), .c-cta > *:not(.bg-slot), footer.c-foot > *:not(.bg-slot){position:relative;z-index:1;}
+.ck-sec{background:transparent;}
+.c-cta{background:transparent;}
+.c-story p i{color:rgba(255,255,255,.28)}
+.c-story p i.on{color:#fff}
+.ck-w,.c-pbox{position:relative;z-index:2}
+</style>
+<style id="xposts-css">
+.xposts{position:relative;padding:clamp(80px,11vw,140px) 0;overflow:hidden}
+.xp-count{margin:0 0 36px;font:800 12px "Anek Kannada",sans-serif;font-stretch:75%;letter-spacing:.18em;text-transform:uppercase;color:#000}
+.xp-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;align-items:start;max-width:560px;width:100%;margin:0 auto}
+.xp-card{min-width:0;max-width:100%;position:relative;padding:16px 12px 14px;border-radius:16px;background:rgba(255,255,255,.86);border:3px solid #000;box-shadow:8px 8px 0 #000;overflow:hidden}
+.xp-card .twitter-tweet,.xp-card .twitter-tweet-rendered,.xp-card iframe,.xp-card twitter-widget{margin:0 auto!important;max-width:100%!important;min-width:0!important;width:100%!important}
+.xp-link{display:block;margin-top:12px;text-align:center;font:800 12px "Anek Kannada",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#000;overflow-wrap:anywhere}
+.xp-link:hover{color:#111}
+@media(max-width:760px){.xposts{padding:80px 0}.xp-grid{max-width:100%}}
+</style>
 </head>
 <body class="a-c20-chootherescue" data-ca="0xd07d42c77fcf705ef366f9c1b275ba0ef9747777" class="" data-mx-gl="coins@mascot" data-mx-gl-tone="light" data-mx-3d="cards mascot rise">
 
@@ -754,22 +820,22 @@ html[data-theme-mode="preset"],html[data-theme-mode="custom"]{--acc:var(--theme-
 <div class="c-dog"><img class="gchar" src="assets/char1.webp?v=2be32e6c" alt="memecoin"></div>
 <div class="c-hl"><h1 class="cd"><small>memecoin</small>The most<br>memed</h1><div class="c-soc nav-soc"><a data-s href="https://x.com/memecoinbnb_x" aria-label="X / Twitter"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a data-s href="" aria-label="Telegram"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a><a data-s href="https://dexscreener.com/bsc/0xd07d42c77fcf705ef366f9c1b275ba0ef9747777" aria-label="Dexscreener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2v16h16v2H3zm4 11l4-4 3 3 5-6 1.5 1.3L14 16l-3-3-2.6 2.6z"/></svg></a></div></div>
 <div class="c-hr"><p class="cd">Coin<br>alive</p><a class="btn c-wb" data-buy href="https://pancakeswap.finance/swap?chain=bsc&amp;inputCurrency=BNB&amp;outputCurrency=0xd07d42c77fcf705ef366f9c1b275ba0ef9747777" target="_blank" rel="noopener"><img class="dexic" src="assets/dex.png?v=866163d3" alt="PancakeSwap"> Buy $MEME <span class="dexon">on PancakeSwap</span></a></div></section>
-<div id="story" class="c-story"><div class="stick"><div class="c-fly" style="left:8%;top:12%" data-k="0"><img class="gchar" src="assets/char2.webp?v=c7f28cd2" alt="" loading="lazy"></div><div class="c-fly" style="left:78%;top:8%" data-k="1"><b class="c-flyt cd">GM PACK</b></div><div class="c-fly" style="left:6%;top:64%" data-k="2"><b class="c-flyt cd">$MEME</b></div><div class="c-fly" style="left:80%;top:62%" data-k="3"><img class="gchar" src="assets/char3.webp?v=c57d075a" alt="" loading="lazy"></div><p class="cd"><i>Born</i> <i>on</i> <i>BNB Chain,</i> <i>memed</i> <i>by</i> <i>the</i> <i>timeline.</i> <i>Nobody</i> <i>saw</i> <i>it</i> <i>coming.</i> <i>Now</i> <i>$MEME</i> <i>is</i> <i>the</i> <i>pack</i> <i>and</i> <i>the</i> <i>pack</i> <i>keeps</i> <i>growing.</i> </p></div></div>
-<section class="c-w" id="burn"><div class="c-burn rv"><div class="c-burnL"><h2 class="cd">Hold $MEME.<br><span class="c-brush">Feed the pack.</span></h2><p>THE Memecoin.
+<div id="story" class="c-story"><div class="bg-slot slot-four wash-dark" data-bg="4" aria-hidden="true"></div><div class="stick"><div class="c-fly" style="left:8%;top:12%" data-k="0"><img class="gchar" src="assets/char2.webp?v=c7f28cd2" alt="" loading="lazy"></div><div class="c-fly" style="left:78%;top:8%" data-k="1"><b class="c-flyt cd">GM PACK</b></div><div class="c-fly" style="left:6%;top:64%" data-k="2"><b class="c-flyt cd">$MEME</b></div><div class="c-fly" style="left:80%;top:62%" data-k="3"><img class="gchar" src="assets/char3.webp?v=c57d075a" alt="" loading="lazy"></div><p class="cd"><i>Born</i> <i>on</i> <i>BNB Chain,</i> <i>memed</i> <i>by</i> <i>the</i> <i>timeline.</i> <i>Nobody</i> <i>saw</i> <i>it</i> <i>coming.</i> <i>Now</i> <i>$MEME</i> <i>is</i> <i>the</i> <i>pack</i> <i>and</i> <i>the</i> <i>pack</i> <i>keeps</i> <i>growing.</i> </p></div></div>
+<section class="c-w" id="burn"><div class="bg-slot slot-two wash-dark" data-bg="2" aria-hidden="true"></div><div class="c-burn rv"><div class="c-burnL"><h2 class="cd">Hold $MEME.<br><span class="c-brush">Feed the pack.</span></h2><p>THE Memecoin.
 One Coin. Four Chains. Endless Rewards</p></div><div class="c-burnR"><b class="cd">1B</b><span>$MEME total supply</span></div></div>
 <div class="c-steps"><div class="c-step rv"><em class="cd">01</em><h3 class="cd">Get $MEME</h3><p>Grab a wallet on BNB Chain and swap in. Ten seconds, no papers.</p></div><div class="c-step rv"><em class="cd">02</em><h3 class="cd">Hold the leash</h3><p>Tax 0/0. Liquidity Burned. Diamond paws only.</p></div><div class="c-step rv"><em class="cd">03</em><h3 class="cd">Grow the pack</h3><p>Every meme posted brings another one home. The more we share, the louder it gets.</p></div></div>
 <div class="c-stack" id="stack"><div><div class="c-vid rv"><img class="gimg" src="assets/meme1.webp?v=810330d3" alt="" loading="lazy"></div><h2 class="cd">memecoin's stack</h2><p class="lead">The most memeable memecoin on BNB Chain. The future of memes looks like the past: one ticker, one face, one community that refuses to quit.</p></div>
 <div><div class="c-cards"><div class="rv"><b class="cd">Ticker</b><span>$MEME</span></div><div class="rv"><b class="cd">Chain</b><span>BNB Chain</span></div><div class="rv"><b class="cd">Supply</b><span>1B</span></div><div class="rv"><b class="cd">Contract</b><span class="ca-text" data-copy style="cursor:pointer">0xd07d42c77fcf705ef366f9c1b275ba0ef9747777</span></div></div><a class="btn c-yb" data-buy href="https://pancakeswap.finance/swap?chain=bsc&amp;inputCurrency=BNB&amp;outputCurrency=0xd07d42c77fcf705ef366f9c1b275ba0ef9747777" target="_blank" rel="noopener"><img class="dexic" src="assets/dex.png?v=866163d3" alt="PancakeSwap"> Buy $MEME <span class="dexon">on PancakeSwap</span></a></div></div></section>
-<section id="data" class="c-mos">
+<section id="data" class="c-mos"><div class="bg-slot slot-five " data-bg="5" aria-hidden="true"></div>
 <div class="rv"><img class="gchar" src="assets/char4.webp?v=3b6808f7" alt="" loading="lazy"></div><div class="t-h rv"><h2 class="cd">Nobody wanted this coin. <span class="c-sw">We did.</span></h2></div><div class="t-k rv"><b class="cd">$MEME</b><span class="t-spin" aria-hidden="true">★ ONE TICKER ★ ONE PACK ★ ONE FACE </span></div><div class="t-y rv"><b class="cd">1B</b><span>Total supply</span></div><div class="t-l rv"><b class="cd">Burned</b><span>Liquidity</span></div>
 <div class="t-c rv"></div><div class="rv"><img class="gimg" src="assets/meme2.webp?v=97c61015" alt="" loading="lazy"></div><div class="t-t rv">Launched on BNB Chain with zero friends and a single meme. Then the timeline found it, the raids started and the pack showed up. We knew we couldn't leave it behind.</div><div class="t-y rv"><b class="cd">0/0</b><span>Tax</span></div><div class="t-paw rv" aria-hidden="true"><i>🐾</i><i>🐾</i><i>🐾</i></div>
 <div class="t-c rv"></div><div class="t-k t-k2 rv"><b class="cd">WE DID.</b></div><a class="t-p rv" href="https://x.com/memecoinbnb_x" target="_blank" rel="noopener" data-s><small>Follow memecoin</small><b class="cd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> on X</b></a><div class="t-w rv"><img class="gimg" src="assets/meme3.webp?v=2dc4e494" alt="" loading="lazy"></div><div class="t-c rv"></div></section>
-<section class="c-press"><div class="c-pbox rv"><div class="c-ph"><h2 class="cd">As seen on <span>the timeline</span></h2><p>"Started as a joke. Now the whole timeline is wearing the ticker." The pack keeps the receipts.</p></div><div class="c-pq"><b class="cd">"$MEME is the most memed coin on BNB Chain this week."</b><small>— probably your group chat</small></div><a class="c-pc" href="https://x.com/memecoinbnb_x" target="_blank" rel="noopener" data-s><small>Read the thread</small><b class="cd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Follow on X →</b></a><a class="c-pc y" href="" target="_blank" rel="noopener" data-s><small>Join the pack</small><b class="cd">Telegram →</b></a></div></section>
+<section class="c-press"><div class="bg-slot slot-six wash-dark" data-bg="6" aria-hidden="true"></div><div class="c-pbox rv"><div class="c-ph"><h2 class="cd">As seen on <span>the timeline</span></h2><p>"Started as a joke. Now the whole timeline is wearing the ticker." The pack keeps the receipts.</p></div><div class="c-pq"><b class="cd">"$MEME is the most memed coin on BNB Chain this week."</b><small>— probably your group chat</small></div><a class="c-pc" href="https://x.com/memecoinbnb_x" target="_blank" rel="noopener" data-s><small>Read the thread</small><b class="cd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Follow on X →</b></a><a class="c-pc y" href="" target="_blank" rel="noopener" data-s><small>Join the pack</small><b class="cd">Telegram →</b></a></div></section>
 
-<section id="memes" class="ck-sec ck-memes "><div class="ck-w">
+<section id="memes" class="ck-sec ck-memes "><div class="bg-slot slot-seven wash-light" data-bg="7" aria-hidden="true"></div><div class="ck-w">
 <p class="ck-kick rv">As seen on the timeline</p><h2 class="ck-h2 rv">The <em>meme</em> files</h2>
 <div class="ck-gal rv-stagger"><button class="ck-card" type="button" data-i="0"><img class="gimg" src="assets/meme4.webp?v=37f02b70" alt="memecoin meme 1" loading="lazy" width="480" height="480"><span>#01 the most memed</span></button><button class="ck-card" type="button" data-i="1"><img class="gimg" src="assets/meme5.webp?v=fb9ee164" alt="memecoin meme 2" loading="lazy" width="480" height="480"><span>#02 nobody wanted it</span></button><button class="ck-card" type="button" data-i="2"><img class="gimg" src="assets/meme6.webp?v=f68c5760" alt="memecoin meme 3" loading="lazy" width="480" height="480"><span>#03 we did</span></button><button class="ck-card" type="button" data-i="3"><img class="gimg" src="assets/meme7.webp?v=b6a45be4" alt="memecoin meme 4" loading="lazy" width="480" height="480"><span>#04 good boy</span></button><button class="ck-card" type="button" data-i="4"><img class="gimg" src="assets/meme8.webp?v=977692d1" alt="memecoin meme 5" loading="lazy" width="480" height="480"><span>#05 send it</span></button><button class="ck-card" type="button" data-i="5"><img class="gimg" src="assets/meme9.webp?v=c9757e42" alt="memecoin meme 6" loading="lazy" width="480" height="480"><span>#06 hold the leash</span></button><button class="ck-card" type="button" data-i="6"><img class="gimg" src="assets/meme10.webp?v=200315b3" alt="memecoin meme 7" loading="lazy" width="480" height="480"><span>#07 pack mode</span></button><button class="ck-card" type="button" data-i="7"><img class="gimg" src="assets/meme11.webp?v=f2c02591" alt="memecoin meme 8" loading="lazy" width="480" height="480"><span>#08 $MEME szn</span></button></div></div></section>
-<section id="buy" class="ck-sec ck-how "><div class="ck-w">
+<section id="buy" class="ck-sec ck-how "><div class="bg-slot slot-eight wash-light" data-bg="8" aria-hidden="true"></div><div class="ck-w">
 <p class="ck-kick rv">Join the pack</p><h2 class="ck-h2 rv">How to buy <em>$MEME</em></h2>
 <ol class="ck-steps rv-stagger">
 <li class="ck-step"><span class="n">01</span><h3>Get a wallet</h3><p>Install MetaMask or any BNB Chain wallet. Keep your seed phrase offline.</p></li>
@@ -777,15 +843,17 @@ One Coin. Four Chains. Endless Rewards</p></div><div class="c-burnR"><b class="c
 <li class="ck-step"><span class="n">03</span><h3>Copy the CA</h3><p>Use only the official contract address posted here.</p><button class="copy-btn" type="button" data-copy><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 00-2 2v14h2V3h12zm3 4H8a2 2 0 00-2 2v14a2 2 0 002 2h11a2 2 0 002-2V7a2 2 0 00-2-2zm0 16H8V7h11z"/></svg> Copy CA</button></li>
 <li class="ck-step"><span class="n">04</span><h3>Swap on PancakeSwap</h3><p>Paste the CA, pick an amount, confirm. Welcome in.</p><a class="btn btn-main sm" data-buy href="https://pancakeswap.finance/swap?chain=bsc&amp;inputCurrency=BNB&amp;outputCurrency=0xd07d42c77fcf705ef366f9c1b275ba0ef9747777" target="_blank" rel="noopener"><img class="dexic" src="assets/dex.png?v=866163d3" alt="PancakeSwap"> Buy $MEME <span class="dexon">on PancakeSwap</span></a></li>
 </ol></div></section>
-<section id="chart" class="ck-sec ck-chartsec "><div class="ck-w">
+<section id="chart" class="ck-sec ck-chartsec "><div class="bg-slot slot-ten wash-light" data-bg="10" aria-hidden="true"></div><div class="ck-w">
 <p class="ck-kick rv">The data</p><h2 class="ck-h2 rv">Live <em>chart</em></h2>
 <div class="ck-chart rv"><iframe id="ckFrame" title="memecoin chart" loading="lazy" data-src="https://dexscreener.com/bsc/0xd07d42c77fcf705ef366f9c1b275ba0ef9747777?embed=1&amp;loadChartSettings=0&amp;trades=0&amp;tabs=0&amp;info=0&amp;chartLeftToolbar=0&amp;chartTheme=dark&amp;theme=dark&amp;chartStyle=1&amp;chartType=usd&amp;interval=15"></iframe><div class="ov" id="ckOv"><img src="assets/logo.png?v=311231aa" alt="" loading="lazy"><p>CHART ACTIVATES AT LAUNCH</p><a class="btn btn-ghost sm" href="https://dexscreener.com/bsc/0xd07d42c77fcf705ef366f9c1b275ba0ef9747777" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2v16h16v2H3zm4 11l4-4 3 3 5-6 1.5 1.3L14 16l-3-3-2.6 2.6z"/></svg> DexScreener</a></div></div></div></section>
-<section class="c-cta" id="buy-now"><div class="c-ctaL"><h2 class="cd">Every trade grows a <span class="c-bone"></span> pack</h2><p>Every $MEME holder makes the pack louder. Hold it, trade it, meme it, and memecoin keeps running.</p>
+
+<section id="xposts" class="ck-sec xposts"><div class="bg-slot slot-nine wash-light" data-bg="9" aria-hidden="true"></div><div class="ck-w"><p class="ck-kick rv">Voices on X</p><h2 class="ck-h2 rv">What they are <em>saying</em></h2><p class="xp-count">1 X post on this page</p><div class="xp-grid"><div class="xp-card rv"><blockquote class="twitter-tweet" data-theme="light" data-dnt="true"><a href="https://twitter.com/LaunchOnPangea/status/2126125595469795687">View post by @LaunchOnPangea on X</a></blockquote><a class="xp-link" href="https://x.com/LaunchOnPangea/status/2126125595469795687" target="_blank" rel="noopener">@LaunchOnPangea · View on X ↗</a></div></div></div><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></section>
+<section class="c-cta" id="buy-now"><div class="bg-slot slot-eleven wash-dark" data-bg="11" aria-hidden="true"></div><div class="c-ctaL"><h2 class="cd">Every trade grows a <span class="c-bone"></span> pack</h2><p>Every $MEME holder makes the pack louder. Hold it, trade it, meme it, and memecoin keeps running.</p>
 <label>Official contract</label><div class="c-ca" data-copy><code class="ca-text">0xd07d42c77fcf705ef366f9c1b275ba0ef9747777</code><span><img src="assets/tpl/copy.svg?v=128fb3d6" alt="">Copy address</span></div><a class="btn c-wb" data-buy href="https://pancakeswap.finance/swap?chain=bsc&amp;inputCurrency=BNB&amp;outputCurrency=0xd07d42c77fcf705ef366f9c1b275ba0ef9747777" target="_blank" rel="noopener"><img class="dexic" src="assets/dex.png?v=866163d3" alt="PancakeSwap"> Buy $MEME <span class="dexon">on PancakeSwap</span></a></div><div class="c-ctaR"><img class="gimg" src="assets/meme12.webp?v=8f3c21c9" alt="" loading="lazy"></div></section>
 </main>
 
 <div class="xlinks" data-xlinks><a href="https://x.com/memecoinbnb_x" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
-<footer class="c-foot"><div class="c-fbox"><div><h2 class="cd">$MEME</h2><p>The most memed coin alive.</p><button class="c-fcopy" type="button" data-copy>Copy contract address <img src="assets/tpl/copy.svg?v=128fb3d6" alt=""></button></div>
+<footer class="c-foot"><div class="bg-slot slot-twelve wash-dark" data-bg="12" aria-hidden="true"></div><div class="c-fbox"><div><h2 class="cd">$MEME</h2><p>The most memed coin alive.</p><button class="c-fcopy" type="button" data-copy>Copy contract address <img src="assets/tpl/copy.svg?v=128fb3d6" alt=""></button></div>
 <div class="c-fcols"><div><h4>Follow</h4><a href="https://x.com/memecoinbnb_x" target="_blank" rel="noopener">X / Twitter</a><a href="" target="_blank" rel="noopener">Telegram</a><a href="https://dexscreener.com/bsc/0xd07d42c77fcf705ef366f9c1b275ba0ef9747777" target="_blank" rel="noopener">Chart</a></div><div><h4>memecoin</h4><a href="#story">The story</a><a href="#data">The data</a><a href="#buy">$MEME</a></div></div>
 <p style="flex-basis:100%;margin:0;font-size:12px;color:#888">memecoin ($MEME) is a community meme token with no intrinsic value or expectation of financial return. Not financial advice.</p></div>
 <div class="c-big"><b class="cd" aria-hidden="true">$MEME</b><div class="c-peek"><img class="gchar" src="assets/char5.webp?v=615ef739" alt=""></div></div></footer>

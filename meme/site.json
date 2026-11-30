@@ -75,7 +75,10 @@
     "assets/gpt-bg6.webp",
     "assets/gpt-bg7.webp",
     "assets/gpt-bg8.webp",
-    "assets/gpt-bg9.webp"
+    "assets/gpt-bg9.webp",
+    "assets/gpt-bg10.webp",
+    "assets/gpt-bg11.webp",
+    "assets/gpt-bg12.webp"
   ],
   "resolved": {
     "dex_name": "PancakeSwap",
