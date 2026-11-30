@@ -3122,3 +3122,61 @@
 }
 
 .section-12 .section-12-right{display:none!important}.section-12 .section-12-left{border-right:0!important;border-bottom:0!important}
+
+/* variational logo in Self-Custody graphic */
+@keyframes varLogoFloat {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+  50% { transform: translate(-50%, -50%) translateY(-8px); }
+}
+@keyframes varLogoFloatMobile {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-logo {
+  position: absolute;
+  top: 309px;
+  left: 359px;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 32px;
+  pointer-events: none;
+  z-index: 1;
+  box-shadow: 0 0 36px rgba(56, 132, 255, 0.35);
+  animation: varLogoFloat 4.5s ease-in-out infinite;
+}
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector {
+  z-index: 2;
+  background-image: none !important;
+}
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector.cur {
+  background-image: none !important;
+}
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-1,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-1.cur,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-2,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-2.cur,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-3,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-3.cur,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-4,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-4.cur,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-5,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-5.cur,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-6,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-6.cur,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-7,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-7.cur,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-8,
+.landing-container .section-1 .section-1-content .section-1-right .vector-box .vector-8.cur {
+  background-image: none !important;
+}
+.landing-container-mobile .section-1 .section-1-mobile-logo {
+  display: block;
+  width: 168px;
+  height: 168px;
+  margin: 28px auto 8px;
+  border-radius: 28px;
+  object-fit: cover;
+  box-shadow: 0 0 28px rgba(56, 132, 255, 0.32);
+  animation: varLogoFloatMobile 4.5s ease-in-out infinite;
+}
