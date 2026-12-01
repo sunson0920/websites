@@ -2,7 +2,7 @@
   "format": "meme-site-studio/site@1",
   "name": "Pepe Doge",
   "ticker": "PEGE",
-  "template": "c44-boxycat",
+  "template": "c53-typix-arcade",
   "domain": "pegememe.site",
   "ca": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
   "chain": "solana",
@@ -10,7 +10,7 @@
   "theme_preset": "solana",
   "theme_primary": "#9945ff",
   "theme_secondary": "#14f195",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -59,7 +59,7 @@
   },
   "site_slug": "pege",
   "project_id": "pmx41g4s3njxif",
-  "exported_at": "2026-12-01T02:02:55.693Z",
+  "exported_at": "2026-12-01T02:04:16.090Z",
   "make_videos": false,
   "videos": []
 }
