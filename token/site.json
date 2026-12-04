@@ -2,8 +2,8 @@
   "format": "meme-site-studio/site@1",
   "name": "危机就是机遇",
   "ticker": "机遇",
-  "template": "c51-flora-floor",
-  "char_style": "framed",
+  "template": "c80-lily-pond",
+  "char_style": "cutout",
   "domain": "opportunitycoin.lol",
   "ca": "0xeee0e365c1ec0c4195ab4d135b17239e58e1240a",
   "chain": "bsc",
@@ -75,7 +75,7 @@
   },
   "site_slug": "token",
   "project_id": "pmx9hsus5po7no",
-  "exported_at": "2026-12-04T22:10:34.455Z",
+  "exported_at": "2026-12-04T23:00:38.550Z",
   "make_videos": false,
   "videos": []
 }
