@@ -1,4 +1,6 @@
 (()=>{
+document.querySelectorAll('video').forEach(v=>{v.muted=true;const p=v.play();if(p&&p.catch)p.catch(()=>{});});
+
 document.querySelectorAll('.track').forEach(t=>{t.innerHTML+=t.innerHTML+t.innerHTML+t.innerHTML});
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const CA=document.getElementById('ca').textContent.trim();
