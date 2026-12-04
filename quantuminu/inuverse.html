@@ -7391,7 +7391,7 @@ $("logbtn").onclick = openChatLog;
 $("logclose").onclick = closeChatLog;
 $("chatlog").addEventListener("click", e => { if (e.target === $("chatlog")) closeChatLog(); });
 /* ============ chat phrase block — mirrors the Telegram raid bot's rules (2026-10-28) ============ */
-const QI_CA = "0x2D0EE599505921E34375e48588D9442ff785ed33";
+const QI_CA = "0x4B83D9005fDdD39d46fa28a5bf6E9Cdd4D6dDFb2";
 const _CB_SEX = ["dm for fun","live cum","cum","no free services","naughty video","naughty dm","naughty girl","naughty calls","naughty fun","escort","escorts","cam girl","camgirl","cam model","cam show","premium snap","selling nudes","sell nudes","selling pics","nudes for sale","sugar daddy","sugar baby","sex chat","sex calls","adult services","onlyfans","fansly","porn","pornstar","hookup","hookups","horny","xxx","18+","🔞","mama warned you about","too hot to ignore","verification selfie","you can see more"];
 const _CB_SEX_RE = new RegExp("(?<![a-z0-9])(" + _CB_SEX.map(s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")(?![a-z0-9])", "i");
 const _CB_LIST_PAST = /(?:\b(?:already|got|was|were|been)\s+listed\b|\blisting\s+was\b|\blisted\s+(?:yesterday|last\s+\w+)\b|\bwas\b[^.?!]{0,30}\blisted\b)/i;
@@ -20737,7 +20737,7 @@ function toSpaceFromSpShop(kind) { closeSpUpgPanel(); const S = SP_SHOPS[kind]; 
 function toPlazaFromSpShop() { stopAllTones(); me.scene = "plaza"; voiceReset(); me.x = PORTAL.x; me.y = PORTAL.y + 130; sfxChime(); publish(true); } /* the teleport tables' way home from a space shop: out to the plaza portal, like every space exit */ /* SPACE FIX ROUND: the same law from space — one press, plaza, the ship stowed and any dock slot released on the way out (shipStowForTeleport); pass 1 chained space -> bay -> HQ -> plaza, three presses */
 
 /* ---------- the Watchtower live chart + the market mood ---------- */
-const QI_TOKEN = "0x2D0EE599505921E34375e48588D9442ff785ed33";
+const QI_TOKEN = "0x4B83D9005fDdD39d46fa28a5bf6E9Cdd4D6dDFb2";
 const chartSamples = []; let chartH1 = null, chartLast = 0, chartPollAt = 0; let chartCandles = [], qiPool = null; /* SPACE FIX ROUND: the verified hourly candles (GeckoTerminal) + the main pool address they are read from (discovered off DexScreener) */
 function chartPoll() { const now = Date.now(); if (now - chartPollAt < 60000) return; chartPollAt = now;
   try { fetch("https://api.dexscreener.com/latest/dex/tokens/" + QI_TOKEN).then(r => r.json()).then(j => { const pairs = (j && j.pairs) || []; let best = null, bl = -1; for (const p of pairs) { if (p.chainId && p.chainId !== "solana") continue; const l = (p.liquidity && p.liquidity.usd) || 0; if (l > bl) { bl = l; best = p; } } if (!best) return; const px = parseFloat(best.priceUsd); if (!(px > 0)) return; chartLast = px; if (best.priceChange && typeof best.priceChange.h1 === "number") chartH1 = best.priceChange.h1; if (best.pairAddress) { qiPool = best.pairAddress; chartPullCandles(); } chartSamples.push({ ts: Date.now(), p: px }); const cut = Date.now() - 3600000; while (chartSamples.length && chartSamples[0].ts < cut) chartSamples.shift(); }).catch(() => {}); } catch (e) {} /* the spot price + the h1 fallback + pool discovery, as before — a failed fetch keeps the last known state, no invented data, no error popups */
