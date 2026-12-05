@@ -2,7 +2,7 @@
   "format": "meme-site-studio/site@1",
   "name": "华人的命也是命",
   "ticker": "CLM",
-  "template": "c69-psyop-signal",
+  "template": "c47-thatdancingdog",
   "char_style": "framed",
   "domain": "clmcoin.lol",
   "ca": "TBA",
@@ -11,7 +11,7 @@
   "theme_preset": "bnb-gold",
   "theme_primary": "#f0b90b",
   "theme_secondary": "#f8d12f",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -75,7 +75,7 @@
   },
   "site_slug": "clm",
   "project_id": "pmx9zz2x0tzgvs",
-  "exported_at": "2026-12-05T05:54:06.248Z",
+  "exported_at": "2026-12-05T06:06:58.185Z",
   "make_videos": false,
   "videos": []
 }
