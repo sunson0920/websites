@@ -7,10 +7,10 @@
   "domain": "spacexpepe.fun",
   "ca": "0xd51dfd38f1c451b70b9657ad3a1e726c62b1ffca",
   "chain": "bsc",
-  "theme_mode": "original",
-  "theme_preset": "",
-  "theme_primary": "#f0b90b",
-  "theme_secondary": "#f8d12f",
+  "theme_mode": "preset",
+  "theme_preset": "bnb-gold",
+  "theme_primary": "#F0B90B",
+  "theme_secondary": "#F8D12F",
   "domain_status": "live",
   "dns_records": [
     {
