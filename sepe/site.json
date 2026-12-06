@@ -5,7 +5,7 @@
   "template": "c78-sky-pass",
   "char_style": "cutout",
   "domain": "spacexpepe.fun",
-  "ca": "TBA",
+  "ca": "0xd51dfd38f1c451b70b9657ad3a1e726c62b1ffca",
   "chain": "bsc",
   "theme_mode": "original",
   "theme_preset": "",
@@ -68,14 +68,14 @@
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://pancakeswap.finance/",
-    "chart_page": "https://dexscreener.com/bsc",
-    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xd51dfd38f1c451b70b9657ad3a1e726c62b1ffca",
+    "chart_page": "https://dexscreener.com/bsc/0xd51dfd38f1c451b70b9657ad3a1e726c62b1ffca",
+    "chart_embed": "https://dexscreener.com/bsc/0xd51dfd38f1c451b70b9657ad3a1e726c62b1ffca?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "BNB Chain"
   },
   "site_slug": "sepe",
   "project_id": "pmxc6s1g913irg",
-  "exported_at": "2026-12-06T18:42:09.948Z",
+  "exported_at": "2026-12-06T18:59:44.537Z",
   "make_videos": false,
   "videos": []
 }
