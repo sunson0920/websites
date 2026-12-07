@@ -1,36 +1,36 @@
 {
   "format": "meme-site-studio/site@1",
-  "name": "危机就是机遇",
-  "ticker": "机遇",
-  "template": "c80-lily-pond",
-  "char_style": "cutout",
-  "domain": "opportunitycoin.lol",
-  "ca": "0xeee0e365c1ec0c4195ab4d135b17239e58e1240a",
+  "name": "Naidan",
+  "ticker": "奶蛋",
+  "template": "ut-hyperinu",
+  "char_style": "framed",
+  "domain": "naidancoin.lol",
+  "ca": "TBA",
   "chain": "bsc",
   "theme_mode": "preset",
   "theme_preset": "bnb-gold",
   "theme_primary": "#f0b90b",
   "theme_secondary": "#f8d12f",
-  "domain_status": "live",
+  "domain_status": "not_connected",
   "dns_records": [
     {
       "type": "A",
       "name": "@",
       "value": "76.76.21.21",
-      "host": "opportunitycoin.lol"
+      "host": "naidancoin.lol"
     },
     {
       "type": "CNAME",
       "name": "www",
       "value": "cname.vercel-dns.com",
-      "host": "www.opportunitycoin.lol"
+      "host": "www.naidancoin.lol"
     }
   ],
   "tagline": "",
-  "about": "A crisis is an opportunity.",
-  "x_url": "https://x.com/opportunitymeme",
+  "about": "I’m just a NaiDan.\n",
+  "x_url": "",
   "tg_url": "",
-  "ref_x_url": "https://x.com/cz_binance/status/2128928964500426936",
+  "ref_x_url": "",
   "socials": [],
   "buy_url": "",
   "dexs_url": "",
@@ -68,14 +68,14 @@
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xeee0e365c1ec0c4195ab4d135b17239e58e1240a",
-    "chart_page": "https://dexscreener.com/bsc/0xeee0e365c1ec0c4195ab4d135b17239e58e1240a",
-    "chart_embed": "https://dexscreener.com/bsc/0xeee0e365c1ec0c4195ab4d135b17239e58e1240a?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://pancakeswap.finance/",
+    "chart_page": "https://dexscreener.com/bsc",
+    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "BNB Chain"
   },
   "site_slug": "token",
-  "project_id": "pmx9hsus5po7no",
-  "exported_at": "2026-12-04T23:07:06.289Z",
+  "project_id": "pmxdjvtcnq333q",
+  "exported_at": "2026-12-07T17:34:44.807Z",
   "make_videos": false,
   "videos": []
 }
