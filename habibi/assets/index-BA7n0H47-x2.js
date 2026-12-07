@@ -181,7 +181,7 @@ const et = "/assets/slim1-wadI2gDo.webp",
                 }),
                 u.jsxs("a", {
                   className: "h-full text-center text-xs",
-                  href: "https://dextools.io/app/en/bnb/pair-explorer/0xD4282f79E89545eE691419Fe6E7e1a496446894D",
+                  href: "https://dextools.io/app/en/bnb/pair-explorer/0xeafeaa29b2d4ecbfac69d9831419bf34fa3fa5bc",
                   "aria-label": "dextools",
                   children: [
                     u.jsx("img", {
@@ -194,7 +194,7 @@ const et = "/assets/slim1-wadI2gDo.webp",
                 }),
                 u.jsxs("a", {
                   className: "h-full text-center text-xs",
-                  href: "https://dexscreener.com/bsc/0xD4282f79E89545eE691419Fe6E7e1a496446894D",
+                  href: "https://dexscreener.com/bsc/0xeafeaa29b2d4ecbfac69d9831419bf34fa3fa5bc",
                   "aria-label": "dexscreener",
                   children: [
                     u.jsx("img", {
@@ -214,9 +214,9 @@ const et = "/assets/slim1-wadI2gDo.webp",
               children: u.jsx("a", {
                 className:
                   "text-[#E6BE8A] hover:text-[#E6BE8A] hover:opacity-90",
-                href: "https://bscscan.com/token/0xD4282f79E89545eE691419Fe6E7e1a496446894D",
+                href: "https://bscscan.com/token/0xeafeaa29b2d4ecbfac69d9831419bf34fa3fa5bc",
                 target: "_blank",
-                children: "0xD4282f79E89545eE691419Fe6E7e1a496446894D",
+                children: "0xeafeaa29b2d4ecbfac69d9831419bf34fa3fa5bc",
               }),
             }),
             u.jsx("div", { className: "scroll-down" }),
