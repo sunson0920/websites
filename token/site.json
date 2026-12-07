@@ -5,7 +5,7 @@
   "template": "c84-pfrogz-ratchet-hill",
   "char_style": "cutout",
   "domain": "naidancoin.lol",
-  "ca": "TBA",
+  "ca": "0xc5edd3a62a8afc06ed37d1ee999d6f8f03bf448f",
   "chain": "bsc",
   "theme_mode": "preset",
   "theme_preset": "bnb-gold",
@@ -71,14 +71,14 @@
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://pancakeswap.finance/",
-    "chart_page": "https://dexscreener.com/bsc",
-    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xc5edd3a62a8afc06ed37d1ee999d6f8f03bf448f",
+    "chart_page": "https://dexscreener.com/bsc/0xc5edd3a62a8afc06ed37d1ee999d6f8f03bf448f",
+    "chart_embed": "https://dexscreener.com/bsc/0xc5edd3a62a8afc06ed37d1ee999d6f8f03bf448f?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "BNB Chain"
   },
   "site_slug": "token",
   "project_id": "pmxdjvtcnq333q",
-  "exported_at": "2026-12-07T18:26:29.521Z",
+  "exported_at": "2026-12-07T18:32:57.735Z",
   "make_videos": false,
   "videos": []
 }
