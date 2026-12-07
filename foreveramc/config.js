@@ -8,7 +8,7 @@
 window.CONFIG = {
   ticker: "$MEME",
   name:   "A Meme Coin",
-  ca: "0x98740b0f6f1eb35865019772185218287a304e05",  // official CA
+  ca: "0x9a715c4ff41b22c1f093b898c0c5bf22f5864e99",  // official CA
   x:  "https://x.com/amc_forever",                    // Official X
   tg: ""                                                // Official Telegram (none yet)
 };
