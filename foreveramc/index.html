@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head> 
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Meme Coin ($MEME) — Now Showing</title>
+<meta name="description" content="NOW SHOWING: A MEME COIN. $MEME premiere night on Solana / pump.fun.">
+<meta name="theme-color" content="#c4121f">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER: house lights down, neon flickers on, curtain parts -->
+<div id="loader" aria-hidden="true">
+  <div class="ld-curtain l"></div><div class="ld-curtain r"></div>
+  <div class="ld-core">
+    <img class="ld-logo" src="assets/img/logo.webp" alt="">
+    <div class="ld-word">HOUSE LIGHTS DOWN<span class="ld-dots">...</span></div>
+    <div class="ld-bar"><i></i></div>
+  </div>
+</div>
+
+<!-- persistent velvet curtain that sweeps between rooms -->
+<div id="curtain" aria-hidden="true"><div class="cv l"><i class="tassel"></i></div><div class="cv r"><i class="tassel"></i></div><div class="valance"></div></div>
+<canvas id="popcorn" aria-hidden="true"></canvas>
+
+<!-- ticket-stub tour HUD -->
+<nav id="stub" aria-label="Rooms">
+  <div class="stub-top"><b>ADMIT ONE</b><span id="roomName">LOBBY</span></div>
+  <div class="holes">
+    <a href="#lobby" data-r="0" title="Lobby"></a><a href="#carpet" data-r="1" title="Red Carpet"></a><a href="#auditorium" data-r="2" title="Auditorium"></a><a href="#concession" data-r="3" title="Concession"></a><a href="#booth" data-r="4" title="Projection Booth"></a><a href="#posters" data-r="5" title="Coming Attractions"></a><a href="#credits" data-r="6" title="End Credits"></a>
+  </div>
+</nav>
+
+<main>
+<!-- ============ 0 LOBBY / MARQUEE ============ -->
+<section class="room" id="lobby" data-room="LOBBY">
+  <div class="bg kb" style="background-image:url(assets/img/bg-lobby.webp)"></div>
+  <div class="shade"></div>
+  <div class="flash-beam" aria-hidden="true"></div>
+  <div class="lobby-wrap">
+    <div class="neon-sign" id="neon">
+      <div class="neon-frame"><img src="assets/img/wordmark.png" alt="amc — A MEME COIN" class="neon-mark"></div>
+      <div class="neon-rods" aria-hidden="true"></div>
+    </div>
+    <div class="marquee-board">
+      <div class="bulbs top"></div>
+      <div class="mq-inner">
+        <span class="mq-small">TONIGHT ONLY · ON SOLANA · EVERY NIGHT AFTER</span>
+        <h1 class="mq-title"><span class="ns">NOW SHOWING</span><span class="flick">A MEME COIN</span></h1>
+        <span class="mq-tick">$MEME <em>· rated M for MEME ·</em> pump.fun</span>
+      </div>
+      <div class="bulbs bot"></div>
+    </div>
+    <div class="tickets" data-ticketrow>
+      <a class="ticket t-buy" data-act="buy" href="#" target="_blank" rel="noopener"><small>ADMIT ONE</small><b>BUY $MEME</b><i class="perf"></i><span class="stubno">No.01</span></a>
+      <div class="ticket t-ca"><small>CONTRACT · TAP TO COPY</small><b class="ca-text" data-ca>CA drops at launch</b><i class="perf"></i><button class="stubno copy" data-act="copy" type="button">COPY</button></div>
+      <a class="ticket" data-act="x" href="#" target="_blank" rel="noopener"><small>FAN CLUB</small><b>X / TWITTER</b><i class="perf"></i><span class="stubno">No.03</span></a>
+      <a class="ticket" data-act="chart" href="#" target="_blank" rel="noopener"><small>BOX OFFICE</small><b>CHART</b><i class="perf"></i><span class="stubno">No.04</span></a>
+      <a class="ticket" data-act="pump" href="#" target="_blank" rel="noopener"><small>TICKET WINDOW</small><b>PUMP.FUN</b><i class="perf"></i><span class="stubno">No.05</span></a>
+      <a class="ticket" data-act="tg" href="#" target="_blank" rel="noopener" hidden><small>GREEN ROOM</small><b>TELEGRAM</b><i class="perf"></i><span class="stubno">No.06</span></a>
+    </div>
+    <p class="lobby-cap">Grab a ticket. Grab popcorn. The show is a meme and the meme is the show.</p>
+  </div>
+  <div class="lobby-cast">
+  <figure class="cast c-penguin bob" data-say="TICKETS! GET YER TICKETS!"><img src="assets/img/m-penguin.webp" alt="The Ticket Penguin" draggable="false"><figcaption>THE TICKET PENGUIN</figcaption></figure>
+  <figure class="cast c-hatdog bob2" data-say="phones off. bags packed. we are so early."><img src="assets/img/m-hatdog.webp" alt="The Hat Dog, head usher" draggable="false"><figcaption>THE HAT DOG · HEAD USHER</figcaption></figure>
+  </div>
+  <div class="scroll-cue">SCROLL TO ENTER THE PALACE ↓</div>
+</section>
+
+<!-- ============ 1 RED CARPET ============ -->
+<section class="room" id="carpet" data-room="RED CARPET">
+  <div class="bg kb2" style="background-image:url(assets/img/bg-carpet.webp)"></div>
+  <div class="shade s2"></div>
+  <div class="paparazzi" aria-hidden="true"></div>
+  <div class="room-head"><span class="kicker">ROOM 02 · OUTSIDE THE DOORS</span><h2 class="h-neon" data-split>THE RED CARPET</h2></div>
+  <div class="carpet-stage">
+    <div class="onesheet tilt">
+      <div class="os-bulbs"></div>
+      <img src="assets/img/banner.webp" alt="Official A Meme Coin banner: red neon amc sign over a cinema marquee" class="os-img">
+      <span class="os-tag">OFFICIAL ONE-SHEET · UNCROPPED · AS GOD AND THE DEV INTENDED</span>
+    </div>
+    <figure class="cast c-shibe strut" data-say="no autographs. only bags."><img src="assets/img/m-shibe.webp" alt="The Side-Eye Shibe, red carpet star" draggable="false"><figcaption>THE SIDE-EYE SHIBE · LEADING ROLE</figcaption></figure>
+    <div class="carpet-copy">
+      <p class="bubble big">Cameras up. <b>$MEME</b> just stepped out of the limo.</p>
+      <p class="tapnote">tap anywhere on the carpet for paparazzi flashes 📸</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2 AUDITORIUM ============ -->
+<section class="room" id="auditorium" data-room="AUDITORIUM">
+  <div class="bg" style="background-image:url(assets/img/bg-auditorium.webp)"></div>
+  <div class="shade s3"></div>
+  <div class="room-head"><span class="kicker">ROOM 03 · HOUSE 1 · ALL SEATS FACE THE CHART</span><h2 class="h-neon" data-split>THE TRAILER</h2></div>
+  <div class="screen-wrap">
+    <div class="screen" id="screen">
+      <div class="reel">
+        <img src="assets/img/poster-1.webp" alt="" class="sl on"><img src="assets/img/poster-2.webp" alt="" class="sl"><img src="assets/img/poster-3.webp" alt="" class="sl"><img src="assets/img/banner.webp" alt="" class="sl fit">
+      </div>
+      <div class="vo"><span id="voLine">IN A WORLD...</span></div>
+      <div class="grain"></div>
+      <div class="stage-curtain l"></div><div class="stage-curtain r"></div>
+    </div>
+    <p class="tapnote center">tap the screen to throw popcorn at it (it's tradition)</p>
+  </div>
+  <div class="seat-row">
+    <figure class="cast mini" data-say="this is my 9th viewing"><img src="assets/img/m-frog.webp" alt="The Projector Frog" draggable="false"></figure>
+    <figure class="cast mini" data-say="AAAAAAAAAA"><img src="assets/img/m-cat.webp" alt="The Screaming Cat" draggable="false"></figure>
+    <figure class="cast mini" data-say="shh. the candle is starting."><img src="assets/img/m-hatdog.webp" alt="The Hat Dog" draggable="false"></figure>
+    <figure class="cast mini" data-say="…"><img src="assets/img/m-shibe.webp" alt="The Side-Eye Shibe" draggable="false"></figure>
+    <figure class="cast mini" data-say="i brought snacks"><img src="assets/img/m-penguin.webp" alt="The Ticket Penguin" draggable="false"></figure>
+  </div>
+</section>
+
+<!-- ============ 3 CONCESSION / HOW TO BUY ============ -->
+<section class="room" id="concession" data-room="CONCESSION">
+  <div class="bg kb" style="background-image:url(assets/img/bg-concession.webp)"></div>
+  <div class="shade s4"></div>
+  <div class="room-head"><span class="kicker">ROOM 04 · SNACKS · HOW TO BUY</span><h2 class="h-neon" data-split>CONCESSION STAND</h2></div>
+  <div class="conc">
+    <div class="menu-board">
+      <div class="mb-title">COMBO MENU <span>· how to get $MEME</span></div>
+      <ol class="combos">
+        <li><b>COMBO #1</b><span>GET A WALLET</span><p>Download Phantom or Solflare. Write your recovery phrase on paper. Never share it with anyone, not even the cat.</p></li>
+        <li><b>COMBO #2</b><span>LOAD UP SOL</span><p>Buy SOL on an exchange or in-wallet and send it to your Solana wallet.</p></li>
+        <li><b>COMBO #3</b><span>OPEN PUMP.FUN</span><p>Hit a BUY ticket on this site. It opens the $MEME page on pump.fun with the official CA.</p></li>
+        <li><b>COMBO #4</b><span>SWAP &amp; SIT DOWN</span><p>Swap SOL for $MEME, confirm in your wallet, and enjoy the show. Extra butter.</p></li>
+      </ol>
+      <a class="ticket wide" data-act="buy" href="#" target="_blank" rel="noopener"><small>ADMIT ONE · LARGE COMBO</small><b>BUY $MEME</b><i class="perf"></i><span class="stubno">GO</span></a>
+    </div>
+    <figure class="cast c-cat shake" id="cat" data-say="AAAAAA EXTRA BUTTER"><img src="assets/img/m-cat.webp" alt="The Screaming Cat, concession clerk" draggable="false"><figcaption>THE SCREAMING CAT · CONCESSIONS · tap me</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ 4 PROJECTION BOOTH / TOKENOMICS ============ -->
+<section class="room" id="booth" data-room="PROJECTION BOOTH">
+  <div class="bg kb2" style="background-image:url(assets/img/bg-booth.webp)"></div>
+  <div class="shade s5"></div>
+  <div class="beam-cone" aria-hidden="true"></div>
+  <div class="room-head"><span class="kicker">ROOM 05 · STAFF ONLY · TOKENOMICS</span><h2 class="h-neon" data-split>PROJECTION BOOTH</h2></div>
+  <div class="booth">
+    <figure class="cast c-frog wobble" data-say="i only project one thing: vibes"><img src="assets/img/m-frog.webp" alt="The Projector Frog, projectionist" draggable="false"><figcaption>THE PROJECTOR FROG · PROJECTIONIST</figcaption></figure>
+    <div class="filmstrip-wrap">
+      <div class="filmstrip">
+        <div class="frame"><b>1B</b><span>TOTAL SUPPLY</span></div>
+        <div class="frame"><b>CURVE</b><span>PUMP.FUN BONDING CURVE</span></div>
+        <div class="frame"><b>MIGRATE</b><span>THEN MIGRATION</span></div>
+        <div class="frame"><b>SOL</b><span>LIVES ON SOLANA</span></div>
+        <div class="frame"><b>$MEME</b><span>TICKER</span></div>
+        <div class="frame"><b>1B</b><span>TOTAL SUPPLY</span></div>
+        <div class="frame"><b>CURVE</b><span>PUMP.FUN BONDING CURVE</span></div>
+        <div class="frame"><b>MIGRATE</b><span>THEN MIGRATION</span></div>
+        <div class="frame"><b>SOL</b><span>LIVES ON SOLANA</span></div>
+        <div class="frame"><b>$MEME</b><span>TICKER</span></div>
+      </div>
+      <p class="toke-note">Tokenomics: <b>pump.fun defaults (1B supply, bonding curve, then migration)</b>. Not on-chain verified by this site.</p>
+      <div class="ca-can"><span class="can-l">REEL CAN · CA</span><b data-ca>CA drops at launch</b><button type="button" class="copy-mini" data-act="copy">COPY</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5 COMING ATTRACTIONS ============ -->
+<section class="room" id="posters" data-room="COMING ATTRACTIONS">
+  <div class="bg blurbg" style="background-image:url(assets/img/bg-lobby.webp)"></div>
+  <div class="shade s6"></div>
+  <div class="room-head"><span class="kicker">ROOM 06 · THE HALLWAY OF HYPE</span><h2 class="h-neon" data-split>COMING ATTRACTIONS</h2></div>
+  <div class="poster-wall">
+    <article class="poster tilt p1"><img src="assets/img/poster-1.webp" alt="Poster: Shibe and Hat Dog run from a popcorn explosion"><div class="pt"><span class="pre">THE SIDE-EYE SHIBE · THE HAT DOG</span><h3>SEND IT</h3><span class="tag">This summer, nobody sells. $MEME</span></div></article>
+    <article class="poster tilt p2"><img src="assets/img/poster-2.webp" alt="Poster: the Screaming Cat and a tidal wave of popcorn"><div class="pt"><span class="pre">THE SCREAMING CAT IN</span><h3>BUTTERQUAKE</h3><span class="tag">The bucket never empties. $MEME</span></div></article>
+    <article class="poster tilt p3"><img src="assets/img/poster-3.webp" alt="Poster: Frog and Penguin ride a rocket to a red moon"><div class="pt"><span class="pre">THE PROJECTOR FROG · THE TICKET PENGUIN</span><h3>REEL TO THE MOON</h3><span class="tag">One ticket. One direction. $MEME</span></div></article>
+  </div>
+</section>
+
+<!-- ============ 6 END CREDITS ============ -->
+<section class="room" id="credits" data-room="END CREDITS">
+  <div class="bg" style="background-image:url(assets/img/bg-credits.webp)"></div>
+  <div class="shade s7"></div>
+  <div class="credits-wrap">
+    <div class="roll-window">
+      <div class="roll">
+        <img src="assets/img/logo.webp" alt="A Meme Coin logo" class="roll-logo">
+        <h3>A MEME COIN</h3><p class="r-sub">a $MEME picture · on Solana</p>
+        <dl>
+          <dt>THE SIDE-EYE SHIBE</dt><dd>Leading Role</dd>
+          <dt>THE HAT DOG</dt><dd>Head Usher</dd>
+          <dt>THE SCREAMING CAT</dt><dd>Concessions &amp; Screaming</dd>
+          <dt>THE PROJECTOR FROG</dt><dd>Projectionist</dd>
+          <dt>THE TICKET PENGUIN</dt><dd>Box Office</dd>
+          <dt>LAUNCHED ON</dt><dd>pump.fun</dd>
+          <dt>TOKENOMICS</dt><dd>pump.fun defaults (1B supply, bonding curve, then migration)</dd>
+          <dt>POPCORN</dt><dd>Way too much</dd>
+          <dt>NO ANIMALS</dt><dd>were harmed. Several were memed.</dd>
+        </dl>
+        <p class="r-sub">stay for the post-credits scene: you, holding.</p>
+      </div>
+    </div>
+    <div class="exit-panel">
+      <div class="exit-sign">EXIT <span>(but why would you)</span></div>
+      <div class="tickets compact">
+        <a class="ticket t-buy" data-act="buy" href="#" target="_blank" rel="noopener"><small>ADMIT ONE</small><b>BUY $MEME</b><i class="perf"></i><span class="stubno">No.01</span></a>
+        <div class="ticket t-ca"><small>CONTRACT · TAP TO COPY</small><b class="ca-text" data-ca>CA drops at launch</b><i class="perf"></i><button class="stubno copy" data-act="copy" type="button">COPY</button></div>
+        <a class="ticket" data-act="x" href="#" target="_blank" rel="noopener"><small>FAN CLUB</small><b>X / TWITTER</b><i class="perf"></i><span class="stubno">No.03</span></a>
+        <a class="ticket" data-act="chart" href="#" target="_blank" rel="noopener"><small>BOX OFFICE</small><b>CHART</b><i class="perf"></i><span class="stubno">No.04</span></a>
+        <a class="ticket" data-act="pump" href="#" target="_blank" rel="noopener"><small>TICKET WINDOW</small><b>PUMP.FUN</b><i class="perf"></i><span class="stubno">No.05</span></a>
+        <a class="ticket" data-act="tg" href="#" target="_blank" rel="noopener" hidden><small>GREEN ROOM</small><b>TELEGRAM</b><i class="perf"></i><span class="stubno">No.06</span></a>
+      </div>
+      <p class="disclaimer"><b>Disclaimer:</b> A Meme Coin ($MEME) is a fan-made meme coin for entertainment only. It is not affiliated with, endorsed by, or connected to AMC Theatres / AMC Entertainment Holdings, or any other token, project, brand or company. The "amc" sign is the project's own parody art. All mascots are original parody characters created for this site and do not represent any other token. Nothing here is financial advice. Crypto is volatile; only use money you can afford to lose. DYOR.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="say" aria-hidden="true"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
