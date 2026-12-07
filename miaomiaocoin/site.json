@@ -5,7 +5,7 @@
   "template": "c80-lily-pond",
   "char_style": "cutout",
   "domain": "miaomiaocoin.lol",
-  "ca": "TBA",
+  "ca": "0xbeb66605591bf1c0de0499dc1d52221cf59d6b1c",
   "chain": "bsc",
   "theme_mode": "original",
   "theme_preset": "",
@@ -53,14 +53,14 @@
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://pancakeswap.finance/",
-    "chart_page": "https://dexscreener.com/bsc",
-    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xbeb66605591bf1c0de0499dc1d52221cf59d6b1c",
+    "chart_page": "https://dexscreener.com/bsc/0xbeb66605591bf1c0de0499dc1d52221cf59d6b1c",
+    "chart_embed": "https://dexscreener.com/bsc/0xbeb66605591bf1c0de0499dc1d52221cf59d6b1c?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "BNB Chain"
   },
   "site_slug": "miaomiaocoin",
   "project_id": "pmxdwx1hicsg1j",
-  "exported_at": "2026-12-07T23:47:15.710Z",
+  "exported_at": "2026-12-07T23:53:24.542Z",
   "make_videos": false,
   "videos": []
 }
