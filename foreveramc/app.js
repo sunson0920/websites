@@ -151,7 +151,7 @@ carpet.addEventListener('click', function(e){ var r = carpet.getBoundingClientRe
 setInterval(function(){ if(!carpet.classList.contains('in') || reduce) return; var r = carpet.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight) return; flash(Math.random()*r.width*0.45, 120 + Math.random()*r.height*0.35); }, 650);
 
 /* ---------- trailer on the auditorium screen ---------- */
-var lines = ['IN A WORLD...','where coins take themselves way too seriously...','ONE COIN dared to be...','A MEME COIN.','$MEME · NOW SHOWING ON SOLANA'];
+var lines = ['IN A WORLD...','where coins take themselves way too seriously...','ONE COIN dared to be...','A MEME COIN.','$MEME · NOW SHOWING ON ROBINHOOD CHAIN'];
 var slides = $$('#screen .sl'), voLine = $('#voLine'), li = 0, si = 0;
 setInterval(function(){
   li = (li+1) % lines.length; voLine.textContent = lines[li];
