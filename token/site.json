@@ -2,8 +2,8 @@
   "format": "meme-site-studio/site@1",
   "name": "Naidan",
   "ticker": "奶蛋",
-  "template": "ut-hyperinu",
-  "char_style": "framed",
+  "template": "c84-pfrogz-ratchet-hill",
+  "char_style": "cutout",
   "domain": "naidancoin.lol",
   "ca": "TBA",
   "chain": "bsc",
@@ -11,7 +11,7 @@
   "theme_preset": "bnb-gold",
   "theme_primary": "#f0b90b",
   "theme_secondary": "#f8d12f",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -75,7 +75,7 @@
   },
   "site_slug": "token",
   "project_id": "pmxdjvtcnq333q",
-  "exported_at": "2026-12-07T17:34:44.807Z",
+  "exported_at": "2026-12-07T17:40:50.196Z",
   "make_videos": false,
   "videos": []
 }
