@@ -2,7 +2,7 @@
   "format": "meme-site-studio/site@1",
   "name": "Miaomiaocoin",
   "ticker": "喵喵",
-  "template": "c81-funny-money",
+  "template": "c80-lily-pond",
   "char_style": "cutout",
   "domain": "miaomiaocoin.lol",
   "ca": "TBA",
@@ -11,7 +11,7 @@
   "theme_preset": "",
   "theme_primary": "#9945ff",
   "theme_secondary": "#14f195",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -60,7 +60,7 @@
   },
   "site_slug": "miaomiaocoin",
   "project_id": "pmxdwx1hicsg1j",
-  "exported_at": "2026-12-07T23:42:49.347Z",
+  "exported_at": "2026-12-07T23:47:15.710Z",
   "make_videos": false,
   "videos": []
 }
