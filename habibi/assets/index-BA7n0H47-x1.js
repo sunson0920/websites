@@ -168,7 +168,7 @@ const et = "/assets/slim1-wadI2gDo.webp",
                 }),
                 u.jsxs("a", {
                   className: "h-full text-center text-xs",
-                  href: "https://x.com/habibionbsc_x",
+                  href: "https://x.com/cathabibimeme",
                   "aria-label": "twitter",
                   children: [
                     u.jsx("img", {
