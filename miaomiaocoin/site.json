@@ -1,7 +1,7 @@
 {
   "format": "meme-site-studio/site@1",
-  "name": "喵喵",
-  "ticker": "Miaomiaocoin",
+  "name": "Miaomiaocoin",
+  "ticker": "喵喵",
   "template": "c81-funny-money",
   "char_style": "cutout",
   "domain": "miaomiaocoin.lol",
@@ -28,7 +28,7 @@
   ],
   "tagline": "",
   "about": "Miaomiao was abandoned and rescued by a Chinese grandma who started posting content about her.",
-  "x_url": "",
+  "x_url": "https://x.com/miaomiaocoinx",
   "tg_url": "",
   "ref_x_url": "https://x.com/xKaaox/status/2130080620714020865",
   "socials": [],
@@ -60,7 +60,7 @@
   },
   "site_slug": "miaomiaocoin",
   "project_id": "pmxdwx1hicsg1j",
-  "exported_at": "2026-12-07T23:39:36.940Z",
+  "exported_at": "2026-12-07T23:42:49.347Z",
   "make_videos": false,
   "videos": []
 }
