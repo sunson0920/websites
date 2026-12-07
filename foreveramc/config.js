@@ -8,7 +8,7 @@
 window.CONFIG = {
   ticker: "$MEME",
   name:   "A Meme Coin",
-  ca: "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",  // from @AMemeCoin_SOL pinned post
+  ca: "0x98740b0f6f1eb35865019772185218287a304e05",  // from @AMemeCoin_SOL pinned post
   x:  "https://x.com/amc_forever",                    // Official X
   tg: ""                                                // Official Telegram (none yet)
 };

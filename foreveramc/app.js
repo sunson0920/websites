@@ -14,9 +14,9 @@ function toast(msg){ toastEl.textContent = msg; toastEl.classList.add('on'); cle
 
 /* ---------- config wiring ---------- */
 var links = {
-  buy:   CA ? 'https://pump.fun/coin/' + CA : '',
-  pump:  CA ? 'https://pump.fun/coin/' + CA : '',
-  chart: CA ? 'https://dexscreener.com/solana/' + CA : '',
+  buy:   CA ? 'https://dexscreener.com/search?q=' + CA : '',
+  pump:  CA ? 'https://dexscreener.com/search?q=' + CA : '',
+  chart: CA ? 'https://dexscreener.com/search?q=' + CA : '',
   x: X, tg: TG
 };
 var missing = { buy:'CA drops at launch 🎟️', pump:'CA drops at launch 🎟️', chart:'Chart opens once the CA drops 📈', x:'Official X drops soon', tg:'' };
