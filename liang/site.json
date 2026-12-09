@@ -1,7 +1,7 @@
 {
   "format": "meme-site-studio/site@1",
   "name": "Justice for Liang Jie Cai",
-  "ticker": "LIANG",
+  "ticker": "梁杰才",
   "template": "c82-hashstream",
   "char_style": "cutout",
   "domain": "liangcoin.lol",
@@ -11,7 +11,7 @@
   "theme_preset": "",
   "theme_primary": "#9945ff",
   "theme_secondary": "#14f195",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -28,7 +28,7 @@
   ],
   "tagline": "",
   "about": "Justice for Liang Jie Cai\n",
-  "x_url": "",
+  "x_url": "https://x.com/liangcoinx",
   "tg_url": "",
   "ref_x_url": "",
   "socials": [],
@@ -44,7 +44,7 @@
   "wallet": "",
   "vercel_a": "",
   "vercel_cname": "",
-  "logo": "assets/logo.webp",
+  "logo": "assets/logo.png",
   "banner": "assets/banner.webp",
   "images": [
     "assets/meme_m1.webp",
@@ -75,7 +75,7 @@
   },
   "site_slug": "liang",
   "project_id": "pmxfhvzsdqpklt",
-  "exported_at": "2026-12-09T02:14:26.214Z",
+  "exported_at": "2026-12-09T02:26:07.124Z",
   "make_videos": false,
   "videos": []
 }
