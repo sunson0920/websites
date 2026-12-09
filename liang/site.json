@@ -46,9 +46,24 @@
   "vercel_cname": "",
   "logo": "assets/logo.webp",
   "banner": "assets/banner.webp",
-  "images": [],
-  "characters": [],
-  "backgrounds": [],
+  "images": [
+    "assets/meme_m1.webp",
+    "assets/meme_m2.webp",
+    "assets/meme_m3.webp",
+    "assets/meme_m4.webp",
+    "assets/meme_m5.webp",
+    "assets/meme_m6.webp"
+  ],
+  "characters": [
+    "assets/char_hero.webp",
+    "assets/char_sig.webp",
+    "assets/char_fin.webp"
+  ],
+  "backgrounds": [
+    "assets/gpt-bg1.webp",
+    "assets/gpt-bg2.webp",
+    "assets/gpt-bg3.webp"
+  ],
   "resolved": {
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
