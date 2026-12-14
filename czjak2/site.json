@@ -1,0 +1,107 @@
+{
+  "format": "meme-site-studio/site@1",
+  "name": "CZJAK",
+  "ticker": "CZJAK",
+  "template": "",
+  "char_style": "cutout",
+  "domain": "",
+  "ca": "0xa00350226d21b421332401c614f9cd8ad5a67777",
+  "chain": "bsc",
+  "theme_primary": "#f0b90b",
+  "theme_secondary": "#f8d12f",
+  "tagline": "Funds are SAFU. The wojak who saw the dip, walked into the club and kept dancing.",
+  "about": "The wojak who saw the dip and said \"funds are SAFU\" 😮📈",
+  "x_url": "https://x.com/czjakbnb",
+  "tg_url": "",
+  "ref_x_url": "https://x.com/cz_binance/status/2132417765940314564",
+  "socials": [],
+  "buy_url": "",
+  "dexs_url": "",
+  "supply": "",
+  "tax": "",
+  "lp": "",
+  "dex": "pancakeswap",
+  "dex_auto": true,
+  "dex_name": "PancakeSwap",
+  "native": "",
+  "wallet": "",
+  "vercel_a": "",
+  "vercel_cname": "",
+  "logo": "assets/logo.png",
+  "banner": "assets/banner.webp",
+  "images": [
+    "assets/club1.webp",
+    "assets/club2.webp",
+    "assets/club3.webp",
+    "assets/club4.webp",
+    "assets/club5.webp",
+    "assets/club6.webp",
+    "assets/meme1.webp",
+    "assets/meme2.webp",
+    "assets/meme3.webp",
+    "assets/meme4.webp",
+    "assets/meme5.webp",
+    "assets/meme6.webp",
+    "assets/meme7.webp",
+    "assets/meme8.webp",
+    "assets/meme9.webp",
+    "assets/meme10.webp",
+    "assets/meme11.webp",
+    "assets/meme12.webp",
+    "assets/meme13.webp"
+  ],
+  "characters": [
+    "assets/char1.webp",
+    "assets/char2.webp",
+    "assets/char3.webp",
+    "assets/char4.webp",
+    "assets/char5.webp"
+  ],
+  "backgrounds": [
+    "assets/bg-club.webp",
+    "assets/bg-vip.webp",
+    "assets/bg-bar.webp"
+  ],
+  "resolved": {
+    "dex_name": "PancakeSwap",
+    "dex_logo": "assets/dex.png",
+    "buy_url_source": "dex",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xa00350226d21b421332401c614f9cd8ad5a67777",
+    "chart_page": "https://dexscreener.com/bsc/0xa00350226d21b421332401c614f9cd8ad5a67777",
+    "chart_embed": "https://dexscreener.com/bsc/0xa00350226d21b421332401c614f9cd8ad5a67777?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "chain_name": "BNB Chain"
+  },
+  "site_slug": "czjak2",
+  "project_id": "",
+  "exported_at": "2026-12-14T13:03:31.779Z",
+  "make_videos": true,
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#hero",
+      "src": "assets/vid-club.mp4",
+      "poster": "assets/vid-club.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#story",
+      "src": "assets/vid-vip.mp4",
+      "poster": "assets/vid-vip.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#buy",
+      "src": "assets/vid-bar.mp4",
+      "poster": "assets/vid-bar.webp"
+    }
+  ],
+  "design_mode": "ai",
+  "custom_design": true,
+  "archetype": "club-dance-floor",
+  "clips": [
+    "assets/clips/czjak_push",
+    "assets/clips/czjak_dance",
+    "assets/clips/czjak_drive"
+  ],
+  "xposts": "xposts/posts.json"
+}
