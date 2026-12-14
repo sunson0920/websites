@@ -11,7 +11,7 @@
   "theme_preset": "bnb-gold",
   "theme_primary": "#f0b90b",
   "theme_secondary": "#f8d12f",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -28,7 +28,7 @@
   ],
   "tagline": "",
   "about": "The wojak who saw the dip and said \"funds are SAFU\" 😮📈",
-  "x_url": "",
+  "x_url": "https://x.com/czjakbnb",
   "tg_url": "",
   "ref_x_url": "https://x.com/cz_binance/status/2132417765940314564",
   "socials": [],
@@ -60,7 +60,7 @@
   },
   "site_slug": "czjak",
   "project_id": "pmxn6svoqxmoup",
-  "exported_at": "2026-12-14T11:26:14.554Z",
+  "exported_at": "2026-12-14T11:28:50.173Z",
   "make_videos": true,
   "videos": []
 }
