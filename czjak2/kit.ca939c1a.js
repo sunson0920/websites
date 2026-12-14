@@ -12,7 +12,7 @@
    data-mss-action="react"             hop + confetti on hover/click/tap
    data-mss-action="frames"            swap pose images as frames (data-frames="a.webp,b.webp" data-fps="6")
    data-mss-action="carousel"          snap carousel + dots/arrows + autoplay
-   data-mss-clip="assets/NAME"        transparent animated clip from char_anim.py (NAME.webm|.webp|.poster.png|.json) on any .mss-actor/.mss-clip host
+   data-mss-clip="assets/NAME"        transparent animated clip from char_anim.py (NAME.webm|.webp|.poster.webp|.json) on any .mss-actor/.mss-clip host
    data-mss-action="dance|eat|wave|jump|run|sit"  looping clip slot; plays only while visible; hop+confetti on click
    data-mss-action="drive"             clip host drives across its section as you scroll (car clip)
    push-letters / door                 also accept a clip on their .mss-actor: the video is the actor and the page reacts to its frames
@@ -101,8 +101,8 @@ var SAFARI=/^((?!chrome|android|crios|fxios).)*safari/i.test(navigator.userAgent
 var WEBM=(function(){var v=D.createElement('video');return !!(v.canPlayType&&v.canPlayType('video/webm; codecs="vp9"'))&&!SAFARI})();
 function mountClip(el){
  if(el._m)return el._m;var base=el.dataset.mssClip;if(!base)return null;var m={el:el,ready:false,cbs:[]};el._m=m;
- if(WEBM&&!RM){var v=D.createElement('video');v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.loop=el.dataset.mssLoop!=='0';v.poster=base+'.poster.png';v.src=base+'.webm';v.setAttribute('aria-hidden','true');v.className='mss-clipmedia';m.video=v;m.media=v}
- else{var i=new Image();i.src=base+(RM?'.poster.png':'.webp');i.alt='';i.className='mss-clipmedia';m.media=i}
+ if(WEBM&&!RM){var v=D.createElement('video');v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.loop=el.dataset.mssLoop!=='0';v.poster=base+'.poster.webp';v.src=base+'.webm';v.setAttribute('aria-hidden','true');v.className='mss-clipmedia';m.video=v;m.media=v}
+ else{var i=new Image();i.src=base+(RM?'.poster.webp':'.webp');i.alt='';i.className='mss-clipmedia';m.media=i}
  el.appendChild(m.media);
  fetch(base+'.json').then(function(r){return r.json()}).then(function(j){m.meta=j;el.style.aspectRatio=j.aspect;m.ready=true;m.cbs.forEach(function(f){f(j)})}).catch(function(){m.ready=true});
  return m}
