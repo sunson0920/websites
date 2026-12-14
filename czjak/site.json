@@ -3,6 +3,8 @@
   "name": "CZJAK",
   "ticker": "CZJAK",
   "template": "c20-chootherescue",
+  "design_mode": "ai",
+  "custom_design": true,
   "char_style": "cutout",
   "domain": "czjakbnb.lol",
   "ca": "0xa00350226d21b421332401c614f9cd8ad5a67777",
