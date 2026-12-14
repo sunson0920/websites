@@ -2,8 +2,8 @@
   "format": "meme-site-studio/site@1",
   "name": "CZJAK",
   "ticker": "CZJAK",
-  "template": "c68-popo-shellboard",
-  "char_style": "framed",
+  "template": "c20-chootherescue",
+  "char_style": "cutout",
   "domain": "czjakbnb.lol",
   "ca": "TBA",
   "chain": "bsc",
@@ -60,7 +60,7 @@
   },
   "site_slug": "czjak",
   "project_id": "pmxn6svoqxmoup",
-  "exported_at": "2026-12-14T11:30:16.606Z",
+  "exported_at": "2026-12-14T11:31:55.707Z",
   "make_videos": true,
   "videos": []
 }
