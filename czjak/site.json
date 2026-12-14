@@ -5,7 +5,7 @@
   "template": "c20-chootherescue",
   "char_style": "cutout",
   "domain": "czjakbnb.lol",
-  "ca": "TBA",
+  "ca": "0xa00350226d21b421332401c614f9cd8ad5a67777",
   "chain": "bsc",
   "theme_mode": "preset",
   "theme_preset": "bnb-gold",
@@ -53,14 +53,14 @@
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://pancakeswap.finance/",
-    "chart_page": "https://dexscreener.com/bsc",
-    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xa00350226d21b421332401c614f9cd8ad5a67777",
+    "chart_page": "https://dexscreener.com/bsc/0xa00350226d21b421332401c614f9cd8ad5a67777",
+    "chart_embed": "https://dexscreener.com/bsc/0xa00350226d21b421332401c614f9cd8ad5a67777?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "BNB Chain"
   },
   "site_slug": "czjak",
   "project_id": "pmxn6svoqxmoup",
-  "exported_at": "2026-12-14T11:31:55.707Z",
+  "exported_at": "2026-12-14T11:37:32.301Z",
   "make_videos": true,
   "videos": []
 }
