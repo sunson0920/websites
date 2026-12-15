@@ -105,3 +105,10 @@ html{scroll-behavior:auto}
 #memes{--len:180vh}
 @media (prefers-reduced-motion:reduce){.candles i{transform:none;animation:none}.curve path{stroke-dashoffset:0;animation:none}.kfloor i,.pod,.last .logo,.res::after,.tape .mq,.l3t .mq,.rec,.onair .live i{animation:none!important}video{display:none!important}}
 @media(max-width:700px){.bug{display:none}.hero .mss-actor{scale:.78;transform-origin:50% 100%}.hero-copy{top:36%}}
+/* perf pass 2 */
+.candles i,.candles i.dn{box-shadow:none}.curve path{filter:none}
+.res::after{display:none}
+.kfloor i{will-change:transform}
+.scan{display:none}
+.hero-word .mss-l{filter:drop-shadow(0 7px 0 #6b4a00)}.hero-word .mss-l:nth-child(3){filter:drop-shadow(0 7px 0 #064d2a)}
+.stats div{text-shadow:none}

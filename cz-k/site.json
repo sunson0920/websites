@@ -48,7 +48,7 @@
   "vercel_a": "",
   "vercel_cname": "",
   "logo": "assets/logo.png",
-  "banner": "assets/banner.png",
+  "banner": "assets/bg-hero.webp",
   "images": [
     "assets/meme1.webp",
     "assets/meme2.webp",
@@ -109,5 +109,6 @@
     "assets/clips/czk_push",
     "assets/clips/czk_hold",
     "assets/clips/czk_dance"
-  ]
+  ],
+  "xposts": "xposts/posts.json"
 }
