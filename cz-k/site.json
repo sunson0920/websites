@@ -31,7 +31,7 @@
   ],
   "tagline": "",
   "about": "If CZ ’s life were a stock! Then let’s take a look at the candlestick chart of CZ’s life!",
-  "x_url": "",
+  "x_url": "https://x.com/czlinechart",
   "tg_url": "",
   "ref_x_url": "https://x.com/BNC168/status/2132739969211072574",
   "socials": [],
@@ -63,7 +63,7 @@
   },
   "site_slug": "cz-k",
   "project_id": "pmxomz2m3m1iot",
-  "exported_at": "2026-12-15T11:46:43.479Z",
-  "make_videos": false,
+  "exported_at": "2026-12-15T11:48:09.931Z",
+  "make_videos": true,
   "videos": []
 }
