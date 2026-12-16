@@ -1,6 +1,6 @@
 document.documentElement.classList.add('js');
 (() => {
-  const CA = '0xbf78f2356Ca09495f9864CBf80c363fEB5c17777';
+  const CA = '0x404e578ba367468a98cd50572d02c6be73a67777';
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const toast = document.getElementById('toast');
   const say = m => { toast.textContent = m; toast.classList.add('show'); clearTimeout(say.t); say.t = setTimeout(() => toast.classList.remove('show'), 1900); };
