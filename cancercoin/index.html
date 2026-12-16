@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CancerCoin ($CANCERCOIN) | BNB Chain</title>
+<meta name="description" content="CancerCoin ($CANCERCOIN) is a community memecoin on BNB Chain, from CZ's post: We were suppose to cure cancer and explore the galaxy...">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CancerCoin ($CANCERCOIN)">
+<meta property="og:description" content="CancerCoin ($CANCERCOIN), from CZ's post: We were suppose to cure cancer and explore the galaxy... BNB Chain.">
+<meta property="og:url" content="https://cancercoin-bnb.netlify.app/">
+<meta property="og:image" content="https://cancercoin-bnb.netlify.app/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CancerCoin ($CANCERCOIN)">
+<meta name="twitter:image" content="https://cancercoin-bnb.netlify.app/img/og.jpg">
+<meta name="theme-color" content="#070406">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" as="image" href="img/cancercoin-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow g1"></span><span class="bg-glow g2"></span><span class="bg-rays"></span></div>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"><span id="prog"></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="img/cancercoin-logo-256.png" width="44" height="44" alt="CancerCoin logo"><span>CancerCoin</span></a>
+  <nav aria-label="Main">
+    <a href="#promise">Posts</a><a href="#half">The Narrative</a><a href="#token">Token</a><a href="#buy">How to Buy</a><a href="#voices">Voices</a>
+  </nav>
+  <a class="btn btn-gold sm" href="https://flap.sh/bnb/0xbf78f2356ca09495f9864cbf80c363feb5c17777" target="_blank" rel="noopener">Buy $CANCERCOIN</a>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow enter" style="--i:0"><span class="ribbon-dot"></span>Launched on Flap &middot; <b>BNB Chain</b></p>
+      <h1>
+        <span class="hl enter" style="--i:1">Cancer</span>
+        <span class="hl gold-text enter" style="--i:2">Coin</span>
+      </h1>
+      <p class="lede enter" style="--i:3">CZ wrote, &ldquo;We were suppose to cure cancer and explore the galaxy...&rdquo; <strong>CancerCoin</strong> is the coin from that post.</p>
+      <div class="actions enter" style="--i:4">
+        <a class="btn btn-gold" href="https://flap.sh/bnb/0xbf78f2356ca09495f9864cbf80c363feb5c17777" target="_blank" rel="noopener">Buy on Flap</a>
+        <a class="btn btn-pink" href="https://pancakeswap.finance/swap?outputCurrency=0xbf78f2356Ca09495f9864CBf80c363fEB5c17777" target="_blank" rel="noopener">Swap on PancakeSwap</a>
+        <a class="btn btn-line" href="https://dexscreener.com/bsc/0xbf78f2356Ca09495f9864CBf80c363fEB5c17777" target="_blank" rel="noopener">Live Chart</a>
+      </div>
+      <div class="ca enter" style="--i:5">
+        <span class="ca-tag">CA</span>
+        <code id="ca">0xbf78f2356Ca09495f9864CBf80c363fEB5c17777</code>
+        <button type="button" class="copy" data-copy>Copy</button>
+      </div>
+    </div>
+
+    <div class="hero-art enter" style="--i:2">
+      <div class="orbit o1" aria-hidden="true"></div>
+      <div class="orbit o2" aria-hidden="true"></div>
+      <div class="halo" aria-hidden="true"></div>
+      <div class="coin" id="coin">
+        <img src="img/cancercoin-logo.png" width="512" height="512" alt="CancerCoin official logo: gold coin with a pink awareness ribbon">
+        <span class="shine" aria-hidden="true"></span>
+      </div>
+      <div class="seal" aria-hidden="true"><span>$CANCERCOIN</span><span>BNB CHAIN</span></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="mq-track">
+      <span>CANCERCOIN</span><i></i><span>CURE CANCER</span><i></i><span>CANCERCOIN</span><i></i><span>BNB CHAIN</span><i></i>
+      <span>CANCERCOIN</span><i></i><span>CURE CANCER</span><i></i><span>CANCERCOIN</span><i></i><span>BNB CHAIN</span><i></i>
+      <span>CANCERCOIN</span><i></i><span>CURE CANCER</span><i></i><span>CANCERCOIN</span><i></i><span>BNB CHAIN</span><i></i>
+      <span>CANCERCOIN</span><i></i><span>CURE CANCER</span><i></i><span>CANCERCOIN</span><i></i><span>BNB CHAIN</span><i></i>
+    </div>
+  </div>
+
+  <!-- THE PROMISE: two posts -->
+  <section class="promise" id="promise">
+    <div class="sec-head">
+      <p class="label reveal">CancerCoin</p>
+      <h2 class="reveal">CancerCoin</h2>
+      <p class="sub reveal">&ldquo;We were suppose to cure cancer and explore the galaxy...&rdquo;</p>
+    </div>
+    <div class="thread">
+      <span class="thread-line" aria-hidden="true"></span>
+      <a class="post post-cz reveal" href="https://x.com/cancercoinx" target="_blank" rel="noopener">
+        <div class="post-top"><span class="avatar av-cz">CZ</span><div><b>CZ</b><small>@cz_binance</small></div><span class="post-x">View on X</span></div>
+        <blockquote class="big">&ldquo;We were suppose to cure cancer and explore the galaxy...&rdquo;</blockquote>
+        <p class="post-foot">The main post</p>
+      </a>
+      <a class="post post-elon reveal" href="https://x.com/cancercoinx" target="_blank" rel="noopener">
+        <div class="post-top"><span class="avatar av-elon">E</span><div><b>Elon Musk</b><small>@elonmusk &middot; replying to @cz_binance</small></div><span class="post-x">View on X</span></div>
+        <blockquote>&ldquo;Both will happen&rdquo;</blockquote>
+        <p class="post-foot">A reply to CZ</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- THE CURE HALF -->
+  <section class="half" id="half">
+    <div class="half-art reveal">
+      <div class="half-frame">
+        <img src="img/cancercoin-logo.png" width="512" height="512" alt="CancerCoin gold coin and pink ribbon" loading="lazy">
+      </div>
+    </div>
+    <div class="half-copy">
+      <p class="label reveal">The Narrative</p>
+      <h2 class="reveal">CancerCoin stands for curing cancer.</h2>
+      <div class="halves">
+        <div class="halfcard on reveal"><span class="hn">01</span><h3>Cure cancer</h3><p>The pink ribbon on a gold coin. This is the half CancerCoin stands for: hope, awareness, and a community that believes it can happen.</p></div>
+        <div class="halfcard reveal"><span class="hn">02</span><h3>Explore the galaxy</h3><p>The other half of CZ&rsquo;s line. CancerCoin stays with the cure.</p></div>
+      </div>
+      <p class="reveal muted">CancerCoin is a community memecoin. It is not a charity, not a medical project, and not affiliated with CZ, Binance, Elon Musk, or X.</p>
+    </div>
+  </section>
+
+  <!-- TOKEN -->
+  <section class="token" id="token">
+    <div class="sec-head">
+      <p class="label reveal">Token Info</p>
+      <h2 class="reveal">The coin, on record</h2>
+    </div>
+    <div class="ledger reveal">
+      <div class="ledger-coin"><img src="img/cancercoin-logo-256.png" width="150" height="150" alt="" loading="lazy"></div>
+      <dl class="specs">
+        <div><dt>Name</dt><dd>CancerCoin</dd></div>
+        <div><dt>Ticker</dt><dd>$CANCERCOIN</dd></div>
+        <div><dt>Network</dt><dd class="gold">BNB Chain (BEP-20)</dd></div>
+        <div><dt>Launchpad</dt><dd>Flap</dd></div>
+        <div><dt>Pair</dt><dd>CANCERCOIN / WBNB</dd></div>
+        <div><dt>Chart</dt><dd><a href="https://dexscreener.com/bsc/0xbf78f2356Ca09495f9864CBf80c363fEB5c17777" target="_blank" rel="noopener">Dexscreener</a></dd></div>
+      </dl>
+      <div class="ledger-ca">
+        <span class="ca-tag">Contract</span>
+        <code>0xbf78f2356Ca09495f9864CBf80c363fEB5c17777</code>
+        <div class="ledger-links">
+          <button type="button" class="copy" data-copy>Copy CA</button>
+          <a href="https://bscscan.com/token/0xbf78f2356Ca09495f9864CBf80c363fEB5c17777" target="_blank" rel="noopener">BscScan</a>
+          <a href="https://gmgn.ai/bsc/token/0xbf78f2356ca09495f9864cbf80c363feb5c17777" target="_blank" rel="noopener">GMGN</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO BUY -->
+  <section class="buy" id="buy">
+    <div class="sec-head">
+      <p class="label reveal">How to Buy</p>
+      <h2 class="reveal">Four steps to hold CancerCoin</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="sn">01</span><h3>Get a BNB wallet</h3><p>Install MetaMask, Trust Wallet, Binance Wallet, or OKX Wallet and switch the network to BNB Smart Chain.</p></li>
+      <li class="step reveal"><span class="sn">02</span><h3>Fund it with BNB</h3><p>Send BNB to your wallet. Keep a little extra for gas, which is paid in BNB on BNB Chain.</p></li>
+      <li class="step reveal"><span class="sn">03</span><h3>Check the contract</h3><p>Only <code>0xbf78...7777</code>. Paste the CA yourself and ignore lookalike tokens.</p></li>
+      <li class="step reveal"><span class="sn">04</span><h3>Buy on Flap</h3><p>Open the CancerCoin page on Flap, connect your wallet, enter the BNB amount, and confirm. PancakeSwap works too.</p></li>
+    </ol>
+    <div class="actions center reveal">
+      <a class="btn btn-gold" href="https://flap.sh/bnb/0xbf78f2356ca09495f9864cbf80c363feb5c17777" target="_blank" rel="noopener">Buy on Flap</a>
+      <a class="btn btn-pink" href="https://pancakeswap.finance/swap?outputCurrency=0xbf78f2356Ca09495f9864CBf80c363fEB5c17777" target="_blank" rel="noopener">PancakeSwap</a>
+      <a class="btn btn-line" href="https://dexscreener.com/bsc/0xbf78f2356Ca09495f9864CBf80c363fEB5c17777" target="_blank" rel="noopener">View Chart</a>
+    </div>
+  </section>
+
+  <!-- VOICES / SOCIALS -->
+  <section class="voices" id="voices">
+    <div class="sec-head">
+      <p class="label reveal">On X</p>
+      <h2 class="reveal">CancerCoin on X</h2>
+    </div>
+    <div class="voice-grid">
+      <a class="voice reveal" href="https://x.com/cancercoinx" target="_blank" rel="noopener">
+        <span class="v-k">CZ on X</span>
+        <span class="v-q">&ldquo;We were suppose to cure cancer and explore the galaxy...&rdquo;</span>
+        <span class="v-go">Open post</span>
+      </a>
+      <a class="voice reveal" href="https://x.com/cancercoinx" target="_blank" rel="noopener">
+        <span class="v-k">Elon Musk on X</span>
+        <span class="v-q">&ldquo;Both will happen&rdquo;</span>
+        <span class="v-go">Open post</span>
+      </a>
+      <a class="voice reveal" href="https://t.me/TBA" target="_blank" rel="noopener">
+        <span class="v-k">Telegram</span>
+        <span class="v-q">Community chat, coming soon</span>
+        <span class="v-go">Join</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-coin reveal"><img src="img/cancercoin-logo-256.png" width="120" height="120" alt="CancerCoin logo" loading="lazy"></div>
+  <h2 class="reveal gold-text">CancerCoin</h2>
+  <div class="foot-links reveal">
+    <a href="https://x.com/cancercoinx" target="_blank" rel="noopener">X: CZ post</a>
+    <a href="https://x.com/cancercoinx" target="_blank" rel="noopener">X: Elon reply</a>
+    <a href="https://t.me/TBA" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://dexscreener.com/bsc/0xbf78f2356Ca09495f9864CBf80c363fEB5c17777" target="_blank" rel="noopener">Dexscreener</a>
+    <a href="https://bscscan.com/token/0xbf78f2356Ca09495f9864CBf80c363fEB5c17777" target="_blank" rel="noopener">BscScan</a>
+    <a class="gold" href="https://flap.sh/bnb/0xbf78f2356ca09495f9864cbf80c363feb5c17777" target="_blank" rel="noopener">Flap</a>
+  </div>
+  <p class="fine">CA: 0xbf78f2356Ca09495f9864CBf80c363fEB5c17777</p>
+  <p class="fine">&copy; 2026 CancerCoin ($CANCERCOIN). Community memecoin on BNB Chain. Not affiliated with CZ, Binance, Elon Musk, or X. Memecoins are volatile; nothing here is financial advice.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
