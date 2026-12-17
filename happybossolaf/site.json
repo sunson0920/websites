@@ -58,14 +58,14 @@
     {
       "slot": "bg",
       "selector": "#s-vitalik",
-      "src": "assets/stage4-vitalik-v3.mp4",
-      "poster": "assets/stage4-vitalik-v3.webp"
+      "src": "assets/stage4-vitalik-v4.mp4",
+      "poster": "assets/stage4-vitalik-v4.webp"
     },
     {
       "slot": "bg",
       "selector": "#s-murad",
-      "src": "assets/stage5-murad-v3.mp4",
-      "poster": "assets/stage5-murad-v3.webp"
+      "src": "assets/stage5-murad-v4.mp4",
+      "poster": "assets/stage5-murad-v4.webp"
     },
     {
       "slot": "bg",
