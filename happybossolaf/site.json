@@ -1,0 +1,38 @@
+{
+  "name": "Boss Olaf",
+  "ticker": "",
+  "handle": "happybossolaf",
+  "site_type": "account",
+  "chain": "",
+  "ca": "",
+  "design_mode": "ai",
+  "custom_design": true,
+  "archetype": "corporate-hq-elevator",
+  "links": {
+    "x": "https://x.com/happybossolaf",
+    "telegram": "https://t.me/olaf0920"
+  },
+  "logo": "assets/logo.jpg",
+  "banner": "assets/banner.webp",
+  "images": [
+    "assets/char-ceo.webp",
+    "assets/p-cz.webp",
+    "assets/p-vitalik.webp",
+    "assets/p-murad.webp",
+    "assets/p-tao.webp",
+    "assets/elon-merger.webp",
+    "assets/elon-armor.webp",
+    "assets/elon-cybertruck.webp",
+    "assets/bnb-report.webp",
+    "assets/tao-stage.webp",
+    "assets/sheep-2027.webp",
+    "assets/sheep-dip.webp",
+    "assets/x-video.webp",
+    "assets/framed/char-ceo.webp"
+  ],
+  "backgrounds": [
+    "assets/gpt-bg1.webp"
+  ],
+  "videos": [],
+  "copy_overrides": {}
+}
