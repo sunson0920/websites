@@ -51,15 +51,28 @@
   "banner": "assets/banner.webp",
   "images": [
     "assets/banner.webp",
-    "assets/logo.png"
+    "assets/logo.png",
+    "assets/meme1.webp",
+    "assets/meme2.webp",
+    "assets/meme3.webp",
+    "assets/meme4.webp",
+    "assets/meme5.webp",
+    "assets/meme6.webp",
+    "assets/meme7.webp",
+    "assets/meme8.webp",
+    "assets/meme9.webp"
   ],
   "characters": [
-    "assets/char1.webp"
+    "assets/char1.webp",
+    "assets/char2.webp",
+    "assets/char3.webp",
+    "assets/char4.webp"
   ],
   "backgrounds": [
     "assets/gpt-bg1.webp",
     "assets/gpt-bg2.webp",
-    "assets/gpt-bg3.webp"
+    "assets/gpt-bg3.webp",
+    "assets/gpt-bg4.webp"
   ],
   "resolved": {
     "dex_name": "PancakeSwap",
@@ -74,11 +87,41 @@
   "project_id": "pmxqxsb26o8j9s",
   "exported_at": "2026-12-17T02:26:39.793Z",
   "make_videos": true,
-  "videos": [],
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#hero",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#lore",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#summit",
+      "src": "assets/vid-bg3.mp4",
+      "poster": "assets/vid-bg3.webp"
+    }
+  ],
   "custom_design": true,
   "copy_overrides": {
     "hero_title": "$GOAT",
     "hero_sub": "Greatest Of All Time. Climb to the summit.",
     "about": "Mountain goats climb where nobody else dares. The Yellow Goat keeps climbing."
-  }
+  },
+  "actions": [
+    "assets/act-summit-leap.webm",
+    "assets/act-candle-snack.webm",
+    "assets/act-crown-goat.webm"
+  ],
+  "framed": [
+    "assets/framed/char1.webp",
+    "assets/framed/char2.webp",
+    "assets/framed/char3.webp",
+    "assets/framed/char4.webp"
+  ]
 }
