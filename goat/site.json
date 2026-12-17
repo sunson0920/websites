@@ -29,8 +29,8 @@
       "host": "www.yellowgoat.lol"
     }
   ],
-  "tagline": "",
-  "about": "The Yellow Goat\n",
+  "tagline": "Greatest Of All Time. Climb to the summit.",
+  "about": "The Yellow Goat ($GOAT) - Greatest Of All Time. A climb up the golden cliffs from base camp to the summit.",
   "x_url": "https://x.com/yellowgoatx",
   "tg_url": "",
   "ref_x_url": "",
@@ -49,9 +49,18 @@
   "vercel_cname": "",
   "logo": "assets/logo.png",
   "banner": "assets/banner.webp",
-  "images": [],
-  "characters": [],
-  "backgrounds": [],
+  "images": [
+    "assets/banner.webp",
+    "assets/logo.png"
+  ],
+  "characters": [
+    "assets/char1.webp"
+  ],
+  "backgrounds": [
+    "assets/gpt-bg1.webp",
+    "assets/gpt-bg2.webp",
+    "assets/gpt-bg3.webp"
+  ],
   "resolved": {
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
@@ -65,5 +74,11 @@
   "project_id": "pmxqxsb26o8j9s",
   "exported_at": "2026-12-17T02:26:39.793Z",
   "make_videos": true,
-  "videos": []
+  "videos": [],
+  "custom_design": true,
+  "copy_overrides": {
+    "hero_title": "$GOAT",
+    "hero_sub": "Greatest Of All Time. Climb to the summit.",
+    "about": "Mountain goats climb where nobody else dares. The Yellow Goat keeps climbing."
+  }
 }
