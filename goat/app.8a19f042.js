@@ -26,6 +26,7 @@ function upd(){tick=false;var y=scrollY,max=document.documentElement.scrollHeigh
   var idx=0;secs.forEach(function(s,i){if(s.getBoundingClientRect().top<innerHeight*.5)idx=i});camp.textContent=names[Math.min(idx,names.length-1)]}
  if(!reduce){layers.forEach(function(l,i){l.style.transform='translate3d(0,'+(y*(.05+i*.1))+'px,0)'});
   bgs.forEach(function(b){var r=b.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)b.style.transform='translate3d(0,'+(-r.top*.12)+'px,0) scale(1.15)'})}
+ $$('.scene-act .act,.float-char').forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight&&!reduce){var k=(r.top+r.height/2-innerHeight/2)/innerHeight;e.style.transform='translate3d(0,'+(k*-34).toFixed(1)+'px,0)'}});
  if(rope&&trail){var r=trail.getBoundingClientRect(),q=Math.max(0,Math.min(1,(innerHeight*.7-r.top)/r.height));rope.style.strokeDashoffset=0;rope.parentNode.style.clipPath='inset(0 0 '+((1-q)*100)+'% 0)'}
 }
 addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();

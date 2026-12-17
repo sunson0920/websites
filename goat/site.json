@@ -96,13 +96,13 @@
     },
     {
       "slot": "bg",
-      "selector": "#lore",
+      "selector": "#trail",
       "src": "assets/vid-bg2.mp4",
       "poster": "assets/vid-bg2.webp"
     },
     {
       "slot": "bg",
-      "selector": "#summit",
+      "selector": "#hall",
       "src": "assets/vid-bg3.mp4",
       "poster": "assets/vid-bg3.webp"
     }
@@ -114,9 +114,9 @@
     "about": "Mountain goats climb where nobody else dares. The Yellow Goat keeps climbing."
   },
   "actions": [
-    "assets/act-summit-leap.webm",
-    "assets/act-candle-snack.webm",
-    "assets/act-crown-goat.webm"
+    "assets/act-leap.webm",
+    "assets/act-headbutt.webm",
+    "assets/act-summit.webm"
   ],
   "framed": [
     "assets/framed/char1.webp",
