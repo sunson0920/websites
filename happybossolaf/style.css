@@ -63,3 +63,9 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button{fon
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.stage-ui{opacity:1;transform:none}}.stage{isolation:auto}.stage-vid{z-index:0}.stage-shade{z-index:1}.stage-ui{z-index:2}.actor{z-index:2}.dz{z-index:70}
 .close-d{position:sticky;top:0;float:right;margin:-10px -60px 0 0;z-index:3}
 @media(max-width:900px){.dz{padding-top:80px}.close-d{margin:-6px 0 0 0}}
+
+.walker{position:fixed;left:0;bottom:4px;z-index:50;width:clamp(80px,8vw,130px);pointer-events:none;will-change:transform;transition:opacity .3s}
+.walker video,.walker img{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 12px rgba(0,0,0,.5))}
+.walker.flip video,.walker.flip img{transform:scaleX(-1)}
+body.dz-open .walker{opacity:0}
+

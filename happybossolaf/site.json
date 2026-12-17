@@ -58,49 +58,42 @@
     {
       "slot": "bg",
       "selector": "#s-vitalik",
-      "src": "assets/vid-bg2.mp4",
-      "poster": "assets/gpt-bg2.webp",
-      "temporary": true
+      "src": "assets/stage4-vitalik.mp4",
+      "poster": "assets/stage4-vitalik.webp"
     },
     {
       "slot": "bg",
       "selector": "#s-murad",
-      "src": "assets/vid-bg3.mp4",
-      "poster": "assets/gpt-bg4.webp",
-      "temporary": true
+      "src": "assets/stage5-murad.mp4",
+      "poster": "assets/stage5-murad.webp"
     },
     {
       "slot": "bg",
       "selector": "#s-tao",
-      "src": "assets/vid-bg1.mp4",
-      "poster": "assets/gpt-bg1.webp",
-      "temporary": true
+      "src": "assets/stage6-tao.mp4",
+      "poster": "assets/stage6-tao.webp"
     },
     {
       "slot": "bg",
       "selector": "#s-summit",
-      "src": "assets/vid-bg4.mp4",
-      "poster": "assets/gpt-bg3.webp",
-      "temporary": true
+      "src": "assets/stage7-summit.mp4",
+      "poster": "assets/stage7-summit.webp"
     }
   ],
   "copy_overrides": {},
   "character_clips": [
     {
-      "src": "assets/act-sign.webm",
-      "fallback": "assets/act-sign.webp",
-      "selector": "#s-vitalik"
-    },
-    {
-      "src": "assets/act-candle.webm",
-      "fallback": "assets/act-candle.webp",
-      "selector": "#s-murad"
-    },
-    {
-      "src": "assets/act-brief.webm",
-      "fallback": "assets/act-brief.webp",
-      "selector": "#s-tao"
+      "src": "assets/char-walk.webm",
+      "fallback": "assets/char-walk.webp",
+      "selector": ".walker",
+      "role": "scroll-walker"
     }
   ],
-  "make_videos": true
+  "make_videos": true,
+  "unused_assets_kept": [
+    "assets/act-sign.*",
+    "assets/act-brief.*",
+    "assets/act-candle.*",
+    "assets/vid-bg1-4.mp4"
+  ]
 }
