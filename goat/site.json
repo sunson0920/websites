@@ -14,7 +14,7 @@
   "theme_primary": "#9945FF",
   "theme_secondary": "#14F195",
   "theme": "auto",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -31,7 +31,7 @@
   ],
   "tagline": "",
   "about": "The Yellow Goat\n",
-  "x_url": "",
+  "x_url": "https://x.com/yellowgoatx",
   "tg_url": "",
   "ref_x_url": "",
   "socials": [],
@@ -63,7 +63,7 @@
   },
   "site_slug": "goat",
   "project_id": "pmxqxsb26o8j9s",
-  "exported_at": "2026-12-17T02:24:55.966Z",
+  "exported_at": "2026-12-17T02:26:39.793Z",
   "make_videos": true,
   "videos": []
 }
