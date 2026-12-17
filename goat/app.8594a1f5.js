@@ -14,7 +14,7 @@ $$('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 $$('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*60+'ms';io.observe(el)});
 /* dust (capped) */
-var d=$('.dust');if(d&&!reduce){for(var i=0;i<18;i++){var p=document.createElement('i');p.style.left=Math.random()*100+'%';p.style.top=(60+Math.random()*50)+'vh';p.style.animationDuration=(14+Math.random()*16)+'s';p.style.animationDelay=-Math.random()*20+'s';d.appendChild(p)}}
+var d=$('.dust');if(d&&!reduce){for(var i=0;i<8;i++){var p=document.createElement('i');p.style.left=Math.random()*100+'%';p.style.top=(60+Math.random()*50)+'vh';p.style.animationDuration=(14+Math.random()*16)+'s';p.style.animationDelay=-Math.random()*20+'s';d.appendChild(p)}}
 /* scroll: progress, altitude, parallax, rope */
 var bar=$('.bar'),fill=$('.alt .fill'),dot=$('.alt .dot'),mv=$('#mval'),camp=$('#mcamp'),layers=$$('.layer'),bgs=$$('.bgimg'),rope=$('.rope path'),trail=$('.trail');
 var names=['BASE CAMP','CAMP I','CAMP II','CAMP III','SUMMIT'],secs=$$('main > section');
