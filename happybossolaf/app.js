@@ -11,3 +11,11 @@ const r=arch.getBoundingClientRect(),tot=arch.offsetHeight-h;if(r.top<h&&r.botto
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
 if(!rm&&matchMedia('(pointer:fine)').matches)document.querySelectorAll('.tilt').forEach(el=>{el.addEventListener('pointermove',e=>{const b=el.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;el.style.transform='perspective(800px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateZ(6px)'});el.addEventListener('pointerleave',()=>{el.style.transform=''})});
 })();
+(()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const webm=document.createElement('video').canPlayType('video/webm; codecs="vp9"');
+document.querySelectorAll('video.act').forEach(v=>{if(!webm||rm){const i=new Image();i.src=rm?v.poster:v.dataset.fallback;i.alt=v.getAttribute('aria-label')||'';i.loading='lazy';v.replaceWith(i)}});
+if(rm)return;const vis=new Map();const vids=[...document.querySelectorAll('video.lazyv')];
+function sched(){const c=[...vis.entries()].filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,2).map(e=>e[0]);
+vids.forEach(v=>{if(c.includes(v)){if(v.preload!=='auto'){v.preload='auto'}if(v.paused)v.play().catch(()=>{})}else if(!v.paused)v.pause()})}
+const io=new IntersectionObserver(es=>{es.forEach(e=>vis.set(e.target,e.isIntersecting?e.intersectionRatio:0));sched()},{threshold:[0,.1,.25,.5,.75,1]});
+vids.forEach(v=>io.observe(v));document.addEventListener('visibilitychange',()=>{if(document.hidden)vids.forEach(v=>v.pause());else sched()});})();

@@ -31,8 +31,54 @@
     "assets/framed/char-ceo.webp"
   ],
   "backgrounds": [
-    "assets/gpt-bg1.webp"
+    "assets/gpt-bg1.webp",
+    "assets/gpt-bg2.webp",
+    "assets/gpt-bg3.webp",
+    "assets/gpt-bg4.webp"
   ],
-  "videos": [],
-  "copy_overrides": {}
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#lobby",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/gpt-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#hall",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/gpt-bg2.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#archive",
+      "src": "assets/vid-bg3.mp4",
+      "poster": "assets/gpt-bg4.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#roof",
+      "src": "assets/vid-bg4.mp4",
+      "poster": "assets/gpt-bg3.webp"
+    }
+  ],
+  "copy_overrides": {},
+  "character_clips": [
+    {
+      "src": "assets/act-sign.webm",
+      "fallback": "assets/act-sign.webp",
+      "selector": "#mission"
+    },
+    {
+      "src": "assets/act-brief.webm",
+      "fallback": "assets/act-brief.webp",
+      "selector": "#hall"
+    },
+    {
+      "src": "assets/act-candle.webm",
+      "fallback": "assets/act-candle.webp",
+      "selector": "#roof"
+    }
+  ],
+  "make_videos": true
 }

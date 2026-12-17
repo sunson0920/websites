@@ -1,0 +1,74 @@
+{
+  "site": "happybossolaf",
+  "account": "@happybossolaf",
+  "kind": "account",
+  "generated": "2026-12-16",
+  "note": "Account/brand posts for Boss Olaf. Not a coin: no CA post by request. Drafts only; never auto-posted.",
+  "posts": [
+    {
+      "id": "pinned-site",
+      "pinned": true,
+      "type": "pinned",
+      "text": "Welcome to Olaf Ice Company HQ ❄️\n\nBoss Olaf's official site is live. Take the elevator from the lobby to the moon.\n\nBelieve and Prepare.\nhttps://happybossolaf.vercel.app\n\n#BossOlaf #Bittensor #TAO #AIagents",
+      "media": [
+        "assets/char-ceo.webp"
+      ]
+    },
+    {
+      "id": "mission",
+      "type": "mission",
+      "text": "Two words, one operating system:\n\nBelieve in where AI × blockchain is going.\nPrepare with security, discipline and patience.\n\nThat's how we build wealth in the Bittensor eco-system. ❄️\n\n#BelieveAndPrepare #Bittensor #TAO",
+      "media": [
+        "assets/banner.webp"
+      ]
+    },
+    {
+      "id": "elon",
+      "type": "spotlight",
+      "text": "Hall of Conviction, Dossier 01: @elonmusk\n\nFirst principles. Multi-planetary scale. Frontier tech. Bold execution.\n\nMy first post here was \"I believe @elonmusk\". Belief first, then preparation.\n\nhttps://happybossolaf.vercel.app/#hall\n\n#ElonMusk #SpaceX #BossOlaf",
+      "media": [
+        "assets/elon-merger.webp"
+      ]
+    },
+    {
+      "id": "cz",
+      "type": "spotlight",
+      "text": "Dossier 02: @cz_binance\n\nBUIDL through bear markets. Grow the ecosystem. Prepare for post-quantum before it's urgent. Protect capital first.\n\nThe builder's half of \"Believe and Prepare.\"\n\nhttps://happybossolaf.vercel.app/#hall\n\n#CZ #BNBChain #BUIDL",
+      "media": [
+        "assets/p-cz.webp"
+      ]
+    },
+    {
+      "id": "vitalik",
+      "type": "spotlight",
+      "text": "Dossier 03: @VitalikButerin\n\nCredible neutrality. Real decentralization. A clear security target. Post-quantum resilience.\n\nEthereum Bull, V GOD. ❄️\n\nhttps://happybossolaf.vercel.app/#hall\n\n#Ethereum #Vitalik #PostQuantum",
+      "media": [
+        "assets/p-vitalik.webp"
+      ]
+    },
+    {
+      "id": "murad",
+      "type": "spotlight",
+      "text": "Dossier 04: @MustStopMurad\n\n\"Community will be the only thing that matters in the end.\" I agree.\n\nConviction over noise. I believe crypto surges again in 2027, driven by AI agents.\n\nhttps://happybossolaf.vercel.app/#hall\n\n#Murad #Community #Crypto2027",
+      "media": [
+        "assets/p-murad.webp"
+      ]
+    },
+    {
+      "id": "tao",
+      "type": "spotlight",
+      "text": "Dossier 05: Bittensor\n\nDecentralized intelligence. AI agents everywhere. Security first: I've been hacked in this ecosystem, so I harden everything now.\n\nThe TAO ecosystem's security has to keep evolving.\n\nhttps://happybossolaf.vercel.app/#hall\n\n#Bittensor #TAO #DecentralizedAI",
+      "media": [
+        "assets/p-tao.webp"
+      ]
+    },
+    {
+      "id": "rooftop",
+      "type": "community",
+      "text": "From the lobby to the rooftop, every floor of Olaf Ice Company HQ is a lesson in conviction. 🚀🌕\n\nFollow along and join the Telegram:\nt.me/olaf0920\n\n#BossOlaf #BelieveAndPrepare #AIagents",
+      "media": [
+        "assets/gpt-bg3.webp"
+      ]
+    }
+  ]
+}

@@ -84,3 +84,20 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
 @media(max-width:560px){.m-cards,.pillars{grid-template-columns:1fr}.moon{width:120px;height:120px}.ex img{height:220px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}@media(max-width:1000px){.elev{top:auto;bottom:16px;transform:none;opacity:.85}}
 .marq{margin:-10px 0 0}.marq-wrap{overflow:hidden}
+
+.lobby-bg{background:none}
+.secbg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.mss-bgvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.bgshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,42,.82),rgba(6,16,42,.6) 40%,rgba(6,16,42,.88))}
+.hall>*:not(.secbg),.roof>*:not(.secbg),.arch-pin>*:not(.secbg){position:relative;z-index:1}
+.roof .moon,.roof .rocket{position:absolute}.roof .aurora{position:absolute}
+.hall{position:relative}
+.actor{pointer-events:none;z-index:3}.actor video,.actor img{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 24px rgba(0,0,0,.45))}
+.a-mission{width:220px;margin:28px auto -10px}
+.a-hall{position:absolute!important;right:6vw;top:90px;width:200px}
+.a-roof{position:absolute!important;right:8%;bottom:6%;width:230px}
+@media(min-width:1001px){.a-mission{position:absolute;right:5vw;top:110px;margin:0}}
+@media(max-width:1000px){.a-hall{position:relative!important;right:auto;top:auto;margin:0 auto 20px;width:160px}.a-roof{width:150px;right:4%;bottom:2%}.moon{right:6%}}
+
+.roof .moon{display:none}
+@media(max-width:1000px){.roof .rocket{display:none}}
