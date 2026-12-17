@@ -1,34 +1,34 @@
 {
   "format": "meme-site-studio/site@1",
-  "name": "Naidan",
-  "ticker": "奶蛋",
-  "template": "c84-pfrogz-ratchet-hill",
-  "char_style": "cutout",
-  "domain": "naidancoin.lol",
-  "ca": "0xc5edd3a62a8afc06ed37d1ee999d6f8f03bf448f",
+  "name": "祥绵绵",
+  "ticker": "祥绵绵",
+  "template": "ai",
+  "char_style": "framed",
+  "domain": "sheepcoinbnb.lol",
+  "ca": "TBA",
   "chain": "bsc",
-  "theme_mode": "preset",
-  "theme_preset": "bnb-gold",
-  "theme_primary": "#f0b90b",
-  "theme_secondary": "#f8d12f",
-  "domain_status": "live",
+  "theme_mode": "auto",
+  "theme_preset": "",
+  "theme_primary": "#9945FF",
+  "theme_secondary": "#14F195",
+  "domain_status": "not_connected",
   "dns_records": [
     {
       "type": "A",
       "name": "@",
       "value": "76.76.21.21",
-      "host": "naidancoin.lol"
+      "host": "sheepcoinbnb.lol"
     },
     {
       "type": "CNAME",
       "name": "www",
       "value": "cname.vercel-dns.com",
-      "host": "www.naidancoin.lol"
+      "host": "www.sheepcoinbnb.lol"
     }
   ],
   "tagline": "",
-  "about": "I’m just a NaiDan.\n",
-  "x_url": "https://x.com/naidancoin",
+  "about": "祥绵绵c位，而且也是最可爱的。\n",
+  "x_url": "",
   "tg_url": "",
   "ref_x_url": "",
   "socials": [],
@@ -71,14 +71,17 @@
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xc5edd3a62a8afc06ed37d1ee999d6f8f03bf448f",
-    "chart_page": "https://dexscreener.com/bsc/0xc5edd3a62a8afc06ed37d1ee999d6f8f03bf448f",
-    "chart_embed": "https://dexscreener.com/bsc/0xc5edd3a62a8afc06ed37d1ee999d6f8f03bf448f?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://pancakeswap.finance/",
+    "chart_page": "https://dexscreener.com/bsc",
+    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "BNB Chain"
   },
   "site_slug": "token",
-  "project_id": "pmxdjvtcnq333q",
-  "exported_at": "2026-12-07T18:32:57.735Z",
-  "make_videos": false,
-  "videos": []
+  "project_id": "pmxrftcnahx13h",
+  "exported_at": "2026-12-17T10:49:37.771Z",
+  "make_videos": true,
+  "videos": [],
+  "design_mode": "ai",
+  "base_template": "ut-hyperinu",
+  "theme": "auto"
 }
