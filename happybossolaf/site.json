@@ -16,9 +16,9 @@
   "banner": "assets/banner.webp",
   "images": [
     "assets/char-ceo.webp",
-    "assets/p-cz.webp",
-    "assets/p-vitalik.webp",
-    "assets/p-murad.webp",
+    "assets/p-cz-real.webp",
+    "assets/p-vitalik-real.webp",
+    "assets/p-murad-real.webp",
     "assets/p-tao.webp",
     "assets/elon-merger.webp",
     "assets/elon-armor.webp",
@@ -52,20 +52,20 @@
     {
       "slot": "bg",
       "selector": "#s-cz",
-      "src": "assets/stage3-cz.mp4",
-      "poster": "assets/stage3-cz.webp"
+      "src": "assets/stage3-cz-v3.mp4",
+      "poster": "assets/stage3-cz-v3.webp"
     },
     {
       "slot": "bg",
       "selector": "#s-vitalik",
-      "src": "assets/stage4-vitalik.mp4",
-      "poster": "assets/stage4-vitalik.webp"
+      "src": "assets/stage4-vitalik-v3.mp4",
+      "poster": "assets/stage4-vitalik-v3.webp"
     },
     {
       "slot": "bg",
       "selector": "#s-murad",
-      "src": "assets/stage5-murad.mp4",
-      "poster": "assets/stage5-murad.webp"
+      "src": "assets/stage5-murad-v3.mp4",
+      "poster": "assets/stage5-murad-v3.webp"
     },
     {
       "slot": "bg",
