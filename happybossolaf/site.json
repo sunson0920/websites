@@ -7,7 +7,7 @@
   "ca": "",
   "design_mode": "ai",
   "custom_design": true,
-  "archetype": "corporate-hq-elevator",
+  "archetype": "ice-kingdom-stages",
   "links": {
     "x": "https://x.com/happybossolaf",
     "telegram": "https://t.me/olaf0920"
@@ -39,27 +39,49 @@
   "videos": [
     {
       "slot": "bg",
-      "selector": "#lobby",
-      "src": "assets/vid-bg1.mp4",
-      "poster": "assets/gpt-bg1.webp"
+      "selector": "#s-gate",
+      "src": "assets/stage1-gate.mp4",
+      "poster": "assets/stage1-gate.webp"
     },
     {
       "slot": "bg",
-      "selector": "#hall",
+      "selector": "#s-elon",
+      "src": "assets/stage2-elon.mp4",
+      "poster": "assets/stage2-elon.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#s-cz",
+      "src": "assets/stage3-cz.mp4",
+      "poster": "assets/stage3-cz.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#s-vitalik",
       "src": "assets/vid-bg2.mp4",
-      "poster": "assets/gpt-bg2.webp"
+      "poster": "assets/gpt-bg2.webp",
+      "temporary": true
     },
     {
       "slot": "bg",
-      "selector": "#archive",
+      "selector": "#s-murad",
       "src": "assets/vid-bg3.mp4",
-      "poster": "assets/gpt-bg4.webp"
+      "poster": "assets/gpt-bg4.webp",
+      "temporary": true
     },
     {
       "slot": "bg",
-      "selector": "#roof",
+      "selector": "#s-tao",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/gpt-bg1.webp",
+      "temporary": true
+    },
+    {
+      "slot": "bg",
+      "selector": "#s-summit",
       "src": "assets/vid-bg4.mp4",
-      "poster": "assets/gpt-bg3.webp"
+      "poster": "assets/gpt-bg3.webp",
+      "temporary": true
     }
   ],
   "copy_overrides": {},
@@ -67,17 +89,17 @@
     {
       "src": "assets/act-sign.webm",
       "fallback": "assets/act-sign.webp",
-      "selector": "#mission"
-    },
-    {
-      "src": "assets/act-brief.webm",
-      "fallback": "assets/act-brief.webp",
-      "selector": "#hall"
+      "selector": "#s-vitalik"
     },
     {
       "src": "assets/act-candle.webm",
       "fallback": "assets/act-candle.webp",
-      "selector": "#roof"
+      "selector": "#s-murad"
+    },
+    {
+      "src": "assets/act-brief.webm",
+      "fallback": "assets/act-brief.webp",
+      "selector": "#s-tao"
     }
   ],
   "make_videos": true
