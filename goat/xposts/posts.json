@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-17T02:36:57Z",
-  "posts": [
+ "generated_at": "2026-12-17T03:06:05Z",
+ "posts": [
+  {
+   "id": "ca-1",
+   "archetype": "official-ca",
+   "pinned": true,
+   "text": "$GOAT, The Yellow Goat, on BNB Chain.\n\nCA: TBA (not live yet, never trust a CA that is not posted here)\n\nbsc:TBA\n\n#GOAT #BNBChain #memecoin",
+   "media": [
     {
-      "id": "ca-1",
-      "archetype": "official-ca",
-      "pinned": true,
-      "text": "$GOAT, The Yellow Goat, on BNB Chain.\n\nCA: TBA (not live yet, never trust a CA that is not posted here)\n\nbsc:TBA\n\n#GOAT #BNBChain #memecoin",
-      "media": [
-        {
-          "type": "image",
-          "src": "xposts/ca-card.jpg"
-        }
-      ],
-      "alt": "$GOAT brand card with the goat character and golden cliffs"
-    },
-    {
-      "id": "lore-1",
-      "archetype": "lore one-liner",
-      "text": "Every legend starts at the bottom of a cliff. The Yellow Goat just keeps climbing.\n\n$GOAT\n\n#GOAT #BSC #memecoin",
-      "media": [
-        {
-          "type": "image",
-          "src": "xposts/lore-cliffs.jpg"
-        }
-      ],
-      "alt": "Golden cliffs at sunrise above the mist"
-    },
-    {
-      "id": "gm-1",
-      "archetype": "gm",
-      "text": "gm climbers. Rope tight, glasses on, eyes up.\n\n$GOAT\n\n#GOAT #BNB #memecoin",
-      "media": [
-        {
-          "type": "image",
-          "src": "xposts/gm.jpg"
-        }
-      ],
-      "alt": "The Yellow Goat character with the text GM, CLIMBERS"
-    },
-    {
-      "id": "meme-1",
-      "archetype": "meme reaction",
-      "text": "Me checking the chart: still climbing.\nMe checking my footing: still climbing.\n\n$GOAT\n\n#GOAT #BSC #memecoin",
-      "media": [
-        {
-          "type": "image",
-          "src": "xposts/meme-still-climbing.jpg"
-        }
-      ],
-      "alt": "The Yellow Goat character with the text STILL CLIMBING"
-    },
-    {
-      "id": "countdown-1",
-      "archetype": "countdown",
-      "text": "Summit view loading. The CA is TBA and we will post it here first.\n\n$GOAT on BNB Chain\n\n#GOAT #BNBChain #memecoin",
-      "media": [
-        {
-          "type": "image",
-          "src": "xposts/countdown.jpg"
-        }
-      ],
-      "alt": "Golden alpine dusk with the text SUMMIT SOON"
-    },
-    {
-      "id": "builder-1",
-      "archetype": "builder update",
-      "text": "The Yellow Goat site is live: base camp to summit, a trail map, and a Hall of GOATs. Climb it.\n\nhttps://yellowgoat.lol\n\n$GOAT #GOAT #BSC #memecoin",
-      "media": [
-        {
-          "type": "image",
-          "src": "xposts/banner-share.jpg"
-        }
-      ],
-      "alt": "The Yellow Goat banner"
+     "type": "image",
+     "src": "xposts/ca-card.jpg"
     }
-  ]
+   ],
+   "alt": "$GOAT brand card with the goat character and golden cliffs"
+  },
+  {
+   "id": "lore-1",
+   "archetype": "lore one-liner",
+   "text": "Every legend starts at the bottom of a cliff. The Yellow Goat just keeps climbing.\n\n$GOAT\n\n#GOAT #BSC #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "xposts/lore-trail.jpg"
+    }
+   ],
+   "alt": "A golden cliff trail winding above the clouds"
+  },
+  {
+   "id": "gm-1",
+   "archetype": "gm",
+   "text": "gm climbers. Rope tight, glasses on, eyes up.\n\n$GOAT\n\n#GOAT #BNB #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "xposts/gm-sunrise.jpg"
+    }
+   ],
+   "alt": "The Yellow Goat climber with a rope at a sunrise cliff"
+  },
+  {
+   "id": "meme-1",
+   "archetype": "meme reaction",
+   "text": "Me checking the chart: still climbing.\nMe checking my footing: still climbing.\n\n$GOAT\n\n#GOAT #BSC #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "assets/meme4.webp"
+    }
+   ],
+   "alt": "Meme: horns up through red candles"
+  },
+  {
+   "id": "countdown-1",
+   "archetype": "countdown",
+   "text": "Summit view loading. The CA is TBA and we will post it here first.\n\n$GOAT on BNB Chain\n\n#GOAT #BNBChain #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "xposts/summit-cave.jpg"
+    }
+   ],
+   "alt": "A glowing crystal cave near the summit"
+  },
+  {
+   "id": "builder-1",
+   "archetype": "builder update",
+   "text": "The Yellow Goat site is live: base camp to summit, a trail map, and a Hall of GOATs. Climb it.\n\nhttps://yellowgoat.lol\n\n$GOAT #GOAT #BSC #memecoin",
+   "media": [
+    {
+     "type": "video",
+     "src": "xposts/summit-flag.mp4"
+    }
+   ],
+   "alt": "The Yellow Goat plants a gold flag on the summit above the clouds"
+  }
+ ]
 }
