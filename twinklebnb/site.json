@@ -1,0 +1,25 @@
+{
+  "format": "meme-site-studio/site@1",
+  "name": "TWINKLE TWINKLE",
+  "ticker": "星星人",
+  "archetype": "starlight-planetarium-blindbox",
+  "domain": "twinklebnb.fun",
+  "ca": "TBA",
+  "chain": "bsc",
+  "tagline": "Born in the dark, shining anyway",
+  "about": "Born in the dark, shining anyway ⭐ I'm 星星人, the little star who turns your wishes into light.",
+  "x_url": "https://x.com/twinklebnbx",
+  "tg_url": "",
+  "dex": "pancakeswap",
+  "dex_name": "PancakeSwap",
+  "buy_url": "https://pancakeswap.finance/",
+  "chart_page": "https://dexscreener.com/bsc",
+  "logo": "assets/logo.png",
+  "images": [
+    "assets/hero-bg.webp",
+    "assets/mascot-cutout.webp",
+    "assets/scene-wish.webp",
+    "assets/scene-blindbox.webp",
+    "assets/scene-gala.webp"
+  ]
+}
