@@ -83,5 +83,7 @@
   "videos": [],
   "design_mode": "ai",
   "base_template": "ut-hyperinu",
-  "theme": "auto"
+  "theme": "auto",
+  "custom_design": true,
+  "archetype": "starlight-planetarium-observatory"
 }
