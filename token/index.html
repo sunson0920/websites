@@ -14,9 +14,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="obs-a1.css">
+<link rel="stylesheet" href="obs-f2.css">
 </head>
 <body>
+<div id="scroll-bar" aria-hidden="true"></div>
 <canvas id="starfield" aria-hidden="true"></canvas>
 
 <header class="obs-nav">
@@ -27,16 +28,25 @@
       <span class="brand-tick">$星星人</span>
     </a>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="#lore">Observatory</a>
+      <a href="#lore">Lore</a>
+      <a href="#dome">Wish Dome</a>
+      <a href="#cast">Star Cast</a>
+      <a href="#gallery">Memes</a>
       <a href="#howtobuy">How to Buy</a>
-      <a href="#socials">Signals</a>
+      <a href="#faq">FAQ</a>
     </nav>
     <a class="btn btn-gold" href="https://pancakeswap.finance/" target="_blank" rel="noopener">Buy $星星人</a>
   </div>
 </header>
 
 <main>
-  <section id="hero" class="hero" data-ca="TBA">
+  <!-- 1. HERO OBSERVATORY DOME -->
+  <section id="hero" class="hero sec-bg-layer" data-ca="TBA">
+    <img class="bg-still" src="assets/gpt-bg1.webp?v=f39303cd" alt="" aria-hidden="true">
+    <video class="mss-bgvid" data-lazy-vid muted loop playsinline preload="none" poster="assets/vid-bg1.webp?v=2d78ad36" aria-hidden="true">
+      <source src="assets/vid-bg1.mp4" type="video/mp4">
+    </video>
+    <div class="bg-veil" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div>
         <div class="coord-pill"><span class="coord-dot"></span>BNB CHAIN · STARLIGHT OBSERVATORY · $星星人</div>
@@ -65,6 +75,7 @@
     </div>
   </section>
 
+  <!-- 2. MARQUEE -->
   <div class="marquee" aria-hidden="true">
     <div class="mq-track">
       <span class="mq-item">TWINKLE TWINKLE</span>
@@ -80,7 +91,13 @@
     </div>
   </div>
 
-  <section id="lore" class="sec">
+  <!-- 3. OBSERVATORY LORE + LIVE CATCH-STAR ACTION CLIP -->
+  <section id="lore" class="sec sec-bg-layer">
+    <img class="bg-still" src="assets/gpt-bg2.webp?v=834890b5" alt="" aria-hidden="true">
+    <video class="mss-bgvid" data-lazy-vid muted loop playsinline preload="none" poster="assets/vid-bg2.webp?v=a988f82f" aria-hidden="true">
+      <source src="assets/vid-bg2.mp4" type="video/mp4">
+    </video>
+    <div class="bg-veil" aria-hidden="true"></div>
     <div class="wrap">
       <div class="kicker" data-rev>OBSERVATORY LOG · 01</div>
       <h2 class="sec-title" data-rev>Born in the Dark, Shining Anyway</h2>
@@ -90,26 +107,194 @@
         </div>
         <div class="lore-copy" data-rev>
           <p>When the midnight sky looks quietest, one small hooded star leaps across the cosmos trailing warm golden stardust. I'm 星星人 — here to catch drifting wishes and turn them into bright constellations on BNB Chain.</p>
-          <p>No grand promises, just pure meme starlight, community energy, and a tiny star that refuses to dim in the dark.</p>
-          <div class="plaques">
-            <div class="plaque"><div class="plaque-k">NETWORK</div><div class="plaque-v">BNB Chain (BSC)</div></div>
-            <div class="plaque"><div class="plaque-k">TICKER</div><div class="plaque-v">$星星人</div></div>
-            <div class="plaque"><div class="plaque-k">DEX</div><div class="plaque-v">PancakeSwap</div></div>
+          <p>Every star starts small in a vast dark sky. Together, the $星星人 community turns quiet nights into a glowing starlight observatory.</p>
+          <div class="action-stage">
+            <video class="act-clip" data-lazy-vid muted loop playsinline preload="none" poster="assets/hero-char.webp?v=daf9433c" aria-label="星星人 catching a falling golden wishing star">
+              <source src="assets/act-catch-star.webm" type="video/webm">
+            </video>
+            <div class="act-meta">
+              <h3>Live Wish Catcher</h3>
+              <p>星星人 leaps to catch falling wishes and keeps them glowing warm even on the darkest nights.</p>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="howtobuy" class="sec sec-alt">
+  <!-- 4. SIGNATURE SECTION: INTERACTIVE WISH CONSTELLATION DOME -->
+  <section id="dome" class="sec sec-deep">
     <div class="wrap">
-      <div class="kicker" data-rev>FLIGHT PLAN · 02</div>
+      <div class="kicker" data-rev>INTERACTIVE PLANETARIUM · 02</div>
+      <h2 class="sec-title" data-rev>Tap the Sky to Light a Wish</h2>
+      <p class="sec-lead" data-rev>Every click inside the observatory dome adds a golden wishing star to $星星人's live constellation map.</p>
+      <div class="constellation-box" data-rev>
+        <div id="wish-dome" class="sky-dome" role="button" tabindex="0" aria-label="Click anywhere inside the sky dome to place a wishing star">
+          <svg id="wish-svg" aria-hidden="true"></svg>
+          <div id="wish-count" class="sky-counter">5 WISHES LIT</div>
+          <div class="sky-hint">CLICK ANYWHERE IN THE SKY TO ADD A STAR ★</div>
+        </div>
+        <div class="wish-panel">
+          <div class="wish-mascot-row">
+            <video class="wish-clip" data-lazy-vid muted loop playsinline preload="none" poster="assets/char1.webp?v=e93e3305" aria-label="星星人 peering through a brass telescope">
+              <source src="assets/act-telescope.webm" type="video/webm">
+            </video>
+            <div>
+              <div class="kicker" style="margin-bottom:4px">TELESCOPE WATCH</div>
+              <h3 style="font-family:'Syne',sans-serif;font-size:1.2rem;margin-bottom:6px">Spot the Next Spark</h3>
+              <p style="font-size:.9rem;color:var(--muted);line-height:1.55">星星人 scans the BNB Chain horizon with his brass telescope, charting every new wish in gold.</p>
+            </div>
+          </div>
+          <div class="wish-stats">
+            <div class="wstat"><div class="wstat-n" data-count="8" data-suffix="+">8+</div><div class="wstat-l">ORIGINAL MEMES</div></div>
+            <div class="wstat"><div class="wstat-n" data-count="24" data-suffix="/7">24/7</div><div class="wstat-l">STARLIGHT DUTY</div></div>
+          </div>
+          <button id="launch-wish" class="btn btn-gold" type="button">Launch a Wishing Star ✦</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. STAR CAST (4 DISTINCT CUT-OUT CHARACTERS) -->
+  <section id="cast" class="sec sec-dark">
+    <div class="wrap">
+      <div class="kicker" data-rev>THE MANY MOODS OF 星星人 · 03</div>
+      <h2 class="sec-title" data-rev>Meet the Starlight Crew</h2>
+      <div class="cast-grid">
+        <article class="cast-card" data-rev>
+          <div class="cast-art"><img class="gchar" src="assets/char1.webp?v=e93e3305" alt="Stargazer 星星人 with brass telescope" loading="lazy"></div>
+          <div class="cast-tag">ROLE 01 · SCOUT</div>
+          <h3>The Astronomer</h3>
+          <p>Brass spectacles on, telescope aimed high—spotting bright signals before anyone else wakes up.</p>
+        </article>
+        <article class="cast-card" data-rev>
+          <div class="cast-art"><img class="gchar" src="assets/char2.webp?v=3378be7b" alt="Comet-surfing 星星人" loading="lazy"></div>
+          <div class="cast-tag">ROLE 02 · RIDER</div>
+          <h3>Comet Surfer</h3>
+          <p>Starry scarf flying in the wind, riding golden shooting-star trails straight across the midnight sky.</p>
+        </article>
+        <article class="cast-card" data-rev>
+          <div class="cast-art"><img class="gchar" src="assets/char3.webp?v=cfd5fc13" alt="Wish-jar keeper 星星人" loading="lazy"></div>
+          <div class="cast-tag">ROLE 03 · KEEPER</div>
+          <h3>Wish-Jar Guardian</h3>
+          <p>Hugs a glowing glass jar packed with paper stars so not a single community wish ever fades.</p>
+        </article>
+        <article class="cast-card" data-rev>
+          <div class="cast-art"><img class="gchar" src="assets/char4.webp?v=5e27faec" alt="Celestial conductor 星星人" loading="lazy"></div>
+          <div class="cast-tag">ROLE 04 · MAESTRO</div>
+          <h3>Stardust Conductor</h3>
+          <p>One flick of the golden star wand turns quiet nights into a symphony of warm golden sparkles.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. MEME OBSERVATORY CAROUSEL (ALL 8 MEMES + BG3 VIDEO) -->
+  <section id="gallery" class="sec sec-bg-layer">
+    <img class="bg-still" src="assets/gpt-bg3.webp?v=68d59e34" alt="" aria-hidden="true">
+    <video class="mss-bgvid" data-lazy-vid muted loop playsinline preload="none" poster="assets/vid-bg3.webp?v=55a4c317" aria-hidden="true">
+      <source src="assets/vid-bg3.mp4" type="video/mp4">
+    </video>
+    <div class="bg-veil" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="gal-controls">
+        <div>
+          <div class="kicker" data-rev>STARLIGHT ARCHIVE · 04</div>
+          <h2 class="sec-title" data-rev style="margin-bottom:0">TWINKLE TWINKLE Meme Vault</h2>
+        </div>
+        <div class="slide-btns">
+          <button class="sbtn" type="button" data-rail="prev" aria-label="Previous memes">←</button>
+          <button class="sbtn" type="button" data-rail="next" aria-label="Next memes">→</button>
+        </div>
+      </div>
+      <div id="meme-rail" class="meme-rail" data-rev>
+        <figure class="meme-slide"><img class="gimg" src="assets/meme1.webp?v=d5298abb" alt="SHINING IN THE DARK meme" loading="lazy"><figcaption class="meme-cap"><span>01 · SHINING IN THE DARK</span><span>$星星人</span></figcaption></figure>
+        <figure class="meme-slide"><img class="gimg" src="assets/meme2.webp?v=393ebfc3" alt="WISH GRANTED meme" loading="lazy"><figcaption class="meme-cap"><span>02 · WISH GRANTED</span><span>$星星人</span></figcaption></figure>
+        <figure class="meme-slide"><img class="gimg" src="assets/meme3.webp?v=005a3e6a" alt="GM STARGAZERS meme" loading="lazy"><figcaption class="meme-cap"><span>03 · GM STARGAZERS</span><span>$星星人</span></figcaption></figure>
+        <figure class="meme-slide"><img class="gimg" src="assets/meme4.webp?v=178a22e3" alt="COMFY HOLD meme" loading="lazy"><figcaption class="meme-cap"><span>04 · COMFY HOLD</span><span>$星星人</span></figcaption></figure>
+        <figure class="meme-slide"><img class="gimg" src="assets/meme5.webp?v=46316303" alt="CATCHING FALLING STARS meme" loading="lazy"><figcaption class="meme-cap"><span>05 · CATCHING FALLING STARS</span><span>$星星人</span></figcaption></figure>
+        <figure class="meme-slide"><img class="gimg" src="assets/meme6.webp?v=c597077b" alt="NO NOISE ONLY LIGHT meme" loading="lazy"><figcaption class="meme-cap"><span>06 · NO NOISE ONLY LIGHT</span><span>$星星人</span></figcaption></figure>
+        <figure class="meme-slide"><img class="gimg" src="assets/meme7.webp?v=ccb311a2" alt="TWINKLE ENERGY meme" loading="lazy"><figcaption class="meme-cap"><span>07 · TWINKLE ENERGY</span><span>$星星人</span></figcaption></figure>
+        <figure class="meme-slide"><img class="gimg" src="assets/meme8.webp?v=953aa74e" alt="BORN TO TWINKLE meme" loading="lazy"><figcaption class="meme-cap"><span>08 · BORN TO TWINKLE</span><span>$星星人</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVERSE MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="mq-track rev">
+      <span class="mq-item">SHINING IN THE DARK</span>
+      <span class="mq-item">$星星人 ON BNB CHAIN</span>
+      <span class="mq-item">WISH GRANTED</span>
+      <span class="mq-item">TWINKLE TWINKLE</span>
+      <span class="mq-item">COMFY STARLIGHT HOLD</span>
+      <span class="mq-item">SHINING IN THE DARK</span>
+      <span class="mq-item">$星星人 ON BNB CHAIN</span>
+      <span class="mq-item">WISH GRANTED</span>
+      <span class="mq-item">TWINKLE TWINKLE</span>
+      <span class="mq-item">COMFY STARLIGHT HOLD</span>
+    </div>
+  </div>
+
+  <!-- 7. OBSERVATORY SPECS -->
+  <section id="specs" class="sec sec-dark">
+    <div class="wrap">
+      <div class="kicker" data-rev>STAR CHART COORDINATES · 05</div>
+      <h2 class="sec-title" data-rev>Observatory Coordinates</h2>
+      <div class="spec-grid">
+        <div class="spec-card" data-rev><div class="spec-k">NETWORK</div><div class="spec-v">BNB Chain (BSC)</div><p class="spec-d">Fast, low-fee cosmic orbit powered by BNB Smart Chain.</p></div>
+        <div class="spec-card" data-rev><div class="spec-k">PRIMARY DEX</div><div class="spec-v">PancakeSwap</div><p class="spec-d">Swap BNB for $星星人 directly once the contract goes live.</p></div>
+        <div class="spec-card" data-rev><div class="spec-k">CONTRACT ADDRESS</div><div class="spec-v">TBA</div><p class="spec-d">Official contract address will be announced and updated right here.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. HOW TO BUY -->
+  <section id="howtobuy" class="sec sec-deep">
+    <div class="wrap">
+      <div class="kicker" data-rev>FLIGHT PLAN · 06</div>
       <h2 class="sec-title" data-rev>How to Catch $星星人</h2>
       <div class="steps">
         <div class="step" data-rev><div class="step-n">01</div><h3>Create a Wallet</h3><p>Install MetaMask or Trust Wallet and switch your network to BNB Smart Chain.</p></div>
         <div class="step" data-rev><div class="step-n">02</div><h3>Get Some BNB</h3><p>Fund your wallet with BNB for swapping and low BNB Chain network gas.</p></div>
         <div class="step" data-rev><div class="step-n">03</div><h3>Open PancakeSwap</h3><p>Connect to PancakeSwap and paste the official TWINKLE TWINKLE contract address once live.</p></div>
         <div class="step" data-rev><div class="step-n">04</div><h3>Swap &amp; Shine</h3><p>Swap BNB for $星星人 and join the Starlight Observatory community.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ -->
+  <section id="faq" class="sec sec-dark">
+    <div class="wrap">
+      <div class="kicker" data-rev>STARGAZER QUESTIONS · 07</div>
+      <h2 class="sec-title" data-rev>Observatory FAQ</h2>
+      <div class="faq-list" data-rev>
+        <div class="faq-item open">
+          <button class="faq-q" type="button">What is TWINKLE TWINKLE ($星星人)? <span>+</span></button>
+          <div class="faq-a">TWINKLE TWINKLE ($星星人) is a community-driven meme coin on BNB Chain starring 星星人 — the little star born in the dark who shines anyway and turns wishes into light.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Where can I find the official Contract Address? <span>+</span></button>
+          <div class="faq-a">The official contract address is currently TBA and will be posted directly in the hero contract box on this site once deployed. Always double-check before swapping.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Which chain and DEX does $星星人 use? <span>+</span></button>
+          <div class="faq-a">$星星人 lives on BNB Smart Chain (BSC) with PancakeSwap as its primary DEX and live chart tracking on DexScreener.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. CLOSING CTA -->
+  <section class="closing">
+    <div class="wrap" data-rev>
+      <div class="kicker">BORN IN THE DARK · SHINING ANYWAY</div>
+      <h2>Make a Wish with $星星人</h2>
+      <p>Keep the Starlight Observatory glowing across BNB Chain. Copy the contract once live, follow the chart, and share the light.</p>
+      <div class="closing-btns">
+        <a class="btn btn-gold" href="https://pancakeswap.finance/" target="_blank" rel="noopener">Buy on PancakeSwap</a>
+        <a class="btn btn-ghost" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">View DexScreener</a>
+        <button class="btn btn-ghost" type="button" data-copy-ca>Copy CA (TBA)</button>
       </div>
     </div>
   </section>
@@ -122,16 +307,16 @@
         <img src="assets/logo.png?v=8d7f480a" alt="TWINKLE TWINKLE">
         <span class="brand-name">TWINKLE TWINKLE · $星星人</span>
       </div>
-      <div class="foot-links">
-        <a class="btn btn-gold" href="https://pancakeswap.finance/" target="_blank" rel="noopener">PancakeSwap</a>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn-ghost" href="https://pancakeswap.finance/" target="_blank" rel="noopener">PancakeSwap</a>
         <a class="btn btn-ghost" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">DexScreener</a>
       </div>
     </div>
-    <p class="foot-disc">TWINKLE TWINKLE ($星星人) is a community meme coin on BNB Chain created for entertainment. Nothing on this site is financial advice.</p>
+    <p class="foot-disc">TWINKLE TWINKLE ($星星人) is a community meme coin on BNB Chain created for entertainment and cultural fun. Nothing on this website is financial advice.</p>
   </div>
 </footer>
 
 <script>var CA = "TBA";</script>
-<script src="obs-a1.js"></script>
+<script src="obs-f2.js"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
   "name": "TWINKLE TWINKLE",
   "ticker": "星星人",
   "template": "ai",
-  "char_style": "framed",
+  "char_style": "cutout",
   "domain": "twinklebnb.fun",
   "ca": "TBA",
   "chain": "bsc",
@@ -80,7 +80,26 @@
   "project_id": "pmxuikevqyw5yx",
   "exported_at": "2026-12-19T14:32:20.400Z",
   "make_videos": true,
-  "videos": [],
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#hero",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#lore",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#gallery",
+      "src": "assets/vid-bg3.mp4",
+      "poster": "assets/vid-bg3.webp"
+    }
+  ],
   "design_mode": "ai",
   "base_template": "ut-hyperinu",
   "theme": "auto",
