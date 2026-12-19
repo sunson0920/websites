@@ -1,10 +1,10 @@
 {
   "format": "meme-site-studio/site@1",
-  "name": "祥绵绵",
-  "ticker": "祥绵绵",
+  "name": "TWINKLE TWINKLE",
+  "ticker": "星星人",
   "template": "ai",
   "char_style": "framed",
-  "domain": "sheepcoinbnb.lol",
+  "domain": "twinklebnb.fun",
   "ca": "TBA",
   "chain": "bsc",
   "theme_mode": "auto",
@@ -17,17 +17,17 @@
       "type": "A",
       "name": "@",
       "value": "76.76.21.21",
-      "host": "sheepcoinbnb.lol"
+      "host": "twinklebnb.fun"
     },
     {
       "type": "CNAME",
       "name": "www",
       "value": "cname.vercel-dns.com",
-      "host": "www.sheepcoinbnb.lol"
+      "host": "www.twinklebnb.fun"
     }
   ],
   "tagline": "",
-  "about": "祥绵绵c位，而且也是最可爱的。\n",
+  "about": "Born in the dark, shining anyway ⭐ I'm 星星人, the little star who turns your wishes into light.",
   "x_url": "",
   "tg_url": "",
   "ref_x_url": "",
@@ -77,8 +77,8 @@
     "chain_name": "BNB Chain"
   },
   "site_slug": "token",
-  "project_id": "pmxrftcnahx13h",
-  "exported_at": "2026-12-17T10:49:37.771Z",
+  "project_id": "pmxuikevqyw5yx",
+  "exported_at": "2026-12-19T14:29:58.134Z",
   "make_videos": true,
   "videos": [],
   "design_mode": "ai",
