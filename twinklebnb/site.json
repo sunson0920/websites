@@ -16,10 +16,60 @@
   "chart_page": "https://dexscreener.com/bsc",
   "logo": "assets/logo.png",
   "images": [
-    "assets/hero-bg.webp",
-    "assets/mascot-cutout.webp",
+    "assets/meme1.webp",
+    "assets/meme2.webp",
+    "assets/meme3.webp",
+    "assets/meme4.webp",
+    "assets/meme5.webp",
+    "assets/meme6.webp",
     "assets/scene-wish.webp",
     "assets/scene-blindbox.webp",
     "assets/scene-gala.webp"
+  ],
+  "backgrounds": [
+    "assets/hero-bg.webp",
+    "assets/gpt-bg2.webp",
+    "assets/gpt-bg3.webp",
+    "assets/gpt-bg4.webp"
+  ],
+  "characters": [
+    "assets/mascot-cutout.webp"
+  ],
+  "videos": [
+    {
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1-poster.webp",
+      "role": "hero"
+    },
+    {
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2-poster.webp",
+      "role": "blindbox"
+    },
+    {
+      "src": "assets/vid-bg3.mp4",
+      "poster": "assets/vid-bg3-poster.webp",
+      "role": "gala"
+    }
+  ],
+  "character_clips": [
+    {
+      "name": "star-toss",
+      "webm": "assets/clip-toss.webm",
+      "webp": "assets/clip-toss.webp",
+      "poster": "assets/clip-toss.poster.png"
+    },
+    {
+      "name": "blindbox-wand",
+      "webm": "assets/clip-wand.webm",
+      "webp": "assets/clip-wand.webp",
+      "poster": "assets/clip-wand.poster.png"
+    },
+    {
+      "name": "moon-ride",
+      "webm": "assets/clip-moon.webm",
+      "webp": "assets/clip-moon.webp",
+      "poster": "assets/clip-moon.poster.png"
+    }
   ]
 }

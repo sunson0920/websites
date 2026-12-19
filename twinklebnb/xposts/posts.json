@@ -1,0 +1,59 @@
+{
+  "token": "TWINKLE TWINKLE",
+  "ticker": "$星星人",
+  "chain": "bsc",
+  "ca": "TBA",
+  "account": "https://x.com/twinklebnbx",
+  "site": "https://twinklebnb.fun",
+  "posts": [
+    {
+      "id": "pinned-ca",
+      "pinned": true,
+      "archetype": "official-ca",
+      "text": "Born in the dark, shining anyway ⭐\n\nI'm 星星人 — turning midnight wishes into golden starlight on BNB Chain.\n\nbsc:TBA\nhttps://twinklebnb.fun\n\n#星星人 #TWINKLETWINKLE #BSC #memecoin",
+      "media": "assets/scene-gala.webp"
+    },
+    {
+      "id": "lore-01",
+      "pinned": false,
+      "archetype": "lore-one-liner",
+      "text": "Even the smallest star refuses to go out when the timeline gets dark ⭐\n\nOne yellow hood. One wish lantern. All eyes on BNB Chain.\n\n#星星人 #TWINKLETWINKLE #BNBChain",
+      "media": "assets/meme1.webp"
+    },
+    {
+      "id": "blindbox-02",
+      "pinned": false,
+      "archetype": "community-spotlight",
+      "text": "Secret pull from the midnight blind box ⭐\n\nThe starry-eyed designer-toy wave just landed on-chain. Who caught the golden edition?\n\n#星星人 #TWINKLETWINKLE #BSC #memecoin",
+      "media": "assets/scene-blindbox.webp"
+    },
+    {
+      "id": "chart-story-03",
+      "pinned": false,
+      "archetype": "chart-as-story",
+      "text": "Pointed the brass telescope upward and found a green comet heading straight for the moon ⭐\n\nKeep watching the sky.\n\n#星星人 #BSC #memecoin",
+      "media": "assets/meme3.webp"
+    },
+    {
+      "id": "gala-wave-04",
+      "pinned": false,
+      "archetype": "builder-update",
+      "text": "The 2027 Gala starlight wave met designer-toy culture and woke up the whole chain ⭐\n\nOur full 3D planetarium site is live at https://twinklebnb.fun\n\n#星星人 #TWINKLETWINKLE #BNBChain",
+      "media": "assets/meme5.webp"
+    },
+    {
+      "id": "gm-05",
+      "pinned": false,
+      "archetype": "gm",
+      "text": "gm star catchers ⭐\n\nGrab your net before the midnight shower passes.\n\n#星星人 #TWINKLETWINKLE #BSC",
+      "media": "assets/meme2.webp"
+    },
+    {
+      "id": "wish-06",
+      "pinned": false,
+      "archetype": "meme-reaction",
+      "text": "Writing every wish onto a glowing golden star before launch ⭐\n\nbsc:TBA — official CA drops here first.\n\n#星星人 #TWINKLETWINKLE #BSC #memecoin",
+      "media": "assets/meme6.webp"
+    }
+  ]
+}
