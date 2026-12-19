@@ -25,7 +25,7 @@
       for (const e of entries) {
         if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
       }
-    }, { threshold: 0.1 });
+    }, { rootMargin: '90px 0px', threshold: 0.01 });
     revs.forEach((el) => io.observe(el));
   } else {
     revs.forEach((el) => el.classList.add("in"));
@@ -181,7 +181,7 @@
   if (cv && !reduced) {
     const ctx = cv.getContext("2d");
     let w = 0, h = 0;
-    const count = window.innerWidth < 640 ? 32 : 64;
+    const count = window.innerWidth < 640 ? 22 : 36;
     const stars = Array.from({ length: count }, () => ({
       x: Math.random(), y: Math.random(), r: 0.6 + Math.random() * 1.5,
       p: Math.random() * Math.PI * 2, s: 0.008 + Math.random() * 0.016
@@ -189,8 +189,12 @@
     function resize() { w = cv.width = window.innerWidth; h = cv.height = window.innerHeight; }
     resize();
     window.addEventListener("resize", resize, { passive: true });
-    let raf = 0;
-    function tick() {
+    let raf = 0, last = 0, scrolling = false, scrollT = 0;
+    window.addEventListener("scroll", () => { scrolling = true; clearTimeout(scrollT); scrollT = setTimeout(() => { scrolling = false; }, 160); }, { passive: true });
+    function tick(now) {
+      raf = requestAnimationFrame(tick);
+      if (scrolling || now - last < 50) return;
+      last = now;
       ctx.clearRect(0, 0, w, h);
       for (const st of stars) {
         st.p += st.s;
@@ -200,9 +204,8 @@
         ctx.arc(st.x * w, st.y * h, st.r, 0, Math.PI * 2);
         ctx.fill();
       }
-      raf = requestAnimationFrame(tick);
     }
-    tick();
+    raf = requestAnimationFrame(tick);
     document.addEventListener("visibilitychange", () => {
       if (document.hidden) cancelAnimationFrame(raf);
       else tick();

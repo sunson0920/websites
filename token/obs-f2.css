@@ -52,7 +52,7 @@ img,video{max-width:100%;display:block}
 .coord-dot{width:8px;height:8px;border-radius:50%;background:var(--a2);box-shadow:0 0 12px var(--a2);animation:pulse 2.2s infinite}
 .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2.8rem,6.5vw,5.4rem);line-height:.93;letter-spacing:-.03em;margin-bottom:14px;
   background:linear-gradient(180deg,#fffbe0 0%,#f5c95c 52%,#b67c1c 100%);-webkit-background-clip:text;color:transparent;
-  filter:drop-shadow(0 12px 26px rgba(230,173,65,.22))}
+  text-shadow:0 10px 24px rgba(230,173,65,.22)}
 .hero-ticker{font-family:'Syne',sans-serif;font-size:clamp(1.25rem,2.5vw,1.9rem);color:var(--a2);font-weight:700;margin-bottom:14px}
 .hero-sub{font-size:1.06rem;line-height:1.68;color:var(--muted);max-width:52ch;margin-bottom:24px}
 .ca-box{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(21,16,32,.92);border:1px solid var(--line);border-radius:16px;padding:10px 14px;margin-bottom:22px;max-width:520px}
