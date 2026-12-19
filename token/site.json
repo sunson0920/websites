@@ -1,6 +1,6 @@
 {
   "format": "meme-site-studio/site@1",
-  "name": "TWINKLE TWINKLE",
+  "name": "星星人",
   "ticker": "星星人",
   "template": "ai",
   "char_style": "cutout",
@@ -78,7 +78,7 @@
   },
   "site_slug": "token",
   "project_id": "pmxuikevqyw5yx",
-  "exported_at": "2026-12-19T14:32:20.400Z",
+  "exported_at": "2026-12-19T14:45:12.814Z",
   "make_videos": true,
   "videos": [
     {
