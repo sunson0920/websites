@@ -2,15 +2,15 @@
   "token": "TWINKLE TWINKLE",
   "ticker": "$星星人",
   "chain": "bsc",
-  "ca": "TBA",
+  "ca": "0x079aefc609e2682ba3b19bbf38daf63a618c7777",
   "account": "https://x.com/twinklebnbx",
-  "site": "https://twinklebnb.fun",
+  "site": "https://twinklebnb.lol",
   "posts": [
     {
       "id": "pinned-ca",
       "pinned": true,
       "archetype": "official-ca",
-      "text": "Born in the dark, shining anyway ⭐\n\nI'm 星星人 — turning midnight wishes into golden starlight on BNB Chain.\n\nbsc:TBA\nhttps://twinklebnb.fun\n\n#星星人 #TWINKLETWINKLE #BSC #memecoin",
+      "text": "Born in the dark, shining anyway ⭐\n\nI'm 星星人 — turning midnight wishes into golden starlight on BNB Chain.\n\nbsc:0x079aefc609e2682ba3b19bbf38daf63a618c7777\nhttps://twinklebnb.lol\n\n#星星人 #TWINKLETWINKLE #BSC #memecoin",
       "media": "assets/scene-gala.webp"
     },
     {
@@ -38,7 +38,7 @@
       "id": "gala-wave-04",
       "pinned": false,
       "archetype": "builder-update",
-      "text": "The 2027 Gala starlight wave met designer-toy culture and woke up the whole chain ⭐\n\nOur full 3D planetarium site is live at https://twinklebnb.fun\n\n#星星人 #TWINKLETWINKLE #BNBChain",
+      "text": "The 2027 Gala starlight wave met designer-toy culture and woke up the whole chain ⭐\n\nOur full 3D planetarium site is live at https://twinklebnb.lol\n\n#星星人 #TWINKLETWINKLE #BNBChain",
       "media": "assets/meme5.webp"
     },
     {
@@ -52,7 +52,7 @@
       "id": "wish-06",
       "pinned": false,
       "archetype": "meme-reaction",
-      "text": "Writing every wish onto a glowing golden star before launch ⭐\n\nbsc:TBA — official CA drops here first.\n\n#星星人 #TWINKLETWINKLE #BSC #memecoin",
+      "text": "Writing every wish onto a glowing golden star before launch ⭐\n\nbsc:0x079aefc609e2682ba3b19bbf38daf63a618c7777 — official CA is live on BNB Chain.\n\n#星星人 #TWINKLETWINKLE #BSC #memecoin",
       "media": "assets/meme6.webp"
     }
   ]
