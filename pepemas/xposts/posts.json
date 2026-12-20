@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T20:13:56.683Z",
+  "generated_at": "2026-12-20T21:00:24.099Z",
   "posts": [
     {
-      "id": "pepemas-01-official-ca",
+      "id": "pepemas-v2-01-official-ca",
       "archetype": "official-ca",
       "pinned": true,
-      "text": "Pepe’s Christmas is live on Robinhood. 🎄\n\nrobinhood:0x09b49fbfb0b81b9312cab06c1536caa26bb2e843\n\nVerify the official $PEPEMAS contract before swapping on Uniswap V4.\n\n#PEPEMAS #Robinhood #memecoin",
+      "text": "Official sleigh dispatch for Pepe’s Christmas. 🎄\n\nrobinhood:0x4cfc8865341624a4178af30a975b4a8f7a331ec3\n\nCheck the verified $PEPEMAS address before swapping on Uniswap V4.\n\n#PEPEMAS #Robinhood #memecoin",
       "media": [
         {
           "type": "image",
@@ -15,64 +15,64 @@
       "alt": "Pepe’s Christmas official brand card featuring Santa Pepe on a starry winter backdrop with golden fairy lights"
     },
     {
-      "id": "pepemas-02-lore",
-      "archetype": "lore",
-      "text": "Lantern lit, chimney map folded, boots dusted in frost. 🎄\n\nBefore dawn hits the valley, $PEPEMAS slips down every rooftop on Robinhood.\n\n#PEPEMAS #Robinhood #memecoin",
+      "id": "pepemas-v2-02-gm",
+      "archetype": "gm",
+      "text": "Morning frost on the window, hot cocoa in the mug. 🎄\n\nQuiet cabins and glowing pine needles are how $PEPEMAS starts every December day.\n\n#PEPEMAS #Robinhood #memecoin",
       "media": [
         {
           "type": "image",
-          "src": "xposts/post2-lore.webp"
+          "src": "assets/meme3.webp"
         }
       ],
-      "alt": "Santa Pepe holding a glowing brass lantern and red gift sack on a snowy balcony overlooking an alpine village under green and red aurora"
+      "alt": "Santa Pepe sitting in a red leather armchair holding a steaming Christmas mug beside a glowing tree"
     },
     {
-      "id": "pepemas-03-meme",
+      "id": "pepemas-v2-03-meme",
       "archetype": "meme-reaction",
-      "text": "Even the grumpiest snowman gets a Santa hat tonight. 🎄\n\nWinter bears can frown all December while $PEPEMAS keeps rolling snowballs.\n\n#PEPEMAS #Robinhood #memecoin",
+      "text": "Checking the scroll twice by candlelight tonight. 🎄\n\nHolders who stayed cozy through the snowstorm already made the $PEPEMAS nice list.\n\n#PEPEMAS #Robinhood #memecoin",
       "media": [
         {
           "type": "image",
-          "src": "assets/meme6.webp"
+          "src": "assets/meme1.webp"
         }
       ],
-      "alt": "Santa Pepe smiling while building a grumpy snowman wearing a Santa hat in a snowy village"
+      "alt": "Santa Pepe reading a glowing golden Nice List scroll by candlelight in a wooden cabin"
     },
     {
-      "id": "pepemas-04-builder",
+      "id": "pepemas-v2-04-builder",
       "archetype": "builder-update",
-      "text": "Workshop grid plugged in and the whole street lit up. 🎄\n\nrobinhood:0x09b49fbfb0b81b9312cab06c1536caa26bb2e843\n\nHoliday vault and memes are live at https://pepemascoin.lol for $PEPEMAS.\n\n#PEPEMAS #Robinhood #memecoin",
+      "text": "Fresh chimney drop is wired up on the North Pole site. 🎄\n\nrobinhood:0x4cfc8865341624a4178af30a975b4a8f7a331ec3\n\nUpdated $PEPEMAS contract and holiday vault: https://pepemascoin.lol\n\n#PEPEMAS #Robinhood #memecoin",
       "media": [
         {
           "type": "image",
-          "src": "assets/meme7.webp"
+          "src": "assets/meme2.webp"
         }
       ],
-      "alt": "Santa Pepe plugging a glowing tangle of colorful Christmas fairy lights into a giant snowy wall outlet"
+      "alt": "Santa Pepe crouched on a snowy brick chimney carrying a red gift sack under a crescent moon"
     },
     {
-      "id": "pepemas-05-chart",
-      "archetype": "chart-as-story",
-      "text": "Cracked the ribbon and emerald light flooded the cabin. 🎄\n\nThat warm green glow under the tree feels a lot like $PEPEMAS waking up on Robinhood.\n\n#PEPEMAS #Robinhood #memecoin",
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/meme5.webp"
-        }
-      ],
-      "alt": "Santa Pepe opening an ornate Christmas gift box radiating bright emerald green light"
-    },
-    {
-      "id": "pepemas-06-community",
+      "id": "pepemas-v2-05-community",
       "archetype": "community-spotlight",
-      "text": "Candy cane raised to everyone still awake at midnight. 🎄\n\nSnow on the rooftops, cocoa on the stove, and $PEPEMAS lighting up the season.\n\n#PEPEMAS #Robinhood #memecoin",
+      "text": "Fireworks over the rooftops for the midnight crew. 🎄\n\nEvery lantern and snowman on the timeline keeps $PEPEMAS glowing all winter.\n\n#PEPEMAS #Robinhood #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme8.webp"
+        }
+      ],
+      "alt": "Santa Pepe standing on a snowy rooftop raising a glowing candy cane against holiday fireworks"
+    },
+    {
+      "id": "pepemas-v2-06-lore",
+      "archetype": "lore",
+      "text": "Hearth embers crackle while sleigh bells wait outside. 🎄\n\nBefore the next Robinhood midnight run, $PEPEMAS warms up by the fire.\n\n#PEPEMAS #Robinhood #memecoin",
       "media": [
         {
           "type": "video",
-          "src": "xposts/post6-candy.mp4"
+          "src": "xposts/post6-cocoa.mp4"
         }
       ],
-      "alt": "Animated clip of Santa Pepe waving a candy cane with his gift sack over a snowy village under winter aurora"
+      "alt": "Animated clip of Santa Pepe warming up with steaming cocoa and twinkling fairy lights beside a glowing fireplace"
     }
   ]
 }
