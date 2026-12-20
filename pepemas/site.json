@@ -83,6 +83,37 @@
   "project_id": "pmxw8fyb09qrgv",
   "exported_at": "2026-12-20T19:22:06.286Z",
   "make_videos": true,
-  "videos": [],
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#hero",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#workshop",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#buy",
+      "src": "assets/vid-bg3.mp4",
+      "poster": "assets/vid-bg3.webp"
+    },
+    {
+      "slot": "char-action",
+      "selector": "#hero",
+      "src": "assets/act-candy-sparkle.webm",
+      "fallback": "assets/act-candy-sparkle.webp"
+    },
+    {
+      "slot": "char-action",
+      "selector": "#buy",
+      "src": "assets/act-cocoa-lights.webm",
+      "fallback": "assets/act-cocoa-lights.webp"
+    }
+  ],
   "custom_design": true
 }
