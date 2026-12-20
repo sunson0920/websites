@@ -41,7 +41,7 @@
           io.unobserve(e.target);
         }
       });
-    }, { threshold: 0.1 });
+    }, { threshold: 0.04, rootMargin: "120px 0px" });
     els.forEach(function (el) { io.observe(el); });
   } else {
     els.forEach(function (el) { el.classList.add("is-visible"); });
@@ -195,8 +195,8 @@
   if (!reduced && canvas && canvas.getContext) {
     var ctx = canvas.getContext("2d");
     var flakes = [];
-    var count = window.innerWidth < 700 ? 20 : 40;
-    function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    var count = window.innerWidth < 700 ? 12 : 22;
+    function resize() { canvas.width = Math.round(window.innerWidth * 0.5); canvas.height = Math.round(window.innerHeight * 0.5); }
     resize();
     window.addEventListener("resize", resize, { passive: true });
     for (var i = 0; i < count; i++) {
@@ -206,7 +206,10 @@
         vx: (Math.random() - 0.5) * 0.35, a: 0.28 + Math.random() * 0.48
       });
     }
-    function tick() {
+    var lastTick = 0;
+    function tick(now) {
+      if (now - lastTick < 33) { requestAnimationFrame(tick); return; }
+      lastTick = now;
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       for (var i = 0; i < flakes.length; i++) {
         var f = flakes[i];

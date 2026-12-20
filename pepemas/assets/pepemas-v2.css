@@ -223,7 +223,7 @@ code.ca-text {
 }
 .hero-mascot-wrap img.gchar, .hero-mascot-wrap video.act-clip {
   width: min(100%, 410px); height: auto;
-  filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.72));
+  
   will-change: transform; transition: transform 180ms var(--ease-out);
 }
 
@@ -373,7 +373,7 @@ code.ca-text {
 }
 .workshop-mascot img.gchar, .workshop-mascot video.act-clip {
   width: min(100%, 380px); height: auto;
-  filter: drop-shadow(0 22px 34px rgba(0, 0, 0, 0.75));
+  
   will-change: transform;
 }
 
@@ -442,7 +442,7 @@ code.ca-text {
 .buy-mascot { display: flex; justify-content: center; }
 .buy-mascot img.gchar, .buy-mascot video.act-clip {
   width: min(100%, 340px); height: auto;
-  filter: drop-shadow(0 20px 32px rgba(0,0,0,0.7));
+  
   animation: mascotBob 4s ease-in-out infinite;
 }
 .chart-box {
