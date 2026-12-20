@@ -83,6 +83,30 @@
   "project_id": "pmxvgdwkb808tx",
   "exported_at": "2026-12-20T06:32:41.142Z",
   "make_videos": true,
-  "videos": [],
-  "custom_design": true
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#hero",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#lore",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#howtobuy",
+      "src": "assets/vid-bg3.mp4",
+      "poster": "assets/vid-bg3.webp"
+    }
+  ],
+  "custom_design": true,
+  "character_actions": [
+    "assets/act-toss-hongbao.webm",
+    "assets/act-ring-bell.webm",
+    "assets/act-firecracker-hop.webm"
+  ]
 }
