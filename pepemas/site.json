@@ -7,7 +7,7 @@
   "base_template": "ut-hyperinu",
   "char_style": "cutout",
   "domain": "pepemascoin.lol",
-  "ca": "0x09b49fbfb0b81b9312cab06c1536caa26bb2e843",
+  "ca": "0x4cfc8865341624a4178af30a975b4a8f7a331ec3",
   "chain": "robinhood",
   "theme_mode": "auto",
   "theme_preset": "",
@@ -74,14 +74,14 @@
     "dex_name": "Uniswap V4",
     "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
-    "buy_url": "https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=0x09b49fbfb0b81b9312cab06c1536caa26bb2e843",
-    "chart_page": "https://dexscreener.com/robinhood/0x09b49fbfb0b81b9312cab06c1536caa26bb2e843",
-    "chart_embed": "https://dexscreener.com/robinhood/0x09b49fbfb0b81b9312cab06c1536caa26bb2e843?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "buy_url": "https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=0x4cfc8865341624a4178af30a975b4a8f7a331ec3",
+    "chart_page": "https://dexscreener.com/robinhood/0x4cfc8865341624a4178af30a975b4a8f7a331ec3",
+    "chart_embed": "https://dexscreener.com/robinhood/0x4cfc8865341624a4178af30a975b4a8f7a331ec3?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "Robinhood"
   },
   "site_slug": "pepemas",
   "project_id": "pmxw8fyb09qrgv",
-  "exported_at": "2026-12-20T20:07:35.183Z",
+  "exported_at": "2026-12-20T20:54:23.145Z",
   "make_videos": true,
   "videos": [
     {
