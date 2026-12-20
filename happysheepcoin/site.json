@@ -5,7 +5,7 @@
   "template": "ai",
   "design_mode": "ai",
   "base_template": "ut-hyperinu",
-  "char_style": "framed",
+  "char_style": "cutout",
   "domain": "happysheepcoin.lol",
   "ca": "TBA",
   "chain": "bsc",
@@ -50,7 +50,9 @@
   "logo": "assets/logo.png",
   "banner": "assets/banner.webp",
   "images": [],
-  "characters": [],
+  "characters": [
+    "assets/char1.webp"
+  ],
   "backgrounds": [],
   "resolved": {
     "dex_name": "PancakeSwap",
@@ -65,5 +67,6 @@
   "project_id": "pmxvgdwkb808tx",
   "exported_at": "2026-12-20T06:19:35.292Z",
   "make_videos": true,
-  "videos": []
+  "videos": [],
+  "custom_design": true
 }
