@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-20T06:36:29.509890Z",
+  "posts": [
+    {
+      "id": "post-1-official-ca",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "The lanterns are lit on BNB Chain. 🐑\n\nOfficial $喜羊羊 contract:\nbsc:0x62e60f0a99dbedc85d356cbfd603b5aca58d7777\n\nhttps://happysheepcoin.lol\n\n#喜羊羊 #BNB #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post1-official-ca.webp"
+        }
+      ],
+      "alt": "Official $喜羊羊 on BNB Chain crimson and gold medallion brand card"
+    },
+    {
+      "id": "post-2-lore",
+      "archetype": "lore",
+      "text": "Red lanterns up, blue sneakers laced, golden bell ringing.\n\nChina's most popular sheep just stepped into the BNB Chain night market. 🐑\n\n#喜羊羊 #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post2-lore.webp"
+        }
+      ],
+      "alt": "喜羊羊 standing on a glowing crimson temple archway overlooking a midnight lantern festival"
+    },
+    {
+      "id": "post-3-chart-as-story",
+      "archetype": "chart-as-story",
+      "text": "Every green candle looks like a string of festival firecrackers tonight.\n\n$喜羊羊 doesn't chase the parade — he leads it. 🐑\n\n#喜羊羊 #BNB #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post3-chart.webp"
+        }
+      ],
+      "alt": "喜羊羊 flying a glowing emerald dragon kite upward over crimson rooftops"
+    },
+    {
+      "id": "post-4-gm",
+      "archetype": "gm",
+      "text": "gm from the lantern pavilion. 🐑\n\nBell polished, red envelopes stacked, kettle hot. Who's up early on BNB Chain?\n\n#喜羊羊 #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post4-gm.webp"
+        }
+      ],
+      "alt": "喜羊羊 relaxing at a lantern-lit night market table stacked with lucky red envelopes"
+    },
+    {
+      "id": "post-5-meme",
+      "archetype": "meme",
+      "text": "POV: you heard the golden bell ring and didn't fade China's most popular sheep. 🐑\n\n#喜羊羊 #BSC #memecoin",
+      "media": [
+        {
+          "type": "video",
+          "src": "xposts/post5-hongbao.mp4"
+        }
+      ],
+      "alt": "Animated clip of 喜羊羊 joyfully tossing lucky red envelopes inside a crimson lantern pavilion"
+    },
+    {
+      "id": "post-6-community",
+      "archetype": "community-spotlight",
+      "text": "The midnight market is louder when the whole flock shows up. 🐑\n\nDrop your favorite $喜羊羊 lantern meme below.\n\nbsc:0x62e60f0a99dbedc85d356cbfd603b5aca58d7777\n\n#喜羊羊 #BNB #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post6-community.webp"
+        }
+      ],
+      "alt": "喜羊羊 DJing on a golden lantern festival stage in front of a cheering night market crowd"
+    }
+  ]
+}
