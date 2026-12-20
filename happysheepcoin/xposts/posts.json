@@ -5,7 +5,7 @@
       "id": "ca-1",
       "archetype": "official-ca",
       "pinned": true,
-      "text": "Lanterns lit, bell rung. $喜羊羊 is live on BNB Chain 🐑\n\nbsc:0x62e60f0a99dbedc85d356cbfd603b5aca58d7777\n\nhttps://happysheepcoin.lol\n\n#喜羊羊 #BNB #BSC #memecoin",
+      "text": "中国最受欢迎的羊 🐑\n\n别看我只是一只羊 — Don't underestimate me, I'm just a sheep.\n\n喜羊羊 is back for the 2027 Year of the Sheep.\n\nbsc:0x62e60f0a99dbedc85d356cbfd603b5aca58d7777\n\nhttps://happysheepcoin.lol\n\n#喜羊羊 #BSC #BNBChain #memecoin",
       "media": [
         {
           "type": "image",
@@ -17,7 +17,7 @@
     {
       "id": "lore-1",
       "archetype": "lore",
-      "text": "One sheep stepped through the temple gate with a lantern 🐑\n\nNow the whole night market runs on $喜羊羊 time.\n\n#喜羊羊 #BNBChain #memecoin",
+      "text": "断层第一. Runaway #1 🏆\n\n喜羊羊 topped the Weibo Annual 2D Character prelims by a landslide and heads into the January final.\n\n中国最受欢迎的羊 — China's most popular sheep, voted by the people.\n\n#喜羊羊 #BSC #memecoin",
       "media": [
         {
           "type": "image",
@@ -29,7 +29,7 @@
     {
       "id": "gm-1",
       "archetype": "gm",
-      "text": "gm from the tea table 🐑\n\nTea is hot, hongbao stack is taller than yesterday, and $喜羊羊 is already awake.\n\n#喜羊羊 #BNB #BSC #memecoin",
+      "text": "gm 🐑 2027 = 羊年 + the year every 00后 becomes an adult.\n\n看喜羊羊长大的我们重逢了\nWe who grew up watching 喜羊羊 have reunited.\n\n#喜羊羊 #BNBChain #memecoin",
       "media": [
         {
           "type": "image",
@@ -41,7 +41,7 @@
     {
       "id": "builder-1",
       "archetype": "builder-update",
-      "text": "Temple fair doors are open 🐑\n\n8 fresh memes, 3 lantern loops, and live $喜羊羊 bell clips are up at https://happysheepcoin.lol\n\nbsc:0x62e60f0a99dbedc85d356cbfd603b5aca58d7777\n\n#喜羊羊 #BNBChain #memecoin",
+      "text": "Red envelope up, golden bell ringing 🧧🔔\n\n8 fresh memes, 3 lantern loops and live $喜羊羊 clips are up at https://happysheepcoin.lol\n\nFans are also hyped for 《喜羊羊与灰太狼之筐出未来2》 around the 2027 Spring Festival.\n\nbsc:0x62e60f0a99dbedc85d356cbfd603b5aca58d7777\n\n#喜羊羊 #羊年 #BNBChain #memecoin",
       "media": [
         {
           "type": "video",
@@ -53,7 +53,7 @@
     {
       "id": "chart-1",
       "archetype": "chart-as-story",
-      "text": "Red lanterns below, green dragon kite above 🐑\n\nWind picked up over the temple roof and $喜羊羊 never let go of the string.\n\n#喜羊羊 #BNB #BSC #memecoin",
+      "text": "Red lanterns below, green dragon kite above 🐑\n\n羊年老大就是喜羊羊 — the true boss of the Year of the Sheep never lets go of the string.\n\n#喜羊羊 #羊年 #BSC #memecoin",
       "media": [
         {
           "type": "image",
@@ -65,7 +65,7 @@
     {
       "id": "meme-1",
       "archetype": "meme-reaction",
-      "text": "Firecrackers popping on both sides, zero flinch 🐑\n\nJust a sheep in gold shades walking through the noise. $喜羊羊\n\n#喜羊羊 #BNBChain #memecoin",
+      "text": "别看我只是一只羊 😎🐑\n\nFirecrackers popping on both sides, zero flinch. Just a sheep in gold shades walking through the noise.\n\nDon't underestimate me, I'm just a sheep. $喜羊羊\n\n#喜羊羊 #BNBChain #memecoin",
       "media": [
         {
           "type": "image",
@@ -74,5 +74,7 @@
       ],
       "alt": "喜羊羊 strolling calmly in gold-rimmed sunglasses between crackling red firecrackers and lanterns with caption TOO COOL."
     }
-  ]
+  ],
+  "account": "https://x.com/happysheepcoin",
+  "ca": "0x62e60f0a99dbedc85d356cbfd603b5aca58d7777"
 }
