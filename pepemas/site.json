@@ -5,7 +5,7 @@
   "template": "ai",
   "design_mode": "ai",
   "base_template": "ut-hyperinu",
-  "char_style": "framed",
+  "char_style": "cutout",
   "domain": "pepemascoin.lol",
   "ca": "TBA",
   "chain": "robinhood",
@@ -50,7 +50,9 @@
   "logo": "assets/logo.png",
   "banner": "assets/banner.webp",
   "images": [],
-  "characters": [],
+  "characters": [
+    "assets/char1.webp"
+  ],
   "backgrounds": [],
   "resolved": {
     "dex_name": "Uniswap V4",
@@ -65,5 +67,6 @@
   "project_id": "pmxw8fyb09qrgv",
   "exported_at": "2026-12-20T19:22:06.286Z",
   "make_videos": true,
-  "videos": []
+  "videos": [],
+  "custom_design": true
 }
