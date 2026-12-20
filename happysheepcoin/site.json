@@ -14,7 +14,7 @@
   "theme_primary": "#9945FF",
   "theme_secondary": "#14F195",
   "theme": "auto",
-  "domain_status": "not_connected",
+  "domain_status": "live",
   "dns_records": [
     {
       "type": "A",
@@ -31,7 +31,7 @@
   ],
   "tagline": "",
   "about": "I'm just a sheep 🐑 喜羊羊, China's most popular sheep. ",
-  "x_url": "",
+  "x_url": "https://x.com/happysheepcoin",
   "tg_url": "",
   "ref_x_url": "",
   "socials": [],
@@ -63,7 +63,7 @@
   },
   "site_slug": "happysheepcoin",
   "project_id": "pmxvgdwkb808tx",
-  "exported_at": "2026-12-20T06:16:41.413Z",
+  "exported_at": "2026-12-20T06:19:35.292Z",
   "make_videos": true,
   "videos": []
 }
