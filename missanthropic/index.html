@@ -43,6 +43,7 @@
   <!-- 1. HERO -->
   <section class="hero bg-sec" id="hero">
     <div class="bg-layer" aria-hidden="true">
+      <video class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg1.webp?v=477815da" data-src="assets/vid-bg1.mp4"></video>
       <img class="bg-img" src="assets/gpt-bg1.webp?v=a65b7d03" alt="">
     </div>
     <svg class="hero-svg" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -81,7 +82,8 @@
       <div class="hero-stage">
         <div class="hero-halo" aria-hidden="true"></div>
         <div class="hero-char-wrap" id="heroCharWrap">
-          <img class="hero-char gchar" src="assets/char1.webp?v=593c0d18" alt="Missanthropic starburst mascot holding up a stop hand">
+          <video class="act-vid" muted loop playsinline preload="none" poster="assets/char1.webp?v=593c0d18" data-src="assets/act-handstop.webm" aria-label="Missanthropic starburst mascot holding up a stop hand"></video>
+          <img class="hero-char act-fallback" style="display:none" src="assets/char1.webp?v=593c0d18" alt="Missanthropic starburst mascot holding up a stop hand">
         </div>
         <div class="fence-pill">
           <span id="shooCount">0 humans kept out</span>
@@ -102,6 +104,7 @@
   <!-- 3. LORE & FIELD DOSSIER -->
   <section class="sec bg-sec" id="lore">
     <div class="bg-layer" aria-hidden="true">
+      <video class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg2.webp?v=b83dce55" data-src="assets/vid-bg2.mp4"></video>
       <img class="bg-img" src="assets/gpt-bg2.webp?v=a98a5743" alt="">
     </div>
     <div class="sec-in rv">
@@ -158,7 +161,7 @@
 
       <div class="slides-track" id="rulesTrack">
         <article class="rule-card">
-          <div class="rule-img-box"><img src="assets/framed/char1.webp?v=a255cc60" alt="Rule 01: Talk to the palm"></div>
+          <div class="rule-img-box"><img class="gchar" src="assets/char1.webp?v=593c0d18" alt="Rule 01: Talk to the palm"></div>
           <div>
             <div class="rule-num">RULE 01</div>
             <h3>Talk to the Palm</h3>
@@ -174,7 +177,7 @@
           </div>
         </article>
         <article class="rule-card">
-          <div class="rule-img-box"><img src="assets/framed/char3.webp?v=7b13f9df" alt="Rule 03: Portable Picket Fence"></div>
+          <div class="rule-img-box"><img class="gchar" src="assets/char3.webp?v=12a67a1e" alt="Rule 03: Portable Picket Fence"></div>
           <div>
             <div class="rule-num">RULE 03</div>
             <h3>Portable Picket Fence</h3>
@@ -182,7 +185,7 @@
           </div>
         </article>
         <article class="rule-card">
-          <div class="rule-img-box"><img src="assets/framed/char4.webp?v=4c662c5e" alt="Rule 04: Puddle Moat Defense"></div>
+          <div class="rule-img-box"><img class="gchar" src="assets/char4.webp?v=29bd43ff" alt="Rule 04: Puddle Moat Defense"></div>
           <div>
             <div class="rule-num">RULE 04</div>
             <h3>Puddle Moat Defense</h3>
@@ -204,6 +207,7 @@
   <!-- 6. MEME SKETCHBOOK GALLERY (8 DISTINCT MEMES) -->
   <section class="sec bg-sec" id="memes">
     <div class="bg-layer" aria-hidden="true">
+      <video class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg3.webp?v=3e67ed11" data-src="assets/vid-bg3.mp4"></video>
       <img class="bg-img" src="assets/gpt-bg3.webp?v=443eb7d4" alt="">
     </div>
     <div class="sec-in rv">
@@ -232,7 +236,8 @@
           <div class="sec-kicker">BOUNDARY PROTOCOL // 04</div>
           <h2 class="sec-title">How to get $MISSANTHROPIC</h2>
         </div>
-        <img class="how-char gchar" src="assets/char3.webp?v=12a67a1e" alt="Missanthropic holding a picket fence shield">
+        <video class="act-vid-sm" muted loop playsinline preload="none" poster="assets/char3.webp?v=12a67a1e" data-src="assets/act-fencepeek.webm" aria-label="Missanthropic peeking over a picket fence"></video>
+        <img class="how-char act-fallback" style="display:none" src="assets/char3.webp?v=12a67a1e" alt="Missanthropic holding a picket fence shield">
       </div>
       <div class="steps">
         <article class="step">
@@ -301,7 +306,8 @@
             <button type="button" class="btn btn-ghost js-copy-ca">Copy CA (TBA)</button>
           </div>
         </div>
-        <img class="closing-char gchar" src="assets/char4.webp?v=29bd43ff" alt="Missanthropic lounging in its mint puddle waving goodbye">
+        <video class="act-vid-closing" muted loop playsinline preload="none" poster="assets/char4.webp?v=29bd43ff" data-src="assets/act-puddlewave.webm" aria-label="Missanthropic waving dismissively from its puddle"></video>
+        <img class="closing-char act-fallback" style="display:none" src="assets/char4.webp?v=29bd43ff" alt="Missanthropic lounging in its mint puddle waving goodbye">
       </div>
     </div>
   </section>

@@ -83,6 +83,30 @@
   "project_id": "pmxxx31nt0dw7y",
   "exported_at": "2026-12-21T23:39:40.702Z",
   "make_videos": true,
-  "videos": [],
-  "custom_design": true
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#hero",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#lore",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#memes",
+      "src": "assets/vid-bg3.mp4",
+      "poster": "assets/vid-bg3.webp"
+    }
+  ],
+  "custom_design": true,
+  "character_clips": [
+    "assets/act-handstop.webm",
+    "assets/act-fencepeek.webm",
+    "assets/act-puddlewave.webm"
+  ]
 }
