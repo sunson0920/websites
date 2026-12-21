@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-21T23:57:50Z",
+  "posts": [
+    {
+      "id": "ca-1",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "The picket fence goes up soon on Robinhood. 🚧\n\nCA: TBA\n\nKeep your balloons behind the line until the official address drops for $MISSANTHROPIC.\n\n#MISSANTHROPIC #Robinhood #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/ca-card.webp"
+        }
+      ],
+      "alt": "Missanthropic white starburst mascot holding up a stop palm on a terracotta chalk brand card labeled Official CA"
+    },
+    {
+      "id": "lore-1",
+      "archetype": "lore-one-liner",
+      "text": "They brought balloons, flowers, and gift boxes.\n\n$MISSANTHROPIC raised one chalky palm and went right back to staring at the clouds. 🚧\n\n#MISSANTHROPIC #Robinhood #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/lore-16x9.webp"
+        }
+      ],
+      "alt": "Missanthropic starburst creature sitting peacefully alone behind a white picket fence on a terracotta hill at dusk"
+    },
+    {
+      "id": "chart-1",
+      "archetype": "chart-as-story",
+      "text": "Staring at green chalk candles in complete silence.\n\nIf you lean over the easel to give advice, the palm comes out. $MISSANTHROPIC 🚧\n\n#MISSANTHROPIC #Robinhood #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme3.webp"
+        }
+      ],
+      "alt": "Missanthropic studying a green candlestick chart on a chalkboard easel while blocking a stick figure with its palm"
+    },
+    {
+      "id": "meme-1",
+      "archetype": "meme-reaction",
+      "text": "Pov: someone just asked if $MISSANTHROPIC wants to hop on a quick call. 🚧\n\n#MISSANTHROPIC #Robinhood #memecoin",
+      "media": [
+        {
+          "type": "video",
+          "src": "xposts/act-handstop.mp4"
+        }
+      ],
+      "alt": "Animated Missanthropic starburst mascot thrusting its palm forward in a firm stop gesture on a terracotta background"
+    },
+    {
+      "id": "gm-1",
+      "archetype": "gm",
+      "text": "gm to the puddle, the tea, and the noise-canceling headphones.\n\nEveryone else can wait outside the fence. $MISSANTHROPIC 🚧\n\n#MISSANTHROPIC #Robinhood #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme2.webp"
+        }
+      ],
+      "alt": "Missanthropic wearing noise-canceling headphones sipping tea in a mint puddle while stick figures knock outside"
+    },
+    {
+      "id": "countdown-1",
+      "archetype": "countdown",
+      "text": "Five deadbolts checked. Picket fence painted. Drool puddle topped off.\n\n$MISSANTHROPIC is almost ready for Robinhood. 🚧\n\n#MISSANTHROPIC #Robinhood #memecoin",
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/vid-bg1.mp4"
+        }
+      ],
+      "alt": "Atmospheric terracotta dusk sky with drifting hand-drawn chalk clouds and a quiet white picket fence"
+    }
+  ]
+}
