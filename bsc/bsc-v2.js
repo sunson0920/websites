@@ -1,5 +1,5 @@
 /* Binance Sheep Coin ($BSC) — Golden Bullion Vault Exchange v2 */
-var CA = "TBA";
+var CA = "0x7c5c56113a422d971f489d20c9762377fd9a7777";
 (function () {
   const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
