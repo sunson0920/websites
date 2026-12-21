@@ -50,7 +50,9 @@
   "logo": "assets/logo.webp",
   "banner": "assets/banner.webp",
   "images": [],
-  "characters": [],
+  "characters": [
+    "assets/char1.webp"
+  ],
   "backgrounds": [],
   "resolved": {
     "dex_name": "PancakeSwap",
@@ -65,5 +67,7 @@
   "project_id": "pmxwymw1htv0ya",
   "exported_at": "2026-12-21T07:35:19.968Z",
   "make_videos": true,
-  "videos": []
+  "videos": [],
+  "custom_design": true,
+  "archetype": "golden-bullion-vault-exchange"
 }
