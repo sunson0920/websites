@@ -9,14 +9,16 @@
 <meta property="og:title" content="Missanthropic ($MISSANTHROPIC)">
 <meta property="og:description" content="Misanthropic is such an accurate name for the makers of Claude.">
 <meta property="og:image" content="assets/logo.png?v=0da7cbe7">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo.png?v=0da7cbe7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/miss-v1.css">
+<link rel="stylesheet" href="assets/miss-v2.css">
 </head>
 <body data-ca="TBA" data-chain="robinhood" data-char-style="cutout">
 <div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
+<div class="chalk-parts" id="chalkParts" aria-hidden="true"></div>
 
 <header class="nav">
   <div class="nav-in">
@@ -27,27 +29,34 @@
     </a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#lore">Dossier</a>
+      <a href="#rules">Boundary Rules</a>
+      <a href="#memes">Sketchbook</a>
       <a href="#how">How to Buy</a>
-      <a href="#footer">Links</a>
+      <a href="#chart">Chart</a>
+      <a href="#faq">FAQ</a>
     </nav>
-    <a class="nav-cta" href="https://app.uniswap.org/" target="_blank" rel="noopener">Buy on Uniswap</a>
+    <a class="nav-cta js-buy-btn" href="https://app.uniswap.org/" target="_blank" rel="noopener">Buy on Uniswap</a>
   </div>
 </header>
 
 <main>
-  <section class="hero" id="hero">
+  <!-- 1. HERO -->
+  <section class="hero bg-sec" id="hero">
+    <div class="bg-layer" aria-hidden="true">
+      <img class="bg-img" src="assets/gpt-bg1.webp?v=a65b7d03" alt="">
+    </div>
     <svg class="hero-svg" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-      <g fill="none" stroke="rgba(250,241,236,0.16)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <g fill="none" stroke="rgba(250,241,236,0.18)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="M90 150 Q120 110 165 130 Q205 95 250 135 Q295 130 290 170 L95 170 Z"/>
         <path d="M1110 120 Q1145 84 1190 105 Q1235 76 1280 116 Q1322 115 1315 150 L1115 150 Z"/>
         <path d="M460 110 l8 18 l18 8 l-18 8 l-8 18 l-8-18 l-18-8 l18-8 z"/>
         <path d="M980 210 l6 14 l14 6 l-14 6 l-6 14 l-6-14 l-14-6 l14-6 z"/>
       </g>
-      <g fill="none" stroke="rgba(218,118,87,0.28)" stroke-width="3" stroke-linecap="round">
-        <path d="M0 740 L1440 740"/>
-        <path d="M40 740 V675 L58 655 L76 675 V740 M105 740 V675 L123 655 L141 675 V740 M170 740 V675 L188 655 L206 675 V740 M235 740 V675 L253 655 L271 675 V740 M300 740 V675 L318 655 L336 675 V740"/>
-        <path d="M1100 740 V675 L1118 655 L1136 675 V740 M1165 740 V675 L1183 655 L1201 675 V740 M1230 740 V675 L1248 655 L1266 675 V740 M1295 740 V675 L1313 655 L1331 675 V740"/>
-        <path d="M35 692 H342 M35 720 H342 M1095 692 H1338 M1095 720 H1338"/>
+      <g fill="none" stroke="rgba(218,118,87,0.3)" stroke-width="3" stroke-linecap="round">
+        <path d="M0 745 L1440 745"/>
+        <path d="M40 745 V680 L58 660 L76 680 V745 M105 745 V680 L123 660 L141 680 V745 M170 745 V680 L188 660 L206 680 V745 M235 745 V680 L253 660 L271 680 V745"/>
+        <path d="M1120 745 V680 L1138 660 L1156 680 V745 M1185 745 V680 L1203 660 L1221 680 V745 M1250 745 V680 L1268 660 L1286 680 V745 M1315 745 V680 L1333 660 L1351 680 V745"/>
+        <path d="M35 696 H278 M35 724 H278 M1115 696 H1358 M1115 724 H1358"/>
       </g>
     </svg>
 
@@ -55,23 +64,25 @@
       <div>
         <div class="kicker"><span class="kicker-dot"></span> DO NOT DISTURB · ROBINHOOD</div>
         <h1 class="hero-title">Missanthropic <span class="accent">$MISSANTHROPIC</span></h1>
-        <p class="hero-sub">Misanthropic is such an accurate name for the makers of Claude. Stay behind the picket fence, keep your balloons, and respect the drool puddle.</p>
+        <p class="hero-sub">Misanthropic is such an accurate name for the makers of Claude. Keep your balloons behind the picket fence and respect the mint drool puddle.</p>
 
         <div class="ca-box" data-ca="TBA">
           <span class="ca-label">CA</span>
           <code class="ca-text">TBA</code>
-          <button type="button" class="ca-copy" id="copyCaBtn">Copy</button>
+          <button type="button" class="ca-copy js-copy-ca">Copy</button>
         </div>
 
         <div class="hero-btns">
-          <a class="btn btn-primary" href="https://app.uniswap.org/" target="_blank" rel="noopener">Buy $MISSANTHROPIC</a>
+          <a class="btn btn-primary js-buy-btn" href="https://app.uniswap.org/" target="_blank" rel="noopener">Buy $MISSANTHROPIC</a>
           <a class="btn btn-ghost" href="https://dexscreener.com/robinhood" target="_blank" rel="noopener">DexScreener Chart</a>
         </div>
       </div>
 
       <div class="hero-stage">
         <div class="hero-halo" aria-hidden="true"></div>
-        <img class="hero-char gchar" src="assets/char1.webp?v=593c0d18" alt="Missanthropic starburst mascot holding up a stop hand">
+        <div class="hero-char-wrap" id="heroCharWrap">
+          <img class="hero-char gchar" src="assets/char1.webp?v=593c0d18" alt="Missanthropic starburst mascot holding up a stop hand">
+        </div>
         <div class="fence-pill">
           <span id="shooCount">0 humans kept out</span>
           <button type="button" class="fence-btn" id="shooBtn">Shoo</button>
@@ -80,6 +91,7 @@
     </div>
   </section>
 
+  <!-- 2. MARQUEE -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
       <span>STAY BEHIND THE FENCE</span><span>✦</span><span>$MISSANTHROPIC</span><span>✦</span><span>NO HUMANS ALLOWED</span><span>✦</span><span>ROBINHOOD CHAIN</span><span>✦</span><span>TALK TO THE PALM</span><span>✦</span>
@@ -87,31 +99,141 @@
     </div>
   </div>
 
-  <section class="sec" id="lore">
+  <!-- 3. LORE & FIELD DOSSIER -->
+  <section class="sec bg-sec" id="lore">
+    <div class="bg-layer" aria-hidden="true">
+      <img class="bg-img" src="assets/gpt-bg2.webp?v=a98a5743" alt="">
+    </div>
     <div class="sec-in rv">
       <div class="sec-kicker">FIELD DOSSIER // 01</div>
       <h2 class="sec-title">Built to keep everyone at arm's length.</h2>
-      <p class="sec-lead">Tiny stick figures keep lining up with balloons, daisies, and gift boxes. Missanthropic just raises one chalky palm, stands in its mint drool puddle, and politely declines the entire human race.</p>
+      <p class="sec-lead">Stick figures keep lining up with balloons, daisies, and gift boxes. Missanthropic just raises one chalky palm, stands in its mint drool puddle, and politely declines the entire human race.</p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-val" data-count="100" data-suffix="%">100%</div>
+          <div class="stat-lbl">Personal Space Enforced</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" data-count="5" data-suffix="x">5x</div>
+          <div class="stat-lbl">Deadbolts on the Door</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" data-count="0" data-suffix=" Humans">0 Humans</div>
+          <div class="stat-lbl">Invited Inside the Fence</div>
+        </div>
+      </div>
 
       <div class="lore-grid">
         <div class="banner-frame">
           <img src="assets/banner.webp?v=5303bc7e" alt="Missanthropic banner showing the starburst mascot holding back stick figures">
         </div>
-        <div class="dossier-card">
-          <div class="dossier-row"><span class="dossier-k">Name</span><span class="dossier-v">Missanthropic</span></div>
-          <div class="dossier-row"><span class="dossier-k">Ticker</span><span class="dossier-v">$MISSANTHROPIC</span></div>
-          <div class="dossier-row"><span class="dossier-k">Network</span><span class="dossier-v">Robinhood</span></div>
-          <div class="dossier-row"><span class="dossier-k">DEX</span><span class="dossier-v">Uniswap</span></div>
-          <div class="dossier-row"><span class="dossier-k">Contract</span><span class="dossier-v"><code class="ca-text">TBA</code></span></div>
+        <div class="dossier-wrap">
+          <img class="dossier-char gchar" src="assets/char2.webp?v=42d4abb3" alt="Missanthropic wearing noise-canceling headphones and sunglasses">
+          <div class="dossier-card">
+            <div class="dossier-row"><span class="dossier-k">Name</span><span class="dossier-v">Missanthropic</span></div>
+            <div class="dossier-row"><span class="dossier-k">Ticker</span><span class="dossier-v">$MISSANTHROPIC</span></div>
+            <div class="dossier-row"><span class="dossier-k">Network</span><span class="dossier-v">Robinhood</span></div>
+            <div class="dossier-row"><span class="dossier-k">DEX</span><span class="dossier-v">Uniswap</span></div>
+            <div class="dossier-row"><span class="dossier-k">Contract</span><span class="dossier-v"><code class="ca-text">TBA</code></span></div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- 4. BOUNDARY RULES SLIDES -->
+  <section class="sec" id="rules" style="background:var(--bg2)">
+    <div class="sec-in rv">
+      <div class="slides-head">
+        <div>
+          <div class="sec-kicker">BOUNDARY HANDBOOK // 02</div>
+          <h2 class="sec-title">Four ways Missanthropic says no.</h2>
+        </div>
+        <div class="slide-ctrls">
+          <button type="button" class="slide-btn" id="slidePrev" aria-label="Previous rule">←</button>
+          <button type="button" class="slide-btn" id="slideNext" aria-label="Next rule">→</button>
+        </div>
+      </div>
+
+      <div class="slides-track" id="rulesTrack">
+        <article class="rule-card">
+          <div class="rule-img-box"><img src="assets/framed/char1.webp?v=a255cc60" alt="Rule 01: Talk to the palm"></div>
+          <div>
+            <div class="rule-num">RULE 01</div>
+            <h3>Talk to the Palm</h3>
+            <p>One giant chalky hand raised at eye level stops balloons, small talk, and unsolicited pitches on contact.</p>
+          </div>
+        </article>
+        <article class="rule-card">
+          <div class="rule-img-box"><img src="assets/framed/char2.webp?v=709f1043" alt="Rule 02: Noise Canceling Only"></div>
+          <div>
+            <div class="rule-num">RULE 02</div>
+            <h3>Noise-Canceling Always On</h3>
+            <p>Terracotta headphones and dark shades tuned strictly to lo-fi chalk static and zero human voices.</p>
+          </div>
+        </article>
+        <article class="rule-card">
+          <div class="rule-img-box"><img src="assets/framed/char3.webp?v=7b13f9df" alt="Rule 03: Portable Picket Fence"></div>
+          <div>
+            <div class="rule-num">RULE 03</div>
+            <h3>Portable Picket Fence</h3>
+            <p>Never leave home without a pocket-sized wooden fence to drop instantly whenever someone gets within six feet.</p>
+          </div>
+        </article>
+        <article class="rule-card">
+          <div class="rule-img-box"><img src="assets/framed/char4.webp?v=4c662c5e" alt="Rule 04: Puddle Moat Defense"></div>
+          <div>
+            <div class="rule-num">RULE 04</div>
+            <h3>Puddle Moat Defense</h3>
+            <p>When standing up feels like too much effort, lounge in the mint drool puddle and wave everyone away.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. REVERSE MARQUEE -->
+  <div class="marquee marquee-rev" aria-hidden="true">
+    <div class="marquee-track">
+      <span>ZERO NEIGHBORS</span><span>✦</span><span>PARTY OF ONE</span><span>✦</span><span>DO NOT DISTURB</span><span>✦</span><span>$MISSANTHROPIC</span><span>✦</span><span>PEACE AT LAST</span><span>✦</span>
+      <span>ZERO NEIGHBORS</span><span>✦</span><span>PARTY OF ONE</span><span>✦</span><span>DO NOT DISTURB</span><span>✦</span><span>$MISSANTHROPIC</span><span>✦</span><span>PEACE AT LAST</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- 6. MEME SKETCHBOOK GALLERY (8 DISTINCT MEMES) -->
+  <section class="sec bg-sec" id="memes">
+    <div class="bg-layer" aria-hidden="true">
+      <img class="bg-img" src="assets/gpt-bg3.webp?v=443eb7d4" alt="">
+    </div>
+    <div class="sec-in rv">
+      <div class="sec-kicker">CHALK SKETCHBOOK // 03</div>
+      <h2 class="sec-title">Anti-social field notes.</h2>
+      <p class="sec-lead">Click any sketch to inspect the full frame. Eight documented encounters where Missanthropic chose peace over people.</p>
+
+      <div class="meme-grid">
+        <figure class="meme-tile"><img class="gimg" src="assets/meme1.webp?v=f4411cca" alt="STAY OUT $MISSANTHROPIC" loading="lazy"><figcaption class="meme-cap"><span>SKETCH #01</span><span>STAY OUT</span></figcaption></figure>
+        <figure class="meme-tile"><img class="gimg" src="assets/meme2.webp?v=897202ff" alt="NO HUMANS $MISSANTHROPIC" loading="lazy"><figcaption class="meme-cap"><span>SKETCH #02</span><span>NO HUMANS</span></figcaption></figure>
+        <figure class="meme-tile"><img class="gimg" src="assets/meme3.webp?v=e9f2bcde" alt="DO NOT DISTURB $MISSANTHROPIC" loading="lazy"><figcaption class="meme-cap"><span>SKETCH #03</span><span>DO NOT DISTURB</span></figcaption></figure>
+        <figure class="meme-tile"><img class="gimg" src="assets/meme4.webp?v=8cde4403" alt="LEAVE ME ALONE $MISSANTHROPIC" loading="lazy"><figcaption class="meme-cap"><span>SKETCH #04</span><span>LEAVE ME ALONE</span></figcaption></figure>
+        <figure class="meme-tile"><img class="gimg" src="assets/meme5.webp?v=060bb980" alt="PEACE AT LAST $MISSANTHROPIC" loading="lazy"><figcaption class="meme-cap"><span>SKETCH #05</span><span>PEACE AT LAST</span></figcaption></figure>
+        <figure class="meme-tile"><img class="gimg" src="assets/meme6.webp?v=d297e296" alt="ZERO NEIGHBORS $MISSANTHROPIC" loading="lazy"><figcaption class="meme-cap"><span>SKETCH #06</span><span>ZERO NEIGHBORS</span></figcaption></figure>
+        <figure class="meme-tile"><img class="gimg" src="assets/meme7.webp?v=85b326d9" alt="PARTY OF ONE $MISSANTHROPIC" loading="lazy"><figcaption class="meme-cap"><span>SKETCH #07</span><span>PARTY OF ONE</span></figcaption></figure>
+        <figure class="meme-tile"><img class="gimg" src="assets/meme8.webp?v=f816a968" alt="GN $MISSANTHROPIC" loading="lazy"><figcaption class="meme-cap"><span>SKETCH #08</span><span>GN</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. HOW TO BUY -->
   <section class="sec" id="how" style="background:var(--bg2)">
     <div class="sec-in rv">
-      <div class="sec-kicker">BOUNDARY PROTOCOL // 02</div>
-      <h2 class="sec-title">How to get $MISSANTHROPIC</h2>
+      <div class="how-top">
+        <div>
+          <div class="sec-kicker">BOUNDARY PROTOCOL // 04</div>
+          <h2 class="sec-title">How to get $MISSANTHROPIC</h2>
+        </div>
+        <img class="how-char gchar" src="assets/char3.webp?v=12a67a1e" alt="Missanthropic holding a picket fence shield">
+      </div>
       <div class="steps">
         <article class="step">
           <span class="step-num">STEP 01</span>
@@ -121,13 +243,65 @@
         <article class="step">
           <span class="step-num">STEP 02</span>
           <h3>Open Uniswap</h3>
-          <p>Head to Uniswap, connect your wallet, and wait for the official contract address (currently TBA) to be announced.</p>
+          <p>Head to Uniswap, connect your wallet, and verify the official contract address (currently TBA) once announced.</p>
         </article>
         <article class="step">
           <span class="step-num">STEP 03</span>
-          <h3>Swap &amp; Respect the Puddle</h3>
-          <p>Paste the verified CA once live, confirm your swap for $MISSANTHROPIC, and step cleanly back behind the pickets.</p>
+          <h3>Swap &amp; Step Back</h3>
+          <p>Paste the verified CA when live, confirm your swap for $MISSANTHROPIC, and quietly step back behind the pickets.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. LIVE CHART -->
+  <section class="sec" id="chart">
+    <div class="sec-in rv">
+      <div class="sec-kicker">CHART MONITOR // 05</div>
+      <h2 class="sec-title">Watch the Robinhood candles from afar.</h2>
+      <p class="sec-lead">No need to lean over Missanthropic's shoulder. Track the Robinhood chart right here or open DexScreener directly.</p>
+      <div class="chart-frame">
+        <iframe src="https://dexscreener.com/robinhood?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15" title="DexScreener Robinhood Chart" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ & CLOSING -->
+  <section class="sec" id="faq" style="background:var(--bg2)">
+    <div class="sec-in rv">
+      <div class="sec-kicker">FREQUENTLY IGNORED QUESTIONS // 06</div>
+      <h2 class="sec-title">FAQ</h2>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-q"><span>What is Missanthropic ($MISSANTHROPIC)?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">Missanthropic is a community memecoin on Robinhood inspired by the line "Misanthropic is such an accurate name for the makers of Claude" and our chalk-drawn starburst mascot who prefers peace behind a picket fence.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>What is the official Contract Address (CA)?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">The contract address is currently <strong>TBA</strong>. Once deployed, the official CA will appear right at the top of this page.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Where can I trade $MISSANTHROPIC?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">Trading is on Uniswap on the Robinhood network, with live charts tracked on DexScreener.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Is Missanthropic affiliated with Anthropic or Claude?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">No. Missanthropic is an independent parody memecoin created for entertainment and community culture, with zero affiliation.</div>
+        </div>
+      </div>
+
+      <div class="closing">
+        <div>
+          <div class="sec-kicker">CLOSING NOTICE</div>
+          <h2 class="sec-title">Okay, you've seen enough. Go home.</h2>
+          <p class="sec-lead" style="margin-bottom:22px">Bookmark the page, grab the CA once live, and let Missanthropic nap in peace.</p>
+          <div class="hero-btns">
+            <a class="btn btn-primary js-buy-btn" href="https://app.uniswap.org/" target="_blank" rel="noopener">Buy on Uniswap</a>
+            <button type="button" class="btn btn-ghost js-copy-ca">Copy CA (TBA)</button>
+          </div>
+        </div>
+        <img class="closing-char gchar" src="assets/char4.webp?v=29bd43ff" alt="Missanthropic lounging in its mint puddle waving goodbye">
       </div>
     </div>
   </section>
@@ -143,6 +317,21 @@
   </div>
 </footer>
 
-<script src="assets/miss-v1.js" defer></script>
+<div class="mob-bar">
+  <span style="font-family:var(--font-mono);font-size:.8rem;color:var(--a2)">$MISSANTHROPIC</span>
+  <div style="display:flex;gap:8px">
+    <button type="button" class="btn btn-ghost js-copy-ca">Copy CA</button>
+    <a class="btn btn-primary js-buy-btn" href="https://app.uniswap.org/" target="_blank" rel="noopener">Buy</a>
+  </div>
+</div>
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Meme preview">
+  <div class="lb-in">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <img id="lbImg" src="" alt="">
+  </div>
+</div>
+
+<script src="assets/miss-v2.js" defer></script>
 </body>
 </html>
