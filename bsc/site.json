@@ -83,7 +83,31 @@
   "project_id": "pmxwymw1htv0ya",
   "exported_at": "2026-12-21T07:43:47.605Z",
   "make_videos": true,
-  "videos": [],
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#hero",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#lore",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#flock",
+      "src": "assets/vid-bg3.mp4",
+      "poster": "assets/vid-bg3.webp"
+    }
+  ],
   "custom_design": true,
-  "archetype": "golden-bullion-vault-exchange"
+  "archetype": "golden-bullion-vault-exchange",
+  "character_actions": [
+    "assets/act-roll.webm",
+    "assets/act-mallet.webm",
+    "assets/act-chart.webm"
+  ]
 }

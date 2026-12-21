@@ -41,7 +41,7 @@ var CA = "0x7c5c56113a422d971f489d20c9762377fd9a7777";
   }
 
   // Lazy play/pause background videos (max 2 playing, paused offscreen)
-  const bgVideos = Array.from(document.querySelectorAll("video.mss-bgvid"));
+  const bgVideos = Array.from(document.querySelectorAll("video.mss-bgvid, video.mss-actvid"));
   if (!reduced && bgVideos.length && "IntersectionObserver" in window) {
     const active = new Set();
     const vio = new IntersectionObserver((entries) => {

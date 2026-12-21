@@ -406,3 +406,8 @@ a { color: inherit; text-decoration: none; }
   .reveal { opacity: 1 !important; transform: none !important; }
   #gold-canvas { display: none; }
 }
+
+.char-clip-box { position: relative; height: 240px; display: grid; place-items: center; margin: 0 auto 14px; }
+.char-clip { max-height: 240px; max-width: 100%; width: auto; height: auto; object-fit: contain; filter: drop-shadow(0 18px 24px rgba(0,0,0,0.72)); }
+.char-clip-fallback { display: none; height: 230px; width: auto; margin: 0 auto; }
+@media (prefers-reduced-motion: reduce) { .char-clip, video.mss-bgvid { display: none !important; } .char-clip-fallback { display: block !important; } }
