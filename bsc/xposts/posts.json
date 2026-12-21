@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-21T07:55:38.863519Z",
+  "posts": [
+    {
+      "id": "bsc-official-ca",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "The Golden Fleece Vault is officially open on BNB Chain \ud83d\udc11\n\nbsc:0x7c5c56113a422d971f489d20c9762377fd9a7777\n\nVerify only on https://bnbsheep.lol \u2014 grazing straight into 2027.\n\n#BSC #BNB #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/xpost-ca.webp"
+        }
+      ],
+      "alt": "Binance Sheep Coin ($BSC) official vault live brand card featuring the fluffy white sheep mascot beside a golden sheep medallion."
+    },
+    {
+      "id": "bsc-lore-vault",
+      "archetype": "lore",
+      "text": "Every chain cycle crowns one mascot before the calendar turns \ud83d\udc11\n\n2027 is the Year of the Sheep, and $BSC already claimed the vault floor.\n\n#BSC #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/xpost-lore.webp"
+        }
+      ],
+      "alt": "Fluffy white Binance Sheep Coin mascot standing inside a glowing obsidian-and-gold sovereign bullion vault hall."
+    },
+    {
+      "id": "bsc-chart-story",
+      "archetype": "chart-as-story",
+      "text": "Desk 01 stays calm when the emerald candles start stacking \ud83d\udc11\n\nWool fluffed, hooves on the board, eyes on the BNB Chain skyline.\n\n#BSC #BNB #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/xpost-chart.webp"
+        }
+      ],
+      "alt": "Binance Sheep Coin mascot at a golden trading desk surrounded by rising emerald green candlesticks."
+    },
+    {
+      "id": "bsc-gm-vault",
+      "archetype": "gm",
+      "text": "gm from the fluffiest vault on BNB Chain \ud83d\udc11\n\nFresh golden tea poured, bullion doors unlocked, flock wide awake for $BSC.\n\n#BSC #BNB #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/xpost-gm.webp"
+        }
+      ],
+      "alt": "Binance Sheep Coin mascot sipping golden tea inside an open obsidian bullion vault."
+    },
+    {
+      "id": "bsc-meme-candles",
+      "archetype": "meme-reaction",
+      "text": "Other mascots chase noise while the flock grazes straight on green candles \ud83d\udc11\n\nZero stress, maximum wool, pure $BSC pasture energy.\n\n#BSC #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/xpost-meme.webp"
+        }
+      ],
+      "alt": "Binance Sheep Coin mascot happily grazing in a glowing meadow of emerald green candlestick stalks."
+    },
+    {
+      "id": "bsc-community-bell",
+      "archetype": "community-spotlight",
+      "text": "Ring the golden opening bell for everyone holding the fleece early \ud83d\udc11\n\nThe 2027 Year of the Sheep starts with the $BSC flock right here.\n\n#BSC #BNB #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/xpost-bell.webp"
+        }
+      ],
+      "alt": "Binance Sheep Coin mascot ringing a giant golden exchange opening bell under falling gold confetti."
+    }
+  ]
+}
