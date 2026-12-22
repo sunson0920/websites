@@ -86,5 +86,25 @@
   "videos": [],
   "custom_design": true,
   "copy_overrides": {},
-  "archetype": "alpine-avalanche-arcade"
+  "archetype": "alpine-avalanche-arcade",
+  "character_clips": [
+    {
+      "name": "act-roll",
+      "webm": "assets/act-roll.webm",
+      "webp": "assets/act-roll.webp",
+      "slot": "#hero"
+    },
+    {
+      "name": "act-smash",
+      "webm": "assets/act-smash.webm",
+      "webp": "assets/act-smash.webp",
+      "slot": "#faq"
+    },
+    {
+      "name": "act-launch",
+      "webm": "assets/act-launch.webm",
+      "webp": "assets/act-launch.webp",
+      "slot": "#join"
+    }
+  ]
 }

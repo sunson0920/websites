@@ -146,3 +146,11 @@
   .hero-bg img,.hud-meter i,.arcade-img img,.faq-char,.closing-char{animation:none!important}
   .run-ball,.arcade-track,.stage-panel,.lb,.lb img{transition:none!important}
 }
+
+/* action clips */
+video.act-vid,img.act-anim{display:block}
+video.hero-char.act-vid,img.hero-char.act-anim{position:relative;z-index:2;width:min(440px,92vw);height:auto;filter:drop-shadow(0 22px 32px rgba(0,0,0,.72)) drop-shadow(0 0 28px rgba(240,185,11,.35))}
+video.faq-char.act-vid,img.faq-char.act-anim{width:min(340px,80%);height:auto;margin-top:20px;filter:drop-shadow(0 18px 26px rgba(0,0,0,.6)) drop-shadow(0 0 22px rgba(240,185,11,.3))}
+video.closing-char.act-vid,img.closing-char.act-anim{width:min(320px,72vw);height:auto;filter:drop-shadow(0 18px 26px rgba(0,0,0,.65)) drop-shadow(0 0 26px rgba(240,185,11,.4))}
+.act-fallback:has(+ .act-vid),.act-fallback:has(+ .act-anim){display:none}
+@media (prefers-reduced-motion: reduce){.act-fallback:has(+ .act-vid){display:block} video.act-vid{display:none!important}}
