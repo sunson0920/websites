@@ -50,7 +50,9 @@
   "logo": "assets/logo.webp",
   "banner": "assets/banner.webp",
   "images": [],
-  "characters": [],
+  "characters": [
+    "assets/char1.webp"
+  ],
   "backgrounds": [],
   "resolved": {
     "dex_name": "PancakeSwap",
@@ -65,5 +67,6 @@
   "project_id": "pmxyawf51oqwg2",
   "exported_at": "2026-12-22T06:06:26.188Z",
   "make_videos": false,
-  "videos": []
+  "videos": [],
+  "custom_design": true
 }

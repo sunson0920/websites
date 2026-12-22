@@ -1,0 +1,138 @@
+/* Binance Bal ($BNBBALL) — Alpine Avalanche Arcade v1 */
+:root{
+  --a:#f0b90b;
+  --a2:#7db4ff;
+  --bg:#080705;
+  --bg2:#120f08;
+  --surface:#1b160c;
+  --card:#151109;
+  --ink:#faf4eb;
+  --muted:#cbbba0;
+  --on:#0b0900;
+  --line:rgba(240,185,11,.28);
+  --glow:rgba(240,185,11,.55);
+  --grad:linear-gradient(135deg,#ffd54f 0%,#f0b90b 48%,#d98a00 100%);
+  --part:#f0b90b;
+  --dur-fast:160ms;
+  --dur:380ms;
+  --ease-out:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{margin:0;padding:0;overflow-x:hidden;background:var(--bg);color:var(--ink);font-family:'Space Grotesk',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;padding:0;overflow-x:hidden;background:var(--bg);color:var(--ink);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+
+/* Scroll Progress */
+#scroll-bar{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--a),var(--a2),var(--a));z-index:100;pointer-events:none}
+
+/* Nav HUD */
+.hud-nav{position:sticky;top:0;z-index:90;background:rgba(8,7,5,.94);border-bottom:1px solid var(--line)}
+.hud-nav-inner{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Russo One',sans-serif;letter-spacing:.03em}
+.brand img{width:38px;height:38px;border-radius:50%;border:2px solid var(--a);object-fit:cover}
+.brand-name{font-size:1.05rem;color:var(--ink)}
+.brand-tick{font-family:'JetBrains Mono',monospace;font-size:.75rem;padding:2px 8px;border-radius:999px;background:rgba(240,185,11,.15);border:1px solid var(--line);color:var(--a);font-weight:700}
+.nav-links{display:flex;align-items:center;gap:20px;font-size:.9rem;font-weight:600;color:var(--muted)}
+.nav-links a{padding:6px 4px;transition:color var(--dur-fast)}
+.nav-links a:hover{color:var(--a)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:10px;font-weight:700;font-size:.92rem;letter-spacing:.02em;position:relative;overflow:hidden;transition:transform var(--dur-fast) var(--ease-out),box-shadow var(--dur-fast)}
+.btn:active{transform:scale(.97)}
+.btn-gold{background:var(--grad);color:var(--on);box-shadow:0 6px 24px rgba(240,185,11,.32)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(240,185,11,.48)}
+.btn-gold::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .55s var(--ease-out)}
+.btn-gold:hover::after{transform:translateX(120%)}
+.btn-ice{background:rgba(125,180,255,.12);color:var(--ink);border:1px solid rgba(125,180,255,.4)}
+.btn-ice:hover{transform:translateY(-2px);border-color:var(--a2);background:rgba(125,180,255,.2)}
+
+/* Hero — Alpine Avalanche Arcade */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;padding:56px 20px 64px;background:radial-gradient(ellipse 75% 55% at 78% 18%,rgba(240,185,11,.26),transparent 62%),radial-gradient(ellipse 60% 50% at 15% 80%,rgba(125,180,255,.16),transparent 60%),linear-gradient(180deg,#090b12 0%,#0c0905 60%,#080705 100%)}
+.hero-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.slope-grid{position:absolute;left:-15%;right:-15%;bottom:-14%;height:56%;z-index:0;pointer-events:none;background-image:linear-gradient(to right,rgba(240,185,11,.2) 1px,transparent 1px),linear-gradient(to bottom,rgba(125,180,255,.18) 1px,transparent 1px);background-size:56px 44px;transform:perspective(520px) rotateX(62deg) skewX(-6deg);transform-origin:50% 100%;opacity:.55;mask-image:linear-gradient(to top,#000 35%,transparent 100%);-webkit-mask-image:linear-gradient(to top,#000 35%,transparent 100%)}
+.hero-inner{position:relative;z-index:3;max-width:1240px;width:100%;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.hud-pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.hud-pill{font-family:'JetBrains Mono',monospace;font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:5px 11px;border-radius:6px;background:rgba(240,185,11,.12);border:1px solid var(--line);color:var(--a)}
+.hud-pill.ice{background:rgba(125,180,255,.12);border-color:rgba(125,180,255,.35);color:var(--a2)}
+.hero-title{font-family:'Russo One',sans-serif;font-size:clamp(2.9rem,6.8vw,5.6rem);line-height:.96;margin:0 0 14px;letter-spacing:.01em;text-transform:uppercase;color:#fff8e6;text-shadow:0 2px 0 #c98a00,0 4px 0 #9f6b00,0 6px 0 #6e4800,0 14px 36px rgba(240,185,11,.38)}
+.hero-title .accent{display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 18px rgba(240,185,11,.35))}
+.hero-sub{font-size:clamp(1.05rem,1.8vw,1.3rem);color:var(--muted);max-width:52ch;margin:0 0 26px}
+.hero-sub strong{color:var(--ink)}
+.ca-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:24px;max-width:540px}
+.ca-label{font-family:'JetBrains Mono',monospace;font-size:.74rem;font-weight:700;color:var(--a);letter-spacing:.08em}
+.ca-text{font-family:'JetBrains Mono',monospace;font-size:.9rem;color:var(--ink);word-break:break-all;flex:1;min-width:120px}
+.ca-copy{padding:8px 14px;min-height:38px;border-radius:8px;background:rgba(240,185,11,.16);border:1px solid var(--line);color:var(--a);font-family:'JetBrains Mono',monospace;font-size:.78rem;font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast)}
+.ca-copy:hover{background:var(--a);color:var(--on)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Hero Mascot Stage */
+.hero-stage{position:relative;display:flex;align-items:center;justify-content:center;min-height:380px}
+.stage-ring{position:absolute;width:min(380px,82vw);height:min(380px,82vw);border-radius:50%;border:2px dashed rgba(240,185,11,.35);box-shadow:inset 0 0 60px rgba(240,185,11,.18),0 0 70px rgba(240,185,11,.16);animation:spinSlow 26s linear infinite}
+.stage-ring-2{position:absolute;width:min(310px,68vw);height:min(310px,68vw);border-radius:50%;border:1px solid rgba(125,180,255,.3);animation:spinRev 18s linear infinite}
+.hero-char{position:relative;z-index:2;width:min(380px,84vw);height:auto;filter:drop-shadow(0 22px 32px rgba(0,0,0,.72)) drop-shadow(0 0 28px rgba(240,185,11,.35));animation:bobRoll 3.2s ease-in-out infinite;will-change:transform}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes spinRev{to{transform:rotate(-360deg)}}
+@keyframes bobRoll{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+
+/* Marquee */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(90deg,#141007,#1f1708,#141007);padding:13px 0}
+.marquee-track{display:flex;width:max-content;gap:32px;animation:mq 26s linear infinite;will-change:transform}
+.marquee-item{font-family:'Russo One',sans-serif;font-size:.98rem;letter-spacing:.08em;text-transform:uppercase;color:var(--a);white-space:nowrap;display:flex;align-items:center;gap:14px}
+.marquee-item .dot{width:8px;height:8px;border-radius:50%;background:var(--a2)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Sections */
+.sec{position:relative;padding:84px 20px;overflow:hidden}
+.sec-alt{background:var(--bg2);border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05)}
+.wrap{max-width:1200px;margin:0 auto;position:relative;z-index:2}
+.kicker{font-family:'JetBrains Mono',monospace;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--a);margin-bottom:10px;display:inline-block}
+.sec-h{font-family:'Russo One',sans-serif;font-size:clamp(1.9rem,4vw,3.1rem);line-height:1.06;margin:0 0 14px;text-transform:uppercase}
+.sec-p{color:var(--muted);max-width:60ch;margin:0 0 32px;font-size:1.04rem}
+
+/* Lore */
+.lore-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
+.banner-frame{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.55);background:var(--card)}
+.banner-frame img{width:100%;height:auto;object-fit:cover}
+.stat-stack{display:grid;gap:14px}
+.stat-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;transition:transform var(--dur-fast) var(--ease-out)}
+.stat-card:hover{transform:translateY(-3px)}
+.stat-k{font-family:'JetBrains Mono',monospace;font-size:.74rem;color:var(--a2);letter-spacing:.1em;text-transform:uppercase}
+.stat-v{font-family:'Russo One',sans-serif;font-size:1.35rem;color:var(--ink);margin-top:4px}
+.stat-d{font-size:.9rem;color:var(--muted);margin-top:4px}
+
+/* How to Buy */
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step-card{background:linear-gradient(160deg,var(--surface),var(--card));border:1px solid var(--line);border-radius:16px;padding:22px 20px;position:relative;transition:transform var(--dur-fast) var(--ease-out),border-color var(--dur-fast);transform-style:preserve-3d}
+.step-card:hover{border-color:var(--a)}
+.step-num{font-family:'Russo One',sans-serif;font-size:2rem;color:var(--a);line-height:1;margin-bottom:10px}
+.step-t{font-family:'Russo One',sans-serif;font-size:1.08rem;margin:0 0 8px;text-transform:uppercase}
+.step-b{font-size:.9rem;color:var(--muted);margin:0}
+
+/* Footer */
+.footer{padding:48px 20px 56px;border-top:1px solid var(--line);background:#060503;text-align:center}
+.footer-brand{display:inline-flex;align-items:center;gap:10px;font-family:'Russo One',sans-serif;font-size:1.2rem;margin-bottom:12px}
+.footer-brand img{width:34px;height:34px;border-radius:50%;border:2px solid var(--a)}
+.footer-note{font-size:.84rem;color:var(--muted);max-width:56ch;margin:10px auto 0}
+
+/* Reveals */
+.rv{opacity:0;transform:translateY(22px);transition:opacity var(--dur) var(--ease-out),transform var(--dur) var(--ease-out)}
+.rv.in{opacity:1;transform:none}
+
+/* Toast */
+#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:var(--a);color:var(--on);font-weight:700;font-size:.88rem;padding:10px 18px;border-radius:999px;z-index:200;pointer-events:none;transition:opacity .25s,transform .25s}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:960px){
+  .hero-inner,.lore-grid{grid-template-columns:1fr}
+  .hero-stage{min-height:280px;order:-1}
+  .steps-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .nav-links{display:none}
+  .steps-grid{grid-template-columns:1fr}
+  .hero{padding:36px 16px 48px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .rv{opacity:1!important;transform:none!important}
+}
