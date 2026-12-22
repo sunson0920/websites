@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="mss-custom" content="1">
-<title>Binance Bal ($BNBBALL) — Alpine Avalanche on BNB Chain</title>
+<title>Binance Bal ($BNBBALL) — Alpine Avalanche Arcade on BNB Chain</title>
 <meta name="description" content="Binance Bal ($BNBBALL) on BNB Chain. Once it starts rolling, it doesn't stop.">
 <meta property="og:title" content="Binance Bal ($BNBBALL)">
 <meta property="og:description" content="Once it starts rolling, it doesn't stop.">
@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Russo+One&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/avalanche-v1.css">
+<link rel="stylesheet" href="assets/avalanche-v2.css">
 </head>
 <body>
 <div id="scroll-bar" aria-hidden="true"></div>
@@ -26,19 +27,25 @@
       <span class="brand-tick">$BNBBALL</span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#lore">Avalanche Lore</a>
+      <a href="#lore">Lore</a>
+      <a href="#arcade">Arcade</a>
       <a href="#buy">How to Buy</a>
+      <a href="#memes">Memes</a>
+      <a href="#chart">Chart</a>
+      <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-gold" href="https://pancakeswap.finance/swap?chain=bsc&outputCurrency=0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">Buy $BNBBALL</a>
+    <a class="btn btn-gold" href="https://pancakeswap.finance/swap?chain=bsc&amp;outputCurrency=0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">Buy $BNBBALL</a>
   </div>
 </header>
 
 <main>
-  <section class="hero" id="hero">
+  <!-- HERO -->
+  <section class="hero hero-full" id="hero">
+    <div class="hero-bg" aria-hidden="true"><img src="assets/gpt-bg1.webp?v=606e79f2" alt="" width="1280" height="720" fetchpriority="high"></div>
     <canvas class="hero-canvas" id="hero-sparks" aria-hidden="true"></canvas>
     <div class="slope-grid" aria-hidden="true"></div>
     <div class="hero-inner">
-      <div>
+      <div class="hero-copy">
         <div class="hud-pill-row">
           <span class="hud-pill">STAGE 01 // ALPINE DROP</span>
           <span class="hud-pill ice">BNB CHAIN</span>
@@ -53,31 +60,52 @@
         </div>
 
         <div class="hero-cta">
-          <a class="btn btn-gold" href="https://pancakeswap.finance/swap?chain=bsc&outputCurrency=0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">Swap on PancakeSwap</a>
+          <a class="btn btn-gold" href="https://pancakeswap.finance/swap?chain=bsc&amp;outputCurrency=0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">Swap on PancakeSwap</a>
           <a class="btn btn-ice" href="https://dexscreener.com/bsc/0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">DexScreener Chart</a>
         </div>
       </div>
 
-      <div class="hero-stage">
+      <div class="hero-stage" id="hero-stage">
         <div class="stage-ring" aria-hidden="true"></div>
         <div class="stage-ring-2" aria-hidden="true"></div>
-        <img class="hero-char gchar" src="assets/char1.webp?v=8cc73e0b" alt="Binance Bal golden snowball mascot" width="699" height="694">
+        <div class="stage-disc" aria-hidden="true"></div>
+        <img class="hero-char gchar" data-slot="char1" src="assets/char1.webp?v=8cc73e0b" alt="Binance Bal golden snowball mascot charging downhill" width="699" height="694">
+        <div class="hud-meter" aria-hidden="true"><span>MOMENTUM</span><i></i><b>MAX</b></div>
       </div>
     </div>
+    <div class="hero-slope-edge" aria-hidden="true"></div>
   </section>
 
+  <!-- MARQUEE -->
   <div class="marquee" aria-label="Ticker">
-    <div class="marquee-track">
-      <div class="marquee-item">BINANCE BAL <span class="dot"></span> $BNBBALL <span class="dot"></span> ONCE IT STARTS ROLLING IT DOESN'T STOP <span class="dot"></span> BNB CHAIN <span class="dot"></span> AVALANCHE MODE <span class="dot"></span></div>
-      <div class="marquee-item">BINANCE BAL <span class="dot"></span> $BNBBALL <span class="dot"></span> ONCE IT STARTS ROLLING IT DOESN'T STOP <span class="dot"></span> BNB CHAIN <span class="dot"></span> AVALANCHE MODE <span class="dot"></span></div>
-    </div>
+    <div class="marquee-track"><div class="marquee-item">BINANCE BAL <span class="dot"></span> $BNBBALL <span class="dot"></span> ONCE IT STARTS ROLLING IT DOESN'T STOP <span class="dot"></span> BNB CHAIN <span class="dot"></span> AVALANCHE MODE <span class="dot"></span></div><div class="marquee-item">BINANCE BAL <span class="dot"></span> $BNBBALL <span class="dot"></span> ONCE IT STARTS ROLLING IT DOESN'T STOP <span class="dot"></span> BNB CHAIN <span class="dot"></span> AVALANCHE MODE <span class="dot"></span></div></div>
   </div>
 
-  <section class="sec sec-alt" id="lore">
+  <!-- LORE: interactive avalanche run -->
+  <section class="sec sec-alt lore-sec" id="lore">
+    <div class="lore-bg" aria-hidden="true"><img src="assets/gpt-bg2.webp?v=5eab11bf" alt="" loading="lazy" width="1280" height="720"></div>
     <div class="wrap">
-      <span class="kicker rv">01 // THE AVALANCHE EFFECT</span>
+      <span class="kicker rv">02 // THE AVALANCHE EFFECT</span>
       <h2 class="sec-h rv">Born on the Peak. Built to Roll.</h2>
       <p class="sec-p rv">Every legend on BNB Chain starts with a single spark at the summit. Binance Bal turns that spark into a glowing golden snowball tearing down the slope—bigger, faster, louder every block.</p>
+
+      <div class="run-track rv" id="run-track">
+        <div class="run-slope" aria-hidden="true"></div>
+        <img class="run-ball gchar" id="run-ball" data-slot="char2" src="assets/char2.webp?v=3101cf78" alt="Binance Bal snowboarding down the avalanche run" loading="lazy">
+        <div class="run-gates" role="tablist" aria-label="Avalanche stages">
+          <button class="gate active" role="tab" aria-selected="true" data-stage="0"><span>01</span>SUMMIT SPARK</button>
+          <button class="gate" role="tab" aria-selected="false" data-stage="1"><span>02</span>FIRST ROLL</button>
+          <button class="gate" role="tab" aria-selected="false" data-stage="2"><span>03</span>AVALANCHE</button>
+          <button class="gate" role="tab" aria-selected="false" data-stage="3"><span>04</span>GOLD RUSH</button>
+        </div>
+      </div>
+      <div class="stage-panels rv" id="stage-panels">
+        <article class="stage-panel active" data-panel="0"><h3>Summit Spark</h3><p>High on the alpine peak, a small golden ball catches the first ray of sunrise. That's where Binance Bal begins.</p></article>
+        <article class="stage-panel" data-panel="1"><h3>First Roll</h3><p>One push and gravity takes over. The snowball picks up snow, speed and golden sparks on every turn.</p></article>
+        <article class="stage-panel" data-panel="2"><h3>Avalanche</h3><p>The slope shakes. Ice walls and red candles crack as the golden ball barrels straight through.</p></article>
+        <article class="stage-panel" data-panel="3"><h3>Gold Rush</h3><p>Once it starts rolling, it doesn't stop. Binance Bal hits the valley as a full golden avalanche.</p></article>
+      </div>
+
       <div class="lore-grid">
         <div class="banner-frame rv">
           <img src="assets/banner.webp?v=d114acc0" alt="Binance Bal alpine banner" loading="lazy">
@@ -96,16 +124,58 @@
           <div class="stat-card rv">
             <div class="stat-k">MOMENTUM</div>
             <div class="stat-v">Unstoppable Roll</div>
-            <div class="stat-d">Full interactive avalanche stages &amp; meme arcade loading in next drop.</div>
+            <div class="stat-d">Tap the gates above and ride the run from summit to valley.</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="buy">
+  <!-- ARCADE CAROUSEL -->
+  <section class="sec arcade-sec" id="arcade">
     <div class="wrap">
-      <span class="kicker rv">02 // SLOPE GATES</span>
+      <span class="kicker rv">03 // ALPINE ARCADE</span>
+      <h2 class="sec-h rv">Pick Your Run</h2>
+      <p class="sec-p rv">Three arcade modes, one golden snowball. Swipe or use the arrows.</p>
+      <div class="arcade rv" id="arcade-box">
+        <div class="arcade-viewport">
+          <div class="arcade-track" id="arcade-track">
+            <article class="arcade-card" data-tilt>
+              <div class="arcade-tag">MODE A // CARVE</div>
+              <div class="arcade-img"><img class="gchar" data-slot="char2" src="assets/char2.webp?v=3101cf78" alt="Binance Bal carving on a golden snowboard" loading="lazy"></div>
+              <h3>Downhill Carve</h3>
+              <p>Lean into the turn and carve a golden line down the slope, spraying snow on every edge.</p>
+              <div class="arcade-score"><span>SPEED</span><i style="--v:.86"></i></div>
+            </article>
+            <article class="arcade-card" data-tilt>
+              <div class="arcade-tag">MODE B // SMASH</div>
+              <div class="arcade-img"><img class="gchar" data-slot="char3" src="assets/char3.webp?v=fa74a357" alt="Binance Bal smashing an ice block with a snowy punch" loading="lazy"></div>
+              <h3>Ice Breaker</h3>
+              <p>One snowy punch and the ice wall shatters into glittering shards. Nothing blocks the roll.</p>
+              <div class="arcade-score"><span>POWER</span><i style="--v:.94"></i></div>
+            </article>
+            <article class="arcade-card" data-tilt>
+              <div class="arcade-tag">MODE C // SUMMIT</div>
+              <div class="arcade-img"><img class="gchar" data-slot="char4" src="assets/char4.webp?v=29f0387d" alt="Binance Bal celebrating on the summit with a golden flag" loading="lazy"></div>
+              <h3>Summit Flag</h3>
+              <p>Plant the golden flag, throw your arms up, and let the gold coin confetti rain.</p>
+              <div class="arcade-score"><span>HYPE</span><i style="--v:1"></i></div>
+            </article>
+          </div>
+        </div>
+        <div class="arcade-ctrl">
+          <button class="arc-btn" id="arc-prev" type="button" aria-label="Previous mode">&#8592;</button>
+          <div class="arc-dots" id="arc-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+          <button class="arc-btn" id="arc-next" type="button" aria-label="Next mode">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO BUY -->
+  <section class="sec sec-alt" id="buy">
+    <div class="wrap">
+      <span class="kicker rv">04 // SLOPE GATES</span>
       <h2 class="sec-h rv">How to Catch the Roll</h2>
       <p class="sec-p rv">Four gates from the summit to your wallet on BNB Chain.</p>
       <div class="steps-grid">
@@ -122,13 +192,90 @@
         <article class="step-card rv" data-tilt>
           <div class="step-num">03</div>
           <h3 class="step-t">Open PancakeSwap</h3>
-          <p class="step-b">Connect your wallet on PancakeSwap and paste the official $BNBBALL CA once live.</p>
+          <p class="step-b">Connect your wallet on PancakeSwap and paste the official $BNBBALL CA: <code class="ca-text">0x4ba06fe8c986591ee94137eeef389f9b43677777</code></p>
         </article>
         <article class="step-card rv" data-tilt>
           <div class="step-num">04</div>
           <h3 class="step-t">Roll with $BNBBALL</h3>
           <p class="step-b">Confirm the swap and ride the golden avalanche down the mountain.</p>
         </article>
+      </div>
+      <div class="buy-cta rv">
+        <a class="btn btn-gold" href="https://pancakeswap.finance/swap?chain=bsc&amp;outputCurrency=0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">Buy on PancakeSwap</a>
+        <button class="btn btn-ice" type="button" data-copy-ca data-ca="0x4ba06fe8c986591ee94137eeef389f9b43677777">Copy CA</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMES -->
+  <section class="sec memes-sec" id="memes">
+    <div class="memes-bg" aria-hidden="true"><img src="assets/gpt-bg3.webp?v=dc2d0ef9" alt="" loading="lazy" width="1280" height="720"></div>
+    <div class="wrap">
+      <span class="kicker rv">05 // SLOPE SNAPSHOTS</span>
+      <h2 class="sec-h rv">Meme Gallery</h2>
+      <p class="sec-p rv">Tap any snapshot to zoom in.</p>
+      <div class="meme-grid">
+        <figure class="meme-tile rv" tabindex="0" role="button" aria-label="Open meme 1"><img class="gimg" src="assets/meme1.webp?v=5caca9b4" alt="IT DOESN'T STOP — $BNBBALL meme" loading="lazy" width="1024" height="1024"><figcaption class="meme-cap"><span>RUN #01</span><span>IT DOESN'T STOP</span></figcaption></figure>
+        <figure class="meme-tile rv" tabindex="0" role="button" aria-label="Open meme 2"><img class="gimg" src="assets/meme2.webp?v=d7250481" alt="$BNBBALL SMASH — $BNBBALL meme" loading="lazy" width="1024" height="1024"><figcaption class="meme-cap"><span>RUN #02</span><span>$BNBBALL SMASH</span></figcaption></figure>
+        <figure class="meme-tile rv" tabindex="0" role="button" aria-label="Open meme 3"><img class="gimg" src="assets/meme3.webp?v=6c21fc9e" alt="SEND IT $BNBBALL — $BNBBALL meme" loading="lazy" width="1024" height="1024"><figcaption class="meme-cap"><span>RUN #03</span><span>SEND IT $BNBBALL</span></figcaption></figure>
+        <figure class="meme-tile rv" tabindex="0" role="button" aria-label="Open meme 4"><img class="gimg" src="assets/meme4.webp?v=01466f31" alt="SUMMIT SEASON — $BNBBALL meme" loading="lazy" width="1024" height="1024"><figcaption class="meme-cap"><span>RUN #04</span><span>SUMMIT SEASON</span></figcaption></figure>
+        <figure class="meme-tile rv" tabindex="0" role="button" aria-label="Open meme 5"><img class="gimg" src="assets/meme5.webp?v=350190c2" alt="HODL THE SLOPE — $BNBBALL meme" loading="lazy" width="1024" height="1024"><figcaption class="meme-cap"><span>RUN #05</span><span>HODL THE SLOPE</span></figcaption></figure>
+        <figure class="meme-tile rv" tabindex="0" role="button" aria-label="Open meme 6"><img class="gimg" src="assets/meme6.webp?v=a1198c07" alt="SMALL START. BIG ROLL. — $BNBBALL meme" loading="lazy" width="1024" height="1024"><figcaption class="meme-cap"><span>RUN #06</span><span>SMALL START. BIG ROLL.</span></figcaption></figure>
+        <figure class="meme-tile rv" tabindex="0" role="button" aria-label="Open meme 7"><img class="gimg" src="assets/meme7.webp?v=1626f81f" alt="NIGHT RUN $BNBBALL — $BNBBALL meme" loading="lazy" width="1024" height="1024"><figcaption class="meme-cap"><span>RUN #07</span><span>NIGHT RUN $BNBBALL</span></figcaption></figure>
+        <figure class="meme-tile rv" tabindex="0" role="button" aria-label="Open meme 8"><img class="gimg" src="assets/meme8.webp?v=97bed102" alt="RIDE THE AVALANCHE — $BNBBALL meme" loading="lazy" width="1024" height="1024"><figcaption class="meme-cap"><span>RUN #08</span><span>RIDE THE AVALANCHE</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee marquee-rev" aria-hidden="true">
+    <div class="marquee-track"><div class="marquee-item">BINANCE BAL <span class="dot"></span> $BNBBALL <span class="dot"></span> ONCE IT STARTS ROLLING IT DOESN'T STOP <span class="dot"></span> BNB CHAIN <span class="dot"></span> AVALANCHE MODE <span class="dot"></span></div><div class="marquee-item">BINANCE BAL <span class="dot"></span> $BNBBALL <span class="dot"></span> ONCE IT STARTS ROLLING IT DOESN'T STOP <span class="dot"></span> BNB CHAIN <span class="dot"></span> AVALANCHE MODE <span class="dot"></span></div></div>
+  </div>
+
+  <!-- CHART -->
+  <section class="sec sec-alt" id="chart">
+    <div class="wrap">
+      <span class="kicker rv">06 // LIVE SLOPE TELEMETRY</span>
+      <h2 class="sec-h rv">$BNBBALL Chart</h2>
+      <p class="sec-p rv">Watch the golden roll live on DexScreener.</p>
+      <div class="chart-frame rv">
+        <iframe src="https://dexscreener.com/bsc/0x4ba06fe8c986591ee94137eeef389f9b43677777?embed=1&amp;loadChartSettings=0&amp;trades=0&amp;tabs=0&amp;info=0&amp;chartLeftToolbar=0&amp;chartTheme=dark&amp;theme=dark&amp;chartStyle=1&amp;chartType=usd&amp;interval=15" title="$BNBBALL DexScreener chart" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <div class="buy-cta rv"><a class="btn btn-ice" href="https://dexscreener.com/bsc/0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">Open on DexScreener</a></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap faq-wrap">
+      <div>
+        <span class="kicker rv">07 // BASE CAMP BRIEFING</span>
+        <h2 class="sec-h rv">FAQ</h2>
+        <img class="faq-char gchar" data-slot="char4" src="assets/char4.webp?v=29f0387d" alt="Binance Bal cheering with a golden flag" loading="lazy">
+      </div>
+      <div class="faq-list rv">
+        <details class="faq-item" open><summary>What is Binance Bal?</summary><p>Binance Bal ($BNBBALL) is a community meme coin on BNB Chain, starring a golden alpine snowball. Once it starts rolling, it doesn't stop.</p></details>
+        <details class="faq-item"><summary>What is the official contract address?</summary><p><code class="ca-text">0x4ba06fe8c986591ee94137eeef389f9b43677777</code> <button class="ca-copy" type="button" data-copy-ca data-ca="0x4ba06fe8c986591ee94137eeef389f9b43677777">COPY</button></p></details>
+        <details class="faq-item"><summary>Where can I buy $BNBBALL?</summary><p>On PancakeSwap on BNB Chain. Use the Buy buttons on this site and always check the CA before you swap.</p></details>
+        <details class="faq-item"><summary>Where can I see the chart?</summary><p>The live chart is embedded above, or open <a href="https://dexscreener.com/bsc/0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">DexScreener</a>.</p></details>
+        <details class="faq-item"><summary>Which chain is $BNBBALL on?</summary><p>BNB Smart Chain (BSC).</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing" id="join">
+    <div class="closing-bg" aria-hidden="true"><img src="assets/gpt-bg1.webp?v=606e79f2" alt="" loading="lazy" width="1280" height="720"></div>
+    <div class="wrap closing-inner">
+      <img class="closing-char gchar" data-slot="char3" src="assets/char3.webp?v=fa74a357" alt="Binance Bal smashing forward" loading="lazy">
+      <h2 class="closing-h rv">Once It Starts Rolling,<br>It Doesn't Stop.</h2>
+      <div class="ca-bar rv" data-ca="0x4ba06fe8c986591ee94137eeef389f9b43677777">
+        <span class="ca-label">CA</span>
+        <code class="ca-text">0x4ba06fe8c986591ee94137eeef389f9b43677777</code>
+        <button class="ca-copy" type="button" data-copy-ca data-ca="0x4ba06fe8c986591ee94137eeef389f9b43677777">COPY</button>
+      </div>
+      <div class="hero-cta rv">
+        <a class="btn btn-gold" href="https://pancakeswap.finance/swap?chain=bsc&amp;outputCurrency=0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">Buy $BNBBALL</a>
+        <a class="btn btn-ice" href="https://dexscreener.com/bsc/0x4ba06fe8c986591ee94137eeef389f9b43677777" target="_blank" rel="noopener noreferrer">View Chart</a>
       </div>
     </div>
   </section>
@@ -142,8 +289,14 @@
   <p class="footer-note">Binance Bal ($BNBBALL) is a community meme coin on BNB Chain with no intrinsic value or expectation of financial return.</p>
 </footer>
 
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Meme preview" hidden>
+  <button class="lb-close" type="button" aria-label="Close">&times;</button>
+  <img id="lb-img" src="assets/meme1.webp?v=5caca9b4" alt="">
+</div>
+
 <div id="toast" role="status" aria-live="polite"></div>
 <script>var CA = "0x4ba06fe8c986591ee94137eeef389f9b43677777";</script>
 <script src="assets/avalanche-v1.js" defer></script>
+<script src="assets/avalanche-v2.js" defer></script>
 </body>
 </html>

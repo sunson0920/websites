@@ -1,6 +1,6 @@
 /* Binance Bal ($BNBBALL) — Alpine Avalanche Arcade v1 */
 (function(){
-  var CA = "TBA";
+  var CA = "0x4ba06fe8c986591ee94137eeef389f9b43677777";
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // Scroll progress bar

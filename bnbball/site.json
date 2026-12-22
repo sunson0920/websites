@@ -5,7 +5,7 @@
   "template": "ai",
   "design_mode": "ai",
   "base_template": "ut-hyperinu",
-  "char_style": "framed",
+  "char_style": "cutout",
   "domain": "bnbballcoin.lol",
   "ca": "0x4ba06fe8c986591ee94137eeef389f9b43677777",
   "chain": "bsc",
@@ -49,11 +49,27 @@
   "vercel_cname": "",
   "logo": "assets/logo.webp",
   "banner": "assets/banner.webp",
-  "images": [],
-  "characters": [
-    "assets/char1.webp"
+  "images": [
+    "assets/meme1.webp",
+    "assets/meme2.webp",
+    "assets/meme3.webp",
+    "assets/meme4.webp",
+    "assets/meme5.webp",
+    "assets/meme6.webp",
+    "assets/meme7.webp",
+    "assets/meme8.webp"
   ],
-  "backgrounds": [],
+  "characters": [
+    "assets/char1.webp",
+    "assets/char2.webp",
+    "assets/char3.webp",
+    "assets/char4.webp"
+  ],
+  "backgrounds": [
+    "assets/gpt-bg1.webp",
+    "assets/gpt-bg2.webp",
+    "assets/gpt-bg3.webp"
+  ],
   "resolved": {
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
@@ -68,5 +84,7 @@
   "exported_at": "2026-12-22T06:06:26.188Z",
   "make_videos": false,
   "videos": [],
-  "custom_design": true
+  "custom_design": true,
+  "copy_overrides": {},
+  "archetype": "alpine-avalanche-arcade"
 }
