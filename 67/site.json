@@ -4,15 +4,15 @@
   "ticker": "67",
   "template": "ai",
   "design_mode": "ai",
-  "base_template": "ut-hyperinu",
+  "base_template": "67-spotting-broadcast-mosaic",
   "char_style": "cutout",
   "domain": "67memecoin.lol",
   "ca": "TBA",
   "chain": "ethereum",
   "theme_mode": "auto",
   "theme_preset": "",
-  "theme_primary": "#9945FF",
-  "theme_secondary": "#14F195",
+  "theme_primary": "#E6C467",
+  "theme_secondary": "#07070A",
   "theme": "auto",
   "domain_status": "live",
   "dns_records": [
@@ -29,12 +29,21 @@
       "host": "www.67memecoin.lol"
     }
   ],
-  "tagline": "",
+  "tagline": "the official home of 67. spot one, post one in 67 Community.",
   "about": "67: #67to67Billion. A Meme. A Word. A Coin. A decentralized movement taking over the world.",
   "x_url": "https://x.com/67coineth",
   "tg_url": "",
-  "ref_x_url": "",
-  "socials": [],
+  "ref_x_url": "https://x.com/67officialpage",
+  "socials": [
+    {
+      "label": "X (@67coineth)",
+      "url": "https://x.com/67coineth"
+    },
+    {
+      "label": "X (@67officialpage)",
+      "url": "https://x.com/67officialpage"
+    }
+  ],
   "buy_url": "",
   "dexs_url": "",
   "supply": "",
@@ -50,22 +59,21 @@
   "logo": "assets/logo.png",
   "banner": "assets/banner.png",
   "images": [
-    "assets/meme1.webp",
-    "assets/meme2.webp",
-    "assets/meme3.webp",
-    "assets/meme4.webp",
-    "assets/meme5.webp"
+    "assets/x-mosaic.webp",
+    "assets/x-beanie-model.webp",
+    "assets/x-beanie.webp",
+    "assets/x-pr67.webp",
+    "assets/x-trending.webp",
+    "assets/meme-varsity.webp"
   ],
   "characters": [
     "assets/char1.webp",
     "assets/char2.webp",
-    "assets/char3.webp",
-    "assets/char4.webp"
+    "assets/char3.webp"
   ],
   "backgrounds": [
-    "assets/gpt-bg1.webp",
-    "assets/gpt-bg2.webp",
-    "assets/gpt-bg3.webp"
+    "assets/x-banner.webp",
+    "assets/bg-park.webp"
   ],
   "resolved": {
     "dex_name": "Uniswap",
@@ -78,21 +86,10 @@
   },
   "site_slug": "67",
   "project_id": "pmy0921hk6a6kw",
-  "exported_at": "2026-12-23T14:56:42.557Z",
+  "exported_at": "2026-12-23T15:06:40.632Z",
   "make_videos": true,
   "videos": [
-    {
-      "slot": "bg",
-      "selector": "#ch-stage",
-      "src": "assets/vid-bg1.mp4",
-      "poster": "assets/vid-bg1.webp"
-    },
-    {
-      "slot": "bg",
-      "selector": "#ch-pulse",
-      "src": "assets/vid-bg2.mp4",
-      "poster": "assets/vid-bg2.webp"
-    }
+    "assets/bg-wall.mp4"
   ],
   "custom_design": true
 }

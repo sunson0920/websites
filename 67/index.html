@@ -4,248 +4,294 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="mss-custom" content="1">
-<title>The Official 67 Coin ($67) | #67to67Billion on Ethereum</title>
-<meta name="description" content="67: #67to67Billion. A Meme. A Word. A Coin. A decentralized movement taking over the world.">
-<meta property="og:title" content="The Official 67 Coin ($67)">
-<meta property="og:description" content="67: #67to67Billion. A Meme. A Word. A Coin. A decentralized movement taking over the world.">
+<title>The Official 67 Coin ($67) | #67to67Billion</title>
+<meta name="description" content="67: #67to67Billion. The official home of 67. Spot one, post one in 67 Community. A Meme. A Word. A Coin.">
+<meta property="og:title" content="The Official 67 Coin ($67) | #67to67Billion">
+<meta property="og:description" content="67: #67to67Billion. Spot one, post one in 67 Community. A decentralized movement taking over the world.">
 <meta property="og:image" content="assets/logo.png?v=d565bd33">
 <link rel="icon" href="assets/logo.png?v=d565bd33">
-<link rel="preload" as="image" href="assets/char1.webp?v=50270c44" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/arena67.css">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/mosaic67.css">
 </head>
 <body>
 <script>var CA="TBA";</script>
+<div class="prog-bar" id="progBar" aria-hidden="true"></div>
 
-<!-- Left Vertical Chapter Rail -->
-<nav class="rail" aria-label="Arena chapters">
-  <div class="rail-brand">
-    <img class="rail-logo" src="assets/logo.png?v=d565bd33" alt="The Official 67 Coin logo" width="46" height="46" decoding="async">
-    <span class="rail-tag">$67</span>
-  </div>
-  <div class="rail-steps">
-    <button class="rail-btn" aria-current="true" data-ch="0"><span>01</span><small>Stage</small></button>
-    <button class="rail-btn" aria-current="false" data-ch="1"><span>02</span><small>Scale</small></button>
-    <button class="rail-btn" aria-current="false" data-ch="2"><span>03</span><small>Wall</small></button>
-    <button class="rail-btn" aria-current="false" data-ch="3"><span>04</span><small>Pulse</small></button>
-    <button class="rail-btn" aria-current="false" data-ch="4"><span>05</span><small>Board</small></button>
-  </div>
-  <div class="rail-progress" aria-hidden="true"><i id="railProg"></i></div>
-  <button class="ticket-fab" id="ticketFab" aria-label="Open Golden Ticket CA">CA</button>
-</nav>
+<!-- Floating Top Pill Command Bar -->
+<header class="cmd-shell">
+  <nav class="cmd-bar" aria-label="Primary navigation">
+    <a class="cmd-brand" href="#top">
+      <img src="assets/logo.png?v=d565bd33" alt="67 logo" width="30" height="30">
+      <strong>$67</strong>
+    </a>
+    <div class="cmd-links">
+      <a href="#spotter">Spotter</a>
+      <a href="#wall">67 Wall</a>
+      <a href="#verse">67verse</a>
+      <a href="#pulse">Ethereum</a>
+    </div>
+    <span class="cmd-counter" title="Live 67 Sightings"><i aria-hidden="true"></i><span id="navSpotCount">6,700</span> SPOTTED</span>
+    <button class="cmd-ca" type="button" data-copy-ca>COPY CA</button>
+  </nav>
+</header>
 
-<!-- Horizontal 5-Chapter Arena Track -->
-<main class="track" id="track">
+<main id="top">
+  <!-- 01: HERO BROADCAST MOSAIC -->
+  <section class="hero">
+    <div class="hero-bg-wrap" aria-hidden="true">
+      <img class="hero-bg-poster" src="assets/x-mosaic.webp?v=711225bb" alt="" width="1200" height="400" fetchpriority="high" decoding="async">
+      <video class="hero-bg-vid" id="heroBgVid" data-src="assets/bg-wall.mp4" muted loop playsinline preload="none"></video>
+      <div class="hero-scrim"></div>
+    </div>
 
-  <!-- CH 01: JUMBOTRON STAGE -->
-  <section class="chapter in" id="ch-stage">
-    <img class="bg-img" src="assets/gpt-bg1.webp?v=8d105031" alt="" width="1280" height="720" decoding="async">
-    <video class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg1.webp?v=c1017b18" aria-hidden="true">
-      <source data-src="assets/vid-bg1.mp4" type="video/mp4">
-    </video>
-    <div class="ch-inner hero-grid">
-      <div class="rev">
-        <span class="kicker"><b></b>ETHEREUM · OFFICIAL ARENA</span>
-        <h1 class="mega67">67</h1>
-        <h2 class="ch-title" style="margin-top:4px">The Official 67 Coin</h2>
-        <p class="ch-sub">67: #67to67Billion. A Meme. A Word. A Coin. A decentralized movement taking over the world.</p>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>#67TO67BILLION · SPOT ONE, POST ONE</span>
+        <div class="hero-num-row">
+          <h1 class="mega-67">67</h1>
+          <span class="hero-hand" aria-hidden="true"><span>🫴</span><span>🫴</span></span>
+        </div>
+        <h2 class="hero-title">The Official 67 Coin</h2>
+        <p class="hero-copy">
+          <strong>A Meme. A Word. A Coin.</strong> The biggest meme in the world — from Order #67 and Pull Request 67 to <strong>67varsity</strong> and <strong>67park</strong>. 20267 is going to be a big year for 67.
+        </p>
 
-        <!-- Golden Admission Ticket (CA + Buy + Chart) -->
-        <div class="ticket">
-          <div class="ticket-head">
-            <span>ADMIT ONE · ARENA PASS #0067</span>
-            <span>ETHEREUM</span>
+        <!-- Live Broadcast Chyron CA Strip -->
+        <div class="chyron">
+          <div class="chyron-top">
+            <span>ETHEREUM MAINNET · UNISWAP</span>
+            <span>TICKER: $67</span>
           </div>
-          <div class="ticket-ca">
+          <div class="chyron-ca">
             <code class="ca-text">TBA</code>
-            <button class="copy-btn" type="button">COPY CA</button>
+            <button class="btn-copy" type="button" data-copy-ca>COPY CA</button>
           </div>
-          <div class="ticket-actions">
+          <div class="chyron-actions">
             <a class="btn-gold" href="https://app.uniswap.org/" target="_blank" rel="noopener">
-              <img class="dexic" src="assets/dex.png?v=866163d3" alt="Uniswap" width="18" height="18" decoding="async"> Buy on Uniswap
+              <img src="assets/dex.png?v=866163d3" alt="" width="18" height="18"> Buy on Uniswap
             </a>
-            <a class="btn-ghost" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">DexScreener Chart ↗</a>
-            <a class="btn-ghost" href="https://x.com/67coineth" target="_blank" rel="noopener">X / Twitter ↗</a>
+            <a class="btn-outline" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">DexScreener ↗</a>
+            <a class="btn-outline" href="https://x.com/67coineth" target="_blank" rel="noopener">@67coineth ↗</a>
+            <a class="btn-outline" href="https://x.com/67officialpage" target="_blank" rel="noopener">@67officialpage ↗</a>
           </div>
         </div>
       </div>
 
-      <div class="hero-stage rev">
-        <div class="stage-pedestal" id="stagePedestal">
-          <div class="ring-spin"></div>
-          <div class="ring-inner"></div>
-          <img class="hero-char gchar" src="assets/char1.webp?v=50270c44" alt="The Official 67 Coin Mascot" width="720" height="675" fetchpriority="high" decoding="async">
-          <img class="hero-medallion" src="assets/logo.png?v=d565bd33" alt="The Official 67 Coin Official Medallion" width="88" height="88" decoding="async">
+      <div class="hero-stage">
+        <div class="stage-card" id="stageCard">
+          <span class="stage-badge">OFFICIAL 67 MEDALLION</span>
+          <div class="stage-ring" aria-hidden="true"></div>
+          <img class="hero-medallion" src="assets/logo.png?v=d565bd33" alt="The Official 67 Coin medallion logo" width="200" height="200" decoding="async">
+          <img class="hero-cutout gchar" src="assets/char1.webp?v=e5c233fa" alt="67 street kid mascot doing the palms-up 67 gesture" width="215" height="281" decoding="async">
         </div>
-        <div class="hero-banner-strip">
-          <img src="assets/banner.png?v=7c1c7699" alt="The Official 67 Coin Banner" width="420" height="140" loading="lazy" decoding="async">
+        <div class="banner-frame">
+          <img src="assets/x-banner.webp?v=261d7086" alt="67 official banner featuring 67kid, 67 Community, and 67park" width="1200" height="400" decoding="async">
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CH 02: THE 6-7 BALANCE SCALE (SIGNATURE INTERACTION) -->
-  <section class="chapter" id="ch-scale">
-    <div class="ch-inner scale-layout">
-      <div class="rev">
-        <span class="kicker"><b></b>CHAPTER 02 · INTERACTIVE</span>
-        <h2 class="ch-title">Weigh the 6-7 Scale</h2>
-        <p class="ch-sub">Every movement has its frequency. Alternate the <strong>6</strong> and <strong>7</strong> golden pans (or press keys 6 &amp; 7) to lock the beam at the exact <strong>67%</strong> sweet spot.</p>
-        <div class="scale-mascot-wrap">
-          <video class="act-clip" muted loop playsinline preload="none" poster="assets/char1.webp?v=50270c44" aria-label="67 mascot doing the 6-7 weighing gesture">
-            <source data-src="assets/act-weigh.webm" type="video/webm">
-          </video>
-          <img class="side-char gchar" src="assets/char2.webp?v=f81272e7" alt="67 Referee Mascot with Golden Scale Trophy" width="625" height="720" loading="lazy" decoding="async">
-        </div>
-      </div>
-      <div class="scale-arena rev">
-        <div class="scale-hud">
-          <span>BALANCE: <strong id="scaleVal">50.0%</strong></span>
-          <span class="scale-score">67 LOCKS: <strong id="scaleLocks">0</strong></span>
-        </div>
-        <svg class="scale-svg" viewBox="0 0 400 185" role="img" aria-label="6-7 Balance Scale">
-          <defs>
-            <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#fff4cc"/><stop offset="50%" stop-color="#d9b257"/><stop offset="100%" stop-color="#8d681c"/>
-            </linearGradient>
-          </defs>
-          <polygon points="182,175 218,175 204,95 196,95" fill="url(#goldGrad)"/>
-          <circle cx="200" cy="95" r="10" fill="#faf5eb" stroke="#d9b257" stroke-width="3"/>
-          <g id="scaleBeam">
-            <rect x="65" y="90" width="270" height="10" rx="5" fill="url(#goldGrad)"/>
-            <line x1="85" y1="98" x2="85" y2="140" stroke="#d9b257" stroke-width="2"/>
-            <ellipse cx="85" cy="144" rx="34" ry="9" fill="url(#goldGrad)"/>
-            <text x="85" y="136" text-anchor="middle" fill="#faf5eb" font-family="Syne" font-weight="800" font-size="24">6</text>
-            <line x1="315" y1="98" x2="315" y2="140" stroke="#d9b257" stroke-width="2"/>
-            <ellipse cx="315" cy="144" rx="34" ry="9" fill="url(#goldGrad)"/>
-            <text x="315" y="136" text-anchor="middle" fill="#faf5eb" font-family="Syne" font-weight="800" font-size="24">7</text>
-          </g>
-        </svg>
-        <div class="scale-controls">
-          <button class="pump-btn" id="pump6" type="button">6 <small>LEFT PAN</small></button>
-          <button class="pump-btn" id="pump7" type="button">7 <small>RIGHT PAN</small></button>
-        </div>
-        <div class="scale-status" id="scaleStatus">Tap 6 or 7 to lock the golden 67% sweet spot.</div>
-      </div>
+  <!-- REVERSE-ENERGY GOLDEN TICKER TAPE -->
+  <div class="tape" aria-hidden="true">
+    <div class="tape-track">
+      <span><b>67</b> #67TO67BILLION</span>
+      <span><b>🫴 🫴</b> SPOT ONE, POST ONE</span>
+      <span><b>67</b> 67VARSITY</span>
+      <span><b>67</b> 67PARK</span>
+      <span><b>67</b> 20267 IS OUR YEAR</span>
+      <span><b>67</b> A MEME · A WORD · A COIN</span>
+      <span><b>67</b> #67TO67BILLION</span>
+      <span><b>🫴 🫴</b> SPOT ONE, POST ONE</span>
+      <span><b>67</b> 67VARSITY</span>
+      <span><b>67</b> 67PARK</span>
+      <span><b>67</b> 20267 IS OUR YEAR</span>
+      <span><b>67</b> A MEME · A WORD · A COIN</span>
     </div>
-  </section>
+  </div>
 
-  <!-- CH 03: #67TO67BILLION CONCOURSE POSTER WALL -->
-  <section class="chapter" id="ch-wall">
-    <img class="bg-img" src="assets/gpt-bg2.webp?v=0f9ef51b" alt="" width="1280" height="720" loading="lazy" decoding="async">
-    <div class="ch-inner rev">
-      <div class="wall-head">
+  <!-- 02: "SPOT A 67" LIVE RADAR GAME (SIGNATURE INTERACTION) -->
+  <section class="sec" id="spotter">
+    <div class="wrap">
+      <div class="sec-head rev">
         <div>
-          <span class="kicker"><b></b>CHAPTER 03 · CONCOURSE WALL</span>
-          <h2 class="ch-title">#67to67Billion Posters</h2>
-          <p class="ch-sub">Five arena drops from the Official 67 Coin movement. Tap any poster for stadium spotlight.</p>
+          <span class="sec-kicker">02 · INTERACTIVE RADAR</span>
+          <h2 class="sec-title">Spot One, Post One</h2>
+          <p class="sec-sub">67 is everywhere once you see it. Tap the glowing gold <strong>67</strong> signals on the radar to charge the palms-up meter and unlock your Certified Spotter rank.</p>
         </div>
-        <img class="wall-dj gchar" src="assets/char3.webp?v=7321b838" alt="67 Stadium DJ Mascot" width="657" height="720" loading="lazy" decoding="async">
       </div>
-      <div class="poster-wall">
-        <button class="poster-card" type="button"><img class="gimg" src="assets/meme1.webp?v=e94b2bf6" alt="#67to67Billion stadium poster" width="900" height="900" loading="lazy" decoding="async"><div class="poster-cap">#67TO67BILLION</div></button>
-        <button class="poster-card" type="button"><img class="gimg" src="assets/meme2.webp?v=2d9b771c" alt="Perfect 67 Balance poster" width="900" height="900" loading="lazy" decoding="async"><div class="poster-cap">PERFECT 67 BALANCE</div></button>
-        <button class="poster-card" type="button"><img class="gimg" src="assets/meme3.webp?v=b60b0305" alt="A Meme A Word A Coin DJ poster" width="900" height="900" loading="lazy" decoding="async"><div class="poster-cap">A MEME. A WORD. A COIN.</div></button>
-        <button class="poster-card" type="button"><img class="gimg" src="assets/meme4.webp?v=575d4317" alt="$67 Arena Mode jumbotron poster" width="900" height="900" loading="lazy" decoding="async"><div class="poster-cap">$67 ARENA MODE</div></button>
-        <button class="poster-card" type="button"><img class="gimg" src="assets/meme5.webp?v=5e8866b9" alt="Official $67 golden throne poster" width="900" height="900" loading="lazy" decoding="async"><div class="poster-cap">OFFICIAL $67</div></button>
-      </div>
-    </div>
-  </section>
 
-  <!-- CH 04: MANIFESTO + SVG PATH-MORPHING GAUGE + TROPHY CLIP -->
-  <section class="chapter" id="ch-pulse">
-    <video class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg2.webp?v=0c2e2c70" aria-hidden="true">
-      <source data-src="assets/vid-bg2.mp4" type="video/mp4">
-    </video>
-    <div class="ch-inner rev">
-      <span class="kicker"><b></b>CHAPTER 04 · THE MOVEMENT</span>
-      <h2 class="ch-title">A Meme. A Word. A Coin.</h2>
-      <div class="manifesto-grid">
-        <div class="pillars">
-          <div class="pillar"><div class="pillar-num">01</div><div><h3>A Meme</h3><p>Born from the unmistakable two-digit chant heard across every feed, court, and timeline.</p></div></div>
-          <div class="pillar"><div class="pillar-num">02</div><div><h3>A Word</h3><p>Say 67 once and the whole room answers back. One universal signal across the internet.</p></div></div>
-          <div class="pillar"><div class="pillar-num">03</div><div><h3>A Coin</h3><p>The Official 67 Coin ($67) on Ethereum — a decentralized movement forged in gold.</p></div></div>
-        </div>
-        <div class="gauge-box">
-          <span class="kicker"><b></b>LIVE FREQUENCY WAVE</span>
-          <video class="act-clip" style="margin-top:8px" muted loop playsinline preload="none" poster="assets/char2.webp?v=f81272e7" aria-label="67 mascot hoisting golden championship scale trophy">
-            <source data-src="assets/act-trophy.webm" type="video/webm">
-          </video>
-          <svg class="gauge-svg" viewBox="0 0 450 96" aria-hidden="true">
-            <path id="wavePath" d="M0,48 Q75,24 150,48 T300,48 T450,48" fill="none" stroke="#d9b257" stroke-width="4" stroke-linecap="round"/>
-          </svg>
-          <div class="gauge-val" id="gaugeVal">50 / 67</div>
-          <p class="ch-sub" style="margin:4px auto 0;font-size:13px">Linked live to the Chapter 02 Balance Scale.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CH 05: LIVE SCOREBOARD -->
-  <section class="chapter" id="ch-board">
-    <img class="bg-img" src="assets/gpt-bg3.webp?v=62628f7e" alt="" width="1280" height="720" loading="lazy" decoding="async">
-    <div class="ch-inner rev">
-      <span class="kicker"><b></b>CHAPTER 05 · LIVE SCOREBOARD</span>
-      <h2 class="ch-title">Ethereum Arena Feed</h2>
-      <div class="board-wrap">
-        <div class="dex-frame">
-          <iframe title="DexScreener Ethereum Chart" data-src="https://dexscreener.com/ethereum?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15"></iframe>
-        </div>
-        <div class="board-side">
-          <img class="board-king gchar" src="assets/char4.webp?v=c73d6e22" alt="Crowned 67 Coin Champion Mascot" width="573" height="720" loading="lazy" decoding="async">
-          <div>
-            <div class="stat-row"><span>Token</span><b>The Official 67 Coin</b></div>
-            <div class="stat-row"><span>Ticker</span><b>$67</b></div>
-            <div class="stat-row"><span>Network</span><b>Ethereum</b></div>
-            <div class="stat-row"><span>DEX</span><b>Uniswap</b></div>
-            <div class="stat-row"><span>Contract</span><b>TBA</b></div>
+      <div class="radar-shell rev">
+        <div class="radar-hud">
+          <div class="hud-stats">
+            <div class="stat-box"><small>Spotted</small><strong id="spotScore">0</strong></div>
+            <div class="stat-box"><small>Streak</small><strong id="spotStreak">0x</strong></div>
+            <div class="stat-box"><small>Meter</small><strong id="spotPct">0%</strong></div>
           </div>
-          <div class="ticket-actions" style="flex-direction:column;margin-top:4px">
-            <a class="btn-gold" style="justify-content:center" href="https://app.uniswap.org/" target="_blank" rel="noopener">Swap $67 on Uniswap</a>
-            <a class="btn-ghost" style="justify-content:center" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">Open Full DexScreener ↗</a>
+          <div class="meter-wrap">
+            <div class="meter-top"><span>PALMS-UP FREQUENCY 🫴 🫴</span><span>TARGET: 10 SPOTS</span></div>
+            <div class="meter-bar"><div class="meter-fill" id="meterFill"></div></div>
+          </div>
+          <div class="spot-log" id="spotLog" role="status" aria-live="polite">Radar active — tap the glowing gold 67 tile to log a sighting.</div>
+          <div class="radar-rank">
+            <span>RANK</span>
+            <strong id="spotRank">ROOKIE SPOTTER</strong>
           </div>
         </div>
+        <div class="radar-grid" id="radarGrid" aria-label="Spot a 67 interactive radar board"></div>
       </div>
     </div>
   </section>
 
+  <!-- 03: THE 67 COMMUNITY WALL (ASYMMETRIC MOSAIC) -->
+  <section class="sec" id="wall">
+    <div class="wrap">
+      <div class="sec-head rev">
+        <div>
+          <span class="sec-kicker">03 · @67OFFICIALPAGE ARCHIVE</span>
+          <h2 class="sec-title">The 67 Community Wall</h2>
+          <p class="sec-sub">Real drops, wild sightings, and culture moments from the 67 universe. Tap any frame to inspect.</p>
+        </div>
+      </div>
+
+      <div class="mosaic">
+        <article class="m-card m-wide rev">
+          <img class="gimg" src="assets/x-mosaic.webp?v=711225bb" alt="Giant golden 67 Community mosaic wall" width="1200" height="400" loading="lazy" decoding="async">
+          <div class="m-cap">
+            <span class="m-tag">PINNED · #67TO67BILLION</span>
+            <p>The global 67 collage — thousands of sightings locked into one golden wall.</p>
+          </div>
+        </article>
+        <article class="m-card m-tall rev">
+          <img class="gimg" src="assets/x-beanie-model.webp?v=d6aa8ea3" alt="67varsity black knit beanie worn" width="800" height="1071" loading="lazy" decoding="async">
+          <div class="m-cap">
+            <span class="m-tag">67VARSITY DROP</span>
+            <p>"It's cold out. The 67 stays visible."</p>
+          </div>
+        </article>
+        <article class="m-card m-third rev">
+          <img class="gimg" src="assets/x-beanie.webp?v=fbfee324" alt="67varsity embroidered black beanie close-up" width="800" height="800" loading="lazy" decoding="async">
+          <div class="m-cap">
+            <span class="m-tag">67SHOP</span>
+            <p>Official 67varsity knit — matte obsidian wool, crisp white 67 stitch.</p>
+          </div>
+        </article>
+        <article class="m-card m-third rev">
+          <img class="gimg" src="assets/x-pr67.webp?v=8b8dcd33" alt="The draft is open: pull request 67" width="754" height="692" loading="lazy" decoding="async">
+          <div class="m-cap">
+            <span class="m-tag">COOKING · BUILD IN THE BEAR</span>
+            <p>"The draft is open: pull request 67." Heads down building for 20267.</p>
+          </div>
+        </article>
+        <article class="m-card m-third rev">
+          <img class="gimg" src="assets/x-trending.webp?v=6bba2c67" alt="The Official 67 Coin trending in United States" width="800" height="788" loading="lazy" decoding="async">
+          <div class="m-cap">
+            <span class="m-tag">TRENDING US</span>
+            <p>"When the bull starts, there's one coin you just can't fade."</p>
+          </div>
+        </article>
+        <article class="m-card m-wide rev">
+          <img class="gimg" src="assets/meme-varsity.webp?v=c7c2ef02" alt="67 varsity jacket and beanie on brushed gold podium" width="900" height="675" loading="lazy" decoding="async">
+          <div class="m-cap">
+            <span class="m-tag">67 CULTURE</span>
+            <p>Obsidian &amp; champagne gold uniform for the biggest meme in the world.</p>
+          </div>
+        </article>
+        <article class="m-card m-tall rev">
+          <img class="gimg" src="assets/bg-park.webp?v=47e2d434" alt="67 Park golden monument plaza at night" width="1200" height="675" loading="lazy" decoding="async">
+          <div class="m-cap">
+            <span class="m-tag">#67PARK</span>
+            <p>Welcome to 67 Park — where the 20267 rollout comes alive.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04: 67VERSE ECOSYSTEM DECK -->
+  <section class="sec" id="verse">
+    <div class="wrap">
+      <div class="sec-head rev">
+        <div>
+          <span class="sec-kicker">04 · THE 67VERSE</span>
+          <h2 class="sec-title">Four Pillars of 20267</h2>
+          <p class="sec-sub">Switch channels to inspect each part of the 67 universe with our animated 67 mascots.</p>
+        </div>
+      </div>
+
+      <div class="deck-tabs rev" role="tablist" aria-label="67verse pillars">
+        <button class="deck-tab" type="button" role="tab" aria-selected="true">67 Community</button>
+        <button class="deck-tab" type="button" role="tab" aria-selected="false">67 Varsity</button>
+        <button class="deck-tab" type="button" role="tab" aria-selected="false">67 Park &amp; Kid</button>
+        <button class="deck-tab" type="button" role="tab" aria-selected="false">#67to67Billion</button>
+      </div>
+
+      <div class="deck-stage rev">
+        <img class="deck-bg" id="deckBg" src="assets/x-banner.webp?v=261d7086" alt="" width="1200" height="400" loading="lazy" decoding="async">
+        <div class="deck-info">
+          <h3 id="deckTitle">67 COMMUNITY</h3>
+          <p id="deckBody">Spot one, post one. From Order #67 receipts and street signs to bar scoreboards and K-pop palms-up clips, the global 67 Community turns every sighting into fuel for #67to67Billion.</p>
+          <div class="deck-pills" id="deckPills">
+            <span>SPOT ONE, POST ONE</span>
+            <span>GLOBAL MOSAIC</span>
+            <span>PALMS UP 🫴 🫴</span>
+          </div>
+        </div>
+        <div class="deck-visual">
+          <img class="deck-char gchar" id="deckChar" src="assets/char2.webp?v=85256f20" alt="67 mascot character" width="290" height="510" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05: LIVE ETHEREUM PULSE & LAUNCH TERMINAL -->
+  <section class="sec" id="pulse">
+    <div class="wrap">
+      <div class="pulse-box rev">
+        <div>
+          <span class="sec-kicker">05 · ETHEREUM LAUNCH TERMINAL</span>
+          <h2 class="sec-title">Join the 67 Frequency</h2>
+          <p class="sec-sub">Contract address updates here the moment $67 goes live on Ethereum &amp; Uniswap. Follow the official X channels and never miss a sighting.</p>
+          <div class="chyron-ca" style="margin-top:18px">
+            <code class="ca-text">TBA</code>
+            <button class="btn-copy" type="button" data-copy-ca>COPY CA</button>
+          </div>
+          <div class="pulse-links">
+            <a class="btn-gold" href="https://app.uniswap.org/" target="_blank" rel="noopener">
+              <img src="assets/dex.png?v=866163d3" alt="" width="18" height="18"> Trade on Uniswap
+            </a>
+            <a class="btn-outline" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">DexScreener ETH ↗</a>
+            <a class="btn-outline" href="https://x.com/67coineth" target="_blank" rel="noopener">X · @67coineth ↗</a>
+            <a class="btn-outline" href="https://x.com/67officialpage" target="_blank" rel="noopener">X · @67officialpage ↗</a>
+          </div>
+        </div>
+        <div class="pulse-char-wrap">
+          <img class="gchar" src="assets/char3.webp?v=3a8fb4b8" alt="67kid hooded mascot with glowing gold palms" width="230" height="257" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
-<!-- Arrow Controls -->
-<div class="arrow-hud">
-  <button class="arrow-btn" id="prevBtn" type="button" aria-label="Previous chapter">←</button>
-  <button class="arrow-btn" id="nextBtn" type="button" aria-label="Next chapter">→</button>
-</div>
+<footer>
+  <div class="wrap foot-row">
+    <span><strong>The Official 67 Coin ($67)</strong> · #67to67Billion · 67memecoin.lol</span>
+    <span>Community meme token — no intrinsic value, pure 67 culture.</span>
+  </div>
+</footer>
 
-<!-- Floating Golden Ticket Drawer -->
-<div class="drawer" id="ticketDrawer" role="dialog" aria-modal="true" aria-label="Contract Address Ticket">
-  <div class="drawer-card">
-    <button class="drawer-close" id="drawerClose" type="button" aria-label="Close">×</button>
-    <div class="ticket" style="margin:0">
-      <div class="ticket-head"><span>OFFICIAL 67 PASS</span><span>ETHEREUM</span></div>
-      <div class="ticket-ca">
-        <code class="ca-text">TBA</code>
-        <button class="copy-btn" type="button">COPY CA</button>
-      </div>
-      <div class="ticket-actions">
-        <a class="btn-gold" href="https://app.uniswap.org/" target="_blank" rel="noopener">Buy on Uniswap</a>
-        <a class="btn-ghost" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">DexScreener ↗</a>
-      </div>
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <div class="lb-inner">
+    <img id="lbImg" src="" alt="">
+    <div class="lb-foot">
+      <span id="lbCap"></span>
+      <button class="lb-close" id="lbClose" type="button">Close</button>
     </div>
   </div>
 </div>
 
-<!-- Poster Spotlight Modal -->
-<div class="drawer" id="spotModal" role="dialog" aria-modal="true" aria-label="Poster spotlight">
-  <div class="spot-card">
-    <button class="drawer-close" id="spotClose" type="button" aria-label="Close">×</button>
-    <img id="spotImg" src="" alt="">
-    <div class="spot-cap" id="spotCap"></div>
-  </div>
-</div>
-
-<script defer src="assets/arena67.js"></script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/mosaic67.js" defer></script>
 </body>
 </html>
