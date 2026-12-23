@@ -294,21 +294,25 @@
     slot.appendChild(ifr);
   }
 
-  // Deferred background video & Canvas 2D FX after first paint
+  // Deferred background video, desktop buddy clip & lightweight Canvas 2D FX strictly after load
   function startAmbient() {
     if (reducedMotion) return;
-    const mainVid = document.getElementById("bgvid-main");
-    if (mainVid) {
-      mainVid.play().catch(() => {});
-      document.addEventListener("visibilitychange", () => {
-        if (document.hidden) mainVid.pause();
-        else mainVid.play().catch(() => {});
-      });
+    if (!isMobile()) {
+      const bImg = document.getElementById("buddy-clip");
+      if (bImg && bImg.dataset.src) bImg.src = bImg.dataset.src;
+      const mainVid = document.getElementById("bgvid-main");
+      if (mainVid) {
+        mainVid.play().catch(() => {});
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) mainVid.pause();
+          else mainVid.play().catch(() => {});
+        });
+      }
     }
     const c = document.getElementById("os-fx");
     if (!c) return;
     const ctx = c.getContext("2d");
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.25);
     let W = 0, H = 0;
     const resize = () => {
       W = window.innerWidth; H = window.innerHeight;
@@ -317,31 +321,32 @@
     };
     resize();
     window.addEventListener("resize", resize, { passive: true });
-    const count = W < 768 ? 14 : 30;
+    const count = W < 768 ? 10 : 18;
     const pts = Array.from({ length: count }, () => ({
       x: Math.random() * W, y: Math.random() * H,
-      r: 1 + Math.random() * 2,
-      vx: (Math.random() - 0.5) * 0.26, vy: -0.14 - Math.random() * 0.32,
-      em: Math.random() > 0.72
+      r: 1.5 + Math.random() * 1.5,
+      vx: (Math.random() - 0.5) * 0.25, vy: -0.18 - Math.random() * 0.28,
+      em: Math.random() > 0.7
     }));
-    const loop = () => {
-      if (!document.hidden) {
+    let last = 0;
+    const loop = (now) => {
+      if (!document.hidden && now - last > 33) {
+        last = now;
         ctx.clearRect(0, 0, W, H);
         for (const p of pts) {
           p.x += p.vx; p.y += p.vy;
-          if (p.y < -10) { p.y = H + 10; p.x = Math.random() * W; }
-          if (p.x < -10) p.x = W + 10;
-          if (p.x > W + 10) p.x = -10;
+          if (p.y < -8) { p.y = H + 8; p.x = Math.random() * W; }
+          if (p.x < -8) p.x = W + 8;
+          if (p.x > W + 8) p.x = -8;
           ctx.fillStyle = p.em ? "rgba(34,229,139,.45)" : "rgba(255,234,166,.42)";
-          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+          ctx.fillRect(p.x, p.y, p.r, p.r);
         }
       }
       requestAnimationFrame(loop);
     };
     requestAnimationFrame(loop);
   }
-  if ("requestIdleCallback" in window) requestIdleCallback(startAmbient, { timeout: 1400 });
-  else setTimeout(startAmbient, 450);
+  window.addEventListener("load", () => setTimeout(startAmbient, 1400), { once: true });
 
   updateDock();
 })();
