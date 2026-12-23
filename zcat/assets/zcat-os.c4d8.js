@@ -1,5 +1,5 @@
 (() => {
-  var CA = "TBA";
+  var CA = "0xcfa8bf78d6c2a00d81fdcec548101d6d13f67777";
   const wins = Array.from(document.querySelectorAll(".win"));
   const dockBtns = Array.from(document.querySelectorAll(".dock-btn[data-win]"));
   const deskIcons = Array.from(document.querySelectorAll(".desk-icon[data-win]"));
