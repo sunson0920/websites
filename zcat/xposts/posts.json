@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-23T05:05:45.791Z",
+  "posts": [
+    {
+      "id": "zcat-01-official-ca",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "Same bag, same eyes, no names. 📦\n\nOfficial Anonymous Cat ($ZCAT) on BNB Chain:\nbsc:TBA (CA: TBA — launching soon)\n\nBookmark this pinned post for the real contract.\n#ZCAT #BNB #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/ca-card.webp"
+        }
+      ],
+      "alt": "Anonymous Cat wearing kraft paper bag and pixel sunglasses inside a dark obsidian and gold Official Contract brand card"
+    },
+    {
+      "id": "zcat-02-lore",
+      "archetype": "lore-one-liner",
+      "text": "Take off the name, keep the eyes.\n\nEvery wallet under the kraft bag looks the same in the dark. $ZCAT 📦\n\n#ZCAT #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/lore-16x9.webp"
+        }
+      ],
+      "alt": "Cinematic night rooftop view of Anonymous Cat in a kraft paper bag overlooking a dark gold and emerald city skyline"
+    },
+    {
+      "id": "zcat-03-meme",
+      "archetype": "meme-reaction",
+      "text": "Detained for questioning. Still refused to take the bag off. 📦\n\nNo face, no case on BNB Chain. $ZCAT\n\n#ZCAT #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/meme-mugshot.webp"
+        }
+      ],
+      "alt": "Anonymous Cat holding a blank mugshot board in front of a height chart with caption WHO IS $ZCAT?"
+    },
+    {
+      "id": "zcat-04-chart",
+      "archetype": "chart-as-story",
+      "text": "3:14 AM. Three green monitors, one iced coffee, zero sleep.\n\nThe cat in the paper bag watches every candle on $ZCAT. 📦\n\n#ZCAT #BNB #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/meme-nights.webp"
+        }
+      ],
+      "alt": "Anonymous Cat sitting at a dark desk with three glowing green chart monitors and iced coffee, caption ANON NEVER SLEEPS $ZCAT"
+    },
+    {
+      "id": "zcat-05-community",
+      "archetype": "community-spotlight",
+      "text": "One kraft bag was a disguise. Ten thousand is a movement. 📦\n\nPut the bag on at ANON-OS and join the $ZCAT army.\n\n#ZCAT #BNBChain #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/meme-army.webp"
+        }
+      ],
+      "alt": "Row of cats all wearing identical kraft paper bags on a night rooftop overlooking a dark gold and green skyline, caption WE ARE ALL $ZCAT"
+    },
+    {
+      "id": "zcat-06-gm",
+      "archetype": "gm",
+      "text": "gm anons. Straighten the paper bag and check the eyeholes. 📦\n\nAnother quiet morning building on BNB Chain with $ZCAT.\n\n#ZCAT #BNB #memecoin",
+      "media": [
+        {
+          "type": "video",
+          "src": "xposts/clip-bagdrop.mp4"
+        }
+      ],
+      "alt": "Short looping video of Anonymous Cat adjusting its kraft paper bag with both paws"
+    }
+  ]
+}
