@@ -5,7 +5,7 @@
   "template": "ai",
   "design_mode": "ai",
   "base_template": "ut-hyperinu",
-  "char_style": "framed",
+  "char_style": "cutout",
   "domain": "zcatbnbcoin.lol",
   "ca": "TBA",
   "chain": "bsc",
@@ -49,9 +49,21 @@
   "vercel_cname": "",
   "logo": "assets/logo.png",
   "banner": "assets/banner.webp",
-  "images": [],
-  "characters": [],
-  "backgrounds": [],
+  "images": [
+    "assets/meme1.webp",
+    "assets/meme2.webp",
+    "assets/meme3.webp",
+    "assets/meme5.webp",
+    "assets/meme6.webp"
+  ],
+  "characters": [
+    "assets/char1.webp",
+    "assets/char2.webp"
+  ],
+  "backgrounds": [
+    "assets/gpt-bg1.webp",
+    "assets/gpt-bg2.webp"
+  ],
   "resolved": {
     "dex_name": "PancakeSwap",
     "dex_logo": "assets/dex.png",
@@ -65,5 +77,6 @@
   "project_id": "pmxznmqc73zguo",
   "exported_at": "2026-12-23T04:50:35.328Z",
   "make_videos": true,
-  "videos": []
+  "videos": [],
+  "custom_design": true
 }
