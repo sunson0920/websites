@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-23T15:04:06.312Z",
+  "posts": [
+    {
+      "id": "67-01-official-ca",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "The arena doors are open for The Official 67 Coin ⚖️\n\nCA: TBA (official contract posts here first)\n\nA Meme. A Word. A Coin. Bookmark this post for the live $67 address.\n\n#67 #Ethereum #ETH #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/xp-ca.webp"
+        }
+      ],
+      "alt": "Official $67 gold-and-obsidian brand card featuring the crowned 3D Golden 67 Coin mascot"
+    },
+    {
+      "id": "67-02-lore",
+      "archetype": "lore-one-liner",
+      "text": "Say two digits in a quiet room and watch the whole arena answer back ⚖️\n\n$67 was never just a number — it is the frequency.\n\n#67 #Ethereum #ETH #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/xp-lore.webp"
+        }
+      ],
+      "alt": "Cinematic wide shot of the 3D Golden 67 Coin mascot standing under towering golden arena spotlights"
+    },
+    {
+      "id": "67-03-meme",
+      "archetype": "meme-reaction",
+      "text": "Left hand on 6, right hand on 7 until the golden beam locks dead center ⚖️\n\nPerfect balance on $67.\n\n#67 #Ethereum #ETH #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme2.webp"
+        }
+      ],
+      "alt": "3D Golden 67 Coin mascot balancing a glowing golden 6 and 7 scale beam with caption PERFECT 67 BALANCE"
+    },
+    {
+      "id": "67-04-chart",
+      "archetype": "chart-as-story",
+      "text": "Ref blew the whistle and the jumbotron line kept climbing ⚖️\n\n$67 arena mode stays lit all night.\n\n#67 #Ethereum #ETH #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme4.webp"
+        }
+      ],
+      "alt": "3D Golden 67 Coin referee mascot blowing a gold whistle beside a climbing golden candle chart with caption $67 ARENA MODE"
+    },
+    {
+      "id": "67-05-gm",
+      "archetype": "gm",
+      "text": "gm from the rooftop booth ⚖️\n\nGolden vinyl spinning, $67 speakers warm, whole timeline tuned to the same two digits.\n\n#67 #Ethereum #ETH #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme3.webp"
+        }
+      ],
+      "alt": "3D Golden 67 Coin DJ mascot spinning golden vinyls overlooking a night skyline with caption A MEME. A WORD. A COIN."
+    },
+    {
+      "id": "67-06-community",
+      "archetype": "community-spotlight",
+      "text": "Every timeline, every court, every feed chanting the exact same thing ⚖️\n\n#67to67Billion belongs to everyone holding the frequency on $67.\n\n#67 #Ethereum #ETH #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme1.webp"
+        }
+      ],
+      "alt": "3D Golden 67 Coin mascot center-court under falling gold confetti with caption #67TO67BILLION"
+    }
+  ]
+}
