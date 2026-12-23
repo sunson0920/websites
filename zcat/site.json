@@ -53,12 +53,14 @@
     "assets/meme1.webp",
     "assets/meme2.webp",
     "assets/meme3.webp",
+    "assets/meme4.webp",
     "assets/meme5.webp",
     "assets/meme6.webp"
   ],
   "characters": [
     "assets/char1.webp",
-    "assets/char2.webp"
+    "assets/char2.webp",
+    "assets/char3.webp"
   ],
   "backgrounds": [
     "assets/gpt-bg1.webp",
@@ -77,6 +79,19 @@
   "project_id": "pmxznmqc73zguo",
   "exported_at": "2026-12-23T04:50:35.328Z",
   "make_videos": true,
-  "videos": [],
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": ".os-shell",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": ".corkboard",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    }
+  ],
   "custom_design": true
 }

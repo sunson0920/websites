@@ -14,11 +14,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap">
 <link rel="preload" as="image" href="assets/char1.webp?v=0d5ad627" fetchpriority="high">
-<link rel="stylesheet" href="assets/zcat-os.a1f9.css">
+<link rel="stylesheet" href="assets/zcat-os.b7e2.css">
 </head>
 <body data-ca="TBA" data-chain="bsc">
 <div class="os-shell">
   <div class="os-wall" aria-hidden="true"></div>
+  <video id="bgvid-main" class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg1.webp?v=7a837d52" aria-hidden="true">
+    <source src="assets/vid-bg1.mp4" type="video/mp4">
+  </video>
   <canvas id="os-fx" aria-hidden="true"></canvas>
   <div class="scanlines" aria-hidden="true"></div>
 
@@ -64,11 +67,11 @@
             </div>
             <div class="cta-row">
               <button class="btn btn-gold" data-open-win="win-forge">PUT THE BAG ON</button>
-              <button class="btn btn-ghost" data-open-win="win-evidence">OPEN EVIDENCE</button>
+              <button class="btn btn-ghost" data-open-win="win-cam">WATCH BAG-CAM</button>
             </div>
           </div>
           <div class="mascot-stage">
-            <img class="hero-mascot gchar" src="assets/char1.webp?v=0d5ad627" alt="Anonymous Cat mascot wearing kraft paper bag and pixel sunglasses" width="593" height="888" fetchpriority="high">
+            <img class="hero-mascot gchar" src="assets/char1.webp?v=0d5ad627" alt="Anonymous Cat mascot wearing kraft paper bag and pixel sunglasses holding gold briefcase" width="593" height="888" fetchpriority="high">
             <span class="stamp">VERIFIED ANON</span>
           </div>
         </div>
@@ -107,7 +110,7 @@
       </div>
     </section>
 
-    <!-- WINDOW 3: MASK_FORGE.APP (Signature Interaction) -->
+    <!-- WINDOW 3: MASK_FORGE.APP -->
     <section id="win-forge" class="win is-hidden" aria-label="Mask Forge Studio">
       <div class="win-bar">
         <div class="win-title"><span>🎭</span><span>MASK_FORGE.APP — PUT THE BAG ON</span></div>
@@ -151,26 +154,30 @@
       </div>
     </section>
 
-    <!-- WINDOW 4: BAG_CAM.LIVE -->
+    <!-- WINDOW 4: BAG_CAM.LIVE (Transparent Character Action Clips + Agents) -->
     <section id="win-cam" class="win is-hidden" aria-label="Bag Cam Surveillance">
       <div class="win-bar">
-        <div class="win-title"><span>📹</span><span>BAG_CAM.LIVE — SURVEILLANCE FEED</span></div>
+        <div class="win-title"><span>📹</span><span>BAG_CAM.LIVE — LIVE ANON ACTION CLIPS</span></div>
         <div class="win-dots"><button class="win-btn min" aria-label="Minimize"></button><button class="win-btn max" aria-label="Maximize"></button><button class="win-btn close" aria-label="Close"></button></div>
       </div>
       <div class="win-body">
         <div class="cam-tabs">
-          <button class="opt-btn active" data-cam="assets/char1.webp?v=0d5ad627" data-cam-label="CAM-01 // BRIEFCASE VAULT">CAM-01</button>
-          <button class="opt-btn" data-cam="assets/char2.webp?v=5220fc97" data-cam-label="CAM-02 // SAFE WATCH">CAM-02</button>
+          <button class="opt-btn active" data-clip="assets/act-peek.webm" data-poster="assets/act-peek.poster.png?v=1a667a75" data-cam-label="CAM-01 // PEEK WATCH">CAM-01 PEEK</button>
+          <button class="opt-btn" data-clip="assets/act-bagdrop.webm" data-poster="assets/act-bagdrop.poster.png?v=a6f229b1" data-cam-label="CAM-02 // PUT BAG ON">CAM-02 BAG DROP</button>
+          <button class="opt-btn" data-clip="assets/act-shred.webm" data-poster="assets/act-shred.poster.png?v=5b56b0af" data-cam-label="CAM-03 // SHRED REAL NAME">CAM-03 SHRED ID</button>
         </div>
         <div class="cam-feed">
           <div class="cam-hud">
-            <div class="cam-hud-top"><span id="cam-active-lbl">CAM-01 // BRIEFCASE VAULT</span><span>LIVE ● 60FPS</span></div>
+            <div class="cam-hud-top"><span id="cam-active-lbl">CAM-01 // PEEK WATCH</span><span>LIVE ● ALPHA</span></div>
             <div class="cam-hud-bot"><span>SECTOR: BSC-ANON</span><span>SIGNAL: ENCRYPTED</span></div>
           </div>
-          <img id="cam-active-img" class="cam-media" src="assets/char1.webp?v=0d5ad627" alt="Anonymous Cat surveillance feed" width="593" height="888" loading="lazy" decoding="async">
+          <video id="cam-active-vid" class="cam-clip" muted loop playsinline preload="none" poster="assets/act-peek.poster.png?v=1a667a75">
+            <source src="assets/act-peek.webm" type="video/webm">
+          </video>
         </div>
         <div class="char-strip">
           <div class="char-card"><img class="gchar" src="assets/char2.webp?v=5220fc97" alt="Anonymous Cat peeking over obsidian gold safe" width="655" height="842" loading="lazy" decoding="async"><span>AGENT #02 — SAFE WATCH</span></div>
+          <div class="char-card"><img class="gchar" src="assets/char3.webp?v=3b96b3f7" alt="Anonymous Cat with gold spy earpiece holding tablet" width="664" height="926" loading="lazy" decoding="async"><span>AGENT #03 — VAULT OPS</span></div>
         </div>
       </div>
     </section>
@@ -183,11 +190,15 @@
       </div>
       <div class="win-body">
         <div class="corkboard">
+          <video id="bgvid-board" class="mss-bgvid-board" muted loop playsinline preload="none" poster="assets/vid-bg2.webp?v=b7b1b5d7" aria-hidden="true">
+            <source src="assets/vid-bg2.mp4" type="video/mp4">
+          </video>
           <div class="pin-wall">
             <button class="polaroid" data-case="FILE #01 — NO NAME. JUST $ZCAT"><img class="gimg" src="assets/meme1.webp?v=b967dce6" alt="No name just ZCAT meme" width="900" height="900" loading="lazy" decoding="async"><div class="pol-meta"><span>FILE #01</span><span>VERIFIED</span></div></button>
             <button class="polaroid" data-case="FILE #02 — WHO IS $ZCAT?"><img class="gimg" src="assets/meme2.webp?v=fe811100" alt="Who is ZCAT mugshot meme" width="900" height="900" loading="lazy" decoding="async"><div class="pol-meta"><span>FILE #02</span><span>REDACTED</span></div></button>
             <button class="polaroid" data-case="FILE #03 — WE ARE ALL $ZCAT"><img class="gimg" src="assets/meme3.webp?v=9d97df9b" alt="We are all ZCAT rooftop army meme" width="900" height="900" loading="lazy" decoding="async"><div class="pol-meta"><span>FILE #03</span><span>ARMY</span></div></button>
-            <button class="polaroid" data-case="FILE #05 — NO FACE NO CASE $ZCAT"><img class="gimg" src="assets/meme5.webp?v=30da6f5b" alt="No face no case ZCAT meme" width="900" height="900" loading="lazy" decoding="async"><div class="pol-meta"><span>FILE #05</span><span>PAPARAZZI</span></div></button>
+            <button class="polaroid" data-case="FILE #04 — ANON NEVER SLEEPS $ZCAT"><img class="gimg" src="assets/meme4.webp?v=30903414" alt="Anon never sleeps ZCAT night charts meme" width="900" height="900" loading="lazy" decoding="async"><div class="pol-meta"><span>FILE #04</span><span>NIGHT OPS</span></div></button>
+            <button class="polaroid" data-case="FILE #05 — NO FACE NO CASE $ZCAT"><img class="gimg" src="assets/meme5.webp?v=30da6f5b" alt="No face no case ZCAT paparazzi meme" width="900" height="900" loading="lazy" decoding="async"><div class="pol-meta"><span>FILE #05</span><span>PAPARAZZI</span></div></button>
             <button class="polaroid" data-case="FILE #06 — PUT THE BAG ON $ZCAT"><img class="gimg" src="assets/meme6.webp?v=8af2ef82" alt="Put the bag on ZCAT confidential stamp meme" width="900" height="900" loading="lazy" decoding="async"><div class="pol-meta"><span>FILE #06</span><span>SEALED</span></div></button>
           </div>
         </div>
@@ -213,7 +224,15 @@
     </section>
   </main>
 
-  <!-- Bottom OS Dock (Navigation Model) -->
+  <!-- Interactive Live Character Action Companion -->
+  <div class="anon-buddy">
+    <span id="buddy-tag" class="buddy-tag">ANON: PEEKING (CLICK)</span>
+    <button id="buddy-btn" class="buddy-btn" aria-label="Cycle Anonymous Cat action">
+      <img id="buddy-clip" class="buddy-clip" src="assets/act-peek.webp?v=dd0c14ae" alt="Anonymous Cat peeking action" width="116" height="116" loading="lazy" decoding="async">
+    </button>
+  </div>
+
+  <!-- Bottom OS Dock -->
   <nav class="os-dock" aria-label="ANON-OS Dock">
     <button class="dock-btn is-open is-active" data-win="win-dossier"><span class="dock-ico">📦</span><span class="dock-lbl">DOSSIER</span></button>
     <button class="dock-btn is-open" data-win="win-term"><span class="dock-ico">&gt;_</span><span class="dock-lbl">CA TERM</span></button>
@@ -230,6 +249,6 @@
     </div>
   </div>
 </div>
-<script defer src="assets/zcat-os.a1f9.js"></script>
+<script defer src="assets/zcat-os.b7e2.js"></script>
 </body>
 </html>

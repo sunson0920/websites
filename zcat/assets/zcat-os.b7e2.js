@@ -1,11 +1,31 @@
 (() => {
   var CA = "TBA";
-  const stage = document.getElementById("desktop-stage");
   const wins = Array.from(document.querySelectorAll(".win"));
   const dockBtns = Array.from(document.querySelectorAll(".dock-btn[data-win]"));
   const deskIcons = Array.from(document.querySelectorAll(".desk-icon[data-win]"));
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let topZ = 30;
   const isMobile = () => window.matchMedia("(max-width: 960px)").matches;
+
+  function syncMediaPlayback() {
+    if (reducedMotion) return;
+    const camWin = document.getElementById("win-cam");
+    const camVid = document.getElementById("cam-active-vid");
+    if (camVid && camWin) {
+      if (!camWin.classList.contains("is-hidden")) camVid.play().catch(() => {});
+      else camVid.pause();
+    }
+    const evWin = document.getElementById("win-evidence");
+    const evVid = document.getElementById("bgvid-board");
+    if (evVid && evWin) {
+      if (!evWin.classList.contains("is-hidden")) {
+        if (!evVid.dataset.loaded) { evVid.load(); evVid.dataset.loaded = "1"; }
+        evVid.play().catch(() => {});
+      } else {
+        evVid.pause();
+      }
+    }
+  }
 
   function updateDock() {
     dockBtns.forEach(b => {
@@ -14,6 +34,7 @@
       b.classList.toggle("is-open", !w.classList.contains("is-hidden"));
       b.classList.toggle("is-active", w.classList.contains("is-focused") && !w.classList.contains("is-hidden"));
     });
+    syncMediaPlayback();
   }
 
   function focusWin(id) {
@@ -55,7 +76,6 @@
     if (closeBtn) closeBtn.addEventListener("click", e => { e.stopPropagation(); w.classList.add("is-hidden"); w.classList.remove("is-focused"); updateDock(); });
     if (minBtn) minBtn.addEventListener("click", e => { e.stopPropagation(); w.classList.add("is-hidden"); w.classList.remove("is-focused"); updateDock(); });
 
-    // Draggable titlebar on desktop
     const bar = w.querySelector(".win-bar");
     if (bar) {
       bar.addEventListener("pointerdown", e => {
@@ -65,10 +85,8 @@
         const rect = w.getBoundingClientRect();
         const origL = rect.left, origT = rect.top;
         const onMove = ev => {
-          const nx = Math.max(10, Math.min(window.innerWidth - 120, origL + ev.clientX - startX));
-          const ny = Math.max(38, Math.min(window.innerHeight - 100, origT + ev.clientY - startY));
-          w.style.left = nx + "px";
-          w.style.top = ny + "px";
+          w.style.left = Math.max(10, Math.min(window.innerWidth - 120, origL + ev.clientX - startX)) + "px";
+          w.style.top = Math.max(38, Math.min(window.innerHeight - 100, origT + ev.clientY - startY)) + "px";
         };
         const onUp = () => { window.removeEventListener("pointermove", onMove); window.removeEventListener("pointerup", onUp); };
         window.addEventListener("pointermove", onMove);
@@ -81,19 +99,27 @@
   deskIcons.forEach(b => b.addEventListener("click", () => focusWin(b.dataset.win)));
   document.querySelectorAll("[data-open-win]").forEach(el => el.addEventListener("click", () => focusWin(el.dataset.openWin)));
 
+  // 3D pointer tilt on mascot stage
+  const mStage = document.querySelector(".mascot-stage");
+  if (mStage && !reducedMotion) {
+    mStage.addEventListener("pointermove", e => {
+      const r = mStage.getBoundingClientRect();
+      const x = ((e.clientX - r.left) / r.width - 0.5) * 10;
+      const y = ((e.clientY - r.top) / r.height - 0.5) * -10;
+      mStage.style.transform = "perspective(700px) rotateX(" + y.toFixed(1) + "deg) rotateY(" + x.toFixed(1) + "deg)";
+    });
+    mStage.addEventListener("pointerleave", () => { mStage.style.transform = ""; });
+  }
+
   // Live Clock
   const clockEl = document.getElementById("os-clock");
-  const tickClock = () => {
-    if (!clockEl) return;
-    const d = new Date();
-    clockEl.textContent = d.toTimeString().slice(0, 8);
-  };
+  const tickClock = () => { if (clockEl) clockEl.textContent = new Date().toTimeString().slice(0, 8); };
   tickClock();
   setInterval(tickClock, 1000);
 
-  // Copy CA + Confetti
+  // Confetti
   function burstConfetti(x, y) {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (reducedMotion) return;
     const colors = ["#ffeaa6", "#d99b57", "#22e58b", "#faf3eb"];
     for (let i = 0; i < 18; i++) {
       const p = document.createElement("span");
@@ -120,7 +146,7 @@
     });
   });
 
-  // Interactive Terminal Commands
+  // Terminal commands
   const termOut = document.getElementById("term-out");
   const cmdResponses = {
     whoami: "uid=0(anon_cat) gid=0(kraft_bag) groups=bnb_chain,no_names,same_eyes",
@@ -131,12 +157,11 @@
   document.querySelectorAll(".t-chip[data-cmd]").forEach(chip => {
     chip.addEventListener("click", () => {
       if (!termOut) return;
-      const k = chip.dataset.cmd;
-      termOut.innerHTML = '<span class="t-prompt">$</span> <span class="t-cmd">' + chip.textContent + '</span><br>' + (cmdResponses[k] || "OK");
+      termOut.innerHTML = '<span class="t-prompt">$</span> <span class="t-cmd">' + chip.textContent + '</span><br>' + (cmdResponses[chip.dataset.cmd] || "OK");
     });
   });
 
-  // Signature Interaction: MASK_FORGE.APP (Paper Bag Customizer)
+  // Mask Forge
   const bagCanvas = document.getElementById("bag-canvas");
   let bagState = { finish: "kraft", eyes: "shades", stamp: "CONFIDENTIAL", id: Math.floor(1000 + Math.random() * 8999) };
   function drawBag() {
@@ -144,54 +169,30 @@
     const ctx = bagCanvas.getContext("2d");
     const w = bagCanvas.width, h = bagCanvas.height;
     ctx.clearRect(0, 0, w, h);
-    // Backdrop
-    ctx.fillStyle = "#0e0a06";
-    ctx.fillRect(0, 0, w, h);
-    // Bag fill
+    ctx.fillStyle = "#0e0a06"; ctx.fillRect(0, 0, w, h);
     const fills = { kraft: ["#d99b57", "#a86c32"], gold: ["#ffeaa6", "#c48a28"], stealth: ["#2b2722", "#141210"] };
     const [c1, c2] = fills[bagState.finish] || fills.kraft;
     const grad = ctx.createLinearGradient(50, 28, 190, 200);
     grad.addColorStop(0, c1); grad.addColorStop(1, c2);
     ctx.fillStyle = grad;
-    ctx.beginPath();
-    ctx.moveTo(58, 36); ctx.lineTo(182, 36); ctx.lineTo(196, 196); ctx.lineTo(44, 196); ctx.closePath();
-    ctx.fill();
-    ctx.strokeStyle = "rgba(0,0,0,.35)"; ctx.lineWidth = 3; ctx.stroke();
-    // Fold line
+    ctx.beginPath(); ctx.moveTo(58, 36); ctx.lineTo(182, 36); ctx.lineTo(196, 196); ctx.lineTo(44, 196); ctx.closePath();
+    ctx.fill(); ctx.strokeStyle = "rgba(0,0,0,.35)"; ctx.lineWidth = 3; ctx.stroke();
     ctx.strokeStyle = "rgba(255,255,255,.18)"; ctx.beginPath(); ctx.moveTo(58, 66); ctx.lineTo(182, 66); ctx.stroke();
-    // Eyes
     if (bagState.eyes === "round" || bagState.eyes === "shades") {
-      ctx.fillStyle = "#16110c";
-      ctx.beginPath(); ctx.arc(92, 118, 16, 0, Math.PI * 2); ctx.arc(148, 118, 16, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = "#ffeaa6";
-      ctx.beginPath(); ctx.arc(95, 116, 5, 0, Math.PI * 2); ctx.arc(145, 116, 5, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#16110c"; ctx.beginPath(); ctx.arc(92, 118, 16, 0, Math.PI * 2); ctx.arc(148, 118, 16, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#ffeaa6"; ctx.beginPath(); ctx.arc(95, 116, 5, 0, Math.PI * 2); ctx.arc(145, 116, 5, 0, Math.PI * 2); ctx.fill();
     }
     if (bagState.eyes === "shades") {
-      ctx.fillStyle = "#080808";
-      ctx.fillRect(66, 104, 108, 10);
-      ctx.fillRect(72, 114, 38, 16);
-      ctx.fillRect(130, 114, 38, 16);
-      ctx.fillStyle = "#ffffff";
-      ctx.fillRect(78, 117, 6, 4); ctx.fillRect(86, 121, 6, 4);
-      ctx.fillRect(136, 117, 6, 4); ctx.fillRect(144, 121, 6, 4);
+      ctx.fillStyle = "#080808"; ctx.fillRect(66, 104, 108, 10); ctx.fillRect(72, 114, 38, 16); ctx.fillRect(130, 114, 38, 16);
+      ctx.fillStyle = "#ffffff"; ctx.fillRect(78, 117, 6, 4); ctx.fillRect(86, 121, 6, 4); ctx.fillRect(136, 117, 6, 4); ctx.fillRect(144, 121, 6, 4);
     } else if (bagState.eyes === "laser") {
-      ctx.fillStyle = "#22e58b";
-      ctx.shadowColor = "#22e58b"; ctx.shadowBlur = 16;
-      ctx.fillRect(68, 111, 104, 12);
-      ctx.shadowBlur = 0;
+      ctx.fillStyle = "#22e58b"; ctx.shadowColor = "#22e58b"; ctx.shadowBlur = 16; ctx.fillRect(68, 111, 104, 12); ctx.shadowBlur = 0;
     }
-    // Pink nose cutout
-    ctx.fillStyle = "#f2a6b3";
-    ctx.beginPath(); ctx.arc(120, 146, 6, 0, Math.PI * 2); ctx.fill();
-    // Stamp
-    ctx.save();
-    ctx.translate(120, 178); ctx.rotate(-0.06);
-    ctx.strokeStyle = "#22e58b"; ctx.lineWidth = 2;
-    ctx.strokeRect(-64, -12, 128, 22);
+    ctx.fillStyle = "#f2a6b3"; ctx.beginPath(); ctx.arc(120, 146, 6, 0, Math.PI * 2); ctx.fill();
+    ctx.save(); ctx.translate(120, 178); ctx.rotate(-0.06);
+    ctx.strokeStyle = "#22e58b"; ctx.lineWidth = 2; ctx.strokeRect(-64, -12, 128, 22);
     ctx.fillStyle = "#22e58b"; ctx.font = "700 10px monospace"; ctx.textAlign = "center";
-    ctx.fillText(bagState.stamp + " #" + bagState.id, 0, 3);
-    ctx.restore();
-    // Ticker footer
+    ctx.fillText(bagState.stamp + " #" + bagState.id, 0, 3); ctx.restore();
     ctx.fillStyle = "#ffeaa6"; ctx.font = "700 11px monospace"; ctx.textAlign = "center";
     ctx.fillText("ANONYMOUS CAT // $ZCAT", 120, 226);
   }
@@ -199,8 +200,7 @@
 
   document.querySelectorAll(".opt-btn[data-forge]").forEach(btn => {
     btn.addEventListener("click", () => {
-      const k = btn.dataset.forge, v = btn.dataset.val;
-      bagState[k] = v;
+      bagState[btn.dataset.forge] = btn.dataset.val;
       btn.parentElement.querySelectorAll(".opt-btn").forEach(b => b.classList.toggle("active", b === btn));
       drawBag();
     });
@@ -230,20 +230,42 @@
     });
   }
 
-  // Bag-Cam switcher
-  document.querySelectorAll("[data-cam]").forEach(btn => {
+  // Bag-Cam Live Action Clip Switcher
+  const camVid = document.getElementById("cam-active-vid");
+  const camLbl = document.getElementById("cam-active-lbl");
+  document.querySelectorAll("[data-clip]").forEach(btn => {
     btn.addEventListener("click", () => {
-      const src = btn.dataset.cam;
-      const label = btn.dataset.camLabel || "CAM-01";
-      const feedImg = document.getElementById("cam-active-img");
-      const feedLbl = document.getElementById("cam-active-lbl");
-      if (feedImg && src) feedImg.src = src;
-      if (feedLbl) feedLbl.textContent = label;
+      if (camVid) {
+        camVid.src = btn.dataset.clip;
+        camVid.poster = btn.dataset.poster || "";
+        camVid.load();
+        if (!reducedMotion) camVid.play().catch(() => {});
+      }
+      if (camLbl) camLbl.textContent = btn.dataset.camLabel || "CAM-01";
       btn.parentElement.querySelectorAll(".opt-btn").forEach(b => b.classList.toggle("active", b === btn));
     });
   });
 
-  // Evidence Polaroid Modal
+  // Desktop Corner Live Companion (cycles through the 3 unique ZCAT action clips)
+  const buddyBtn = document.getElementById("buddy-btn");
+  const buddyImg = document.getElementById("buddy-clip");
+  const buddyTag = document.getElementById("buddy-tag");
+  const buddyClips = [
+    { src: "assets/act-peek.webp", tag: "ANON: PEEKING" },
+    { src: "assets/act-bagdrop.webp", tag: "ANON: BAG SECURED" },
+    { src: "assets/act-shred.webp", tag: "ANON: NAME SHREDDED" }
+  ];
+  let buddyIdx = 0;
+  if (buddyBtn && buddyImg) {
+    buddyBtn.addEventListener("click", e => {
+      buddyIdx = (buddyIdx + 1) % buddyClips.length;
+      buddyImg.src = buddyClips[buddyIdx].src;
+      if (buddyTag) buddyTag.textContent = buddyClips[buddyIdx].tag;
+      burstConfetti(e.clientX, e.clientY);
+    });
+  }
+
+  // Evidence Modal
   const evModal = document.getElementById("ev-modal");
   const evImg = document.getElementById("ev-modal-img");
   const evCap = document.getElementById("ev-modal-cap");
@@ -257,7 +279,7 @@
   });
   if (evModal) evModal.addEventListener("click", () => evModal.classList.remove("open"));
 
-  // Lazy-load DexScreener iframe only when RADAR_DEX.SYS opens
+  // Lazy-load DexScreener iframe
   let dexLoaded = false;
   function loadDexIframe() {
     if (dexLoaded) return;
@@ -272,9 +294,17 @@
     slot.appendChild(ifr);
   }
 
-  // Deferred lightweight Canvas 2D gold dust after first paint (DPR <= 1.5, paused when hidden)
-  function startFx() {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  // Deferred background video & Canvas 2D FX after first paint
+  function startAmbient() {
+    if (reducedMotion) return;
+    const mainVid = document.getElementById("bgvid-main");
+    if (mainVid) {
+      mainVid.play().catch(() => {});
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) mainVid.pause();
+        else mainVid.play().catch(() => {});
+      });
+    }
     const c = document.getElementById("os-fx");
     if (!c) return;
     const ctx = c.getContext("2d");
@@ -287,31 +317,31 @@
     };
     resize();
     window.addEventListener("resize", resize, { passive: true });
-    const count = W < 768 ? 16 : 34;
+    const count = W < 768 ? 14 : 30;
     const pts = Array.from({ length: count }, () => ({
       x: Math.random() * W, y: Math.random() * H,
-      r: 1 + Math.random() * 2.1,
-      vx: (Math.random() - 0.5) * 0.28, vy: -0.15 - Math.random() * 0.35,
+      r: 1 + Math.random() * 2,
+      vx: (Math.random() - 0.5) * 0.26, vy: -0.14 - Math.random() * 0.32,
       em: Math.random() > 0.72
     }));
-    let raf = 0;
     const loop = () => {
-      if (document.hidden) { raf = requestAnimationFrame(loop); return; }
-      ctx.clearRect(0, 0, W, H);
-      for (const p of pts) {
-        p.x += p.vx; p.y += p.vy;
-        if (p.y < -10) { p.y = H + 10; p.x = Math.random() * W; }
-        if (p.x < -10) p.x = W + 10;
-        if (p.x > W + 10) p.x = -10;
-        ctx.fillStyle = p.em ? "rgba(34,229,139,.45)" : "rgba(255,234,166,.42)";
-        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+      if (!document.hidden) {
+        ctx.clearRect(0, 0, W, H);
+        for (const p of pts) {
+          p.x += p.vx; p.y += p.vy;
+          if (p.y < -10) { p.y = H + 10; p.x = Math.random() * W; }
+          if (p.x < -10) p.x = W + 10;
+          if (p.x > W + 10) p.x = -10;
+          ctx.fillStyle = p.em ? "rgba(34,229,139,.45)" : "rgba(255,234,166,.42)";
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+        }
       }
-      raf = requestAnimationFrame(loop);
+      requestAnimationFrame(loop);
     };
-    raf = requestAnimationFrame(loop);
+    requestAnimationFrame(loop);
   }
-  if ("requestIdleCallback" in window) requestIdleCallback(startFx, { timeout: 1200 });
-  else setTimeout(startFx, 350);
+  if ("requestIdleCallback" in window) requestIdleCallback(startAmbient, { timeout: 1400 });
+  else setTimeout(startAmbient, 450);
 
   updateDock();
 })();
