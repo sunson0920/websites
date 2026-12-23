@@ -4,7 +4,7 @@
   "ticker": "67",
   "template": "ai",
   "design_mode": "ai",
-  "base_template": "67-spotting-broadcast-mosaic",
+  "base_template": "normal-vertical-x-media-landing",
   "char_style": "cutout",
   "domain": "67memecoin.lol",
   "ca": "TBA",
@@ -38,10 +38,6 @@
     {
       "label": "X (@67coineth)",
       "url": "https://x.com/67coineth"
-    },
-    {
-      "label": "X (@67officialpage)",
-      "url": "https://x.com/67officialpage"
     }
   ],
   "buy_url": "",
@@ -57,27 +53,36 @@
   "vercel_a": "",
   "vercel_cname": "",
   "logo": "assets/logo.png",
-  "banner": "assets/banner.png",
+  "banner": "assets/x-hero-collage-poster.webp",
   "images": [
-    "assets/x-mosaic.webp",
+    "assets/x-avatar.webp",
     "assets/x-beanie-model.webp",
     "assets/x-beanie.webp",
-    "assets/x-pr67.webp",
-    "assets/x-trending.webp",
-    "assets/meme-varsity.webp"
+    "assets/x-cooking.webp",
+    "assets/x-bull.webp",
+    "assets/x-fiveguys.webp",
+    "assets/x-coffeeshop.webp",
+    "assets/x-stadium-bts.webp",
+    "assets/x-cake.webp",
+    "assets/x-cats.webp",
+    "assets/x-global.webp",
+    "assets/x-followers.webp",
+    "assets/x-ferrari.webp",
+    "assets/x-marioparty.webp",
+    "assets/x-games.webp",
+    "assets/x-steam.webp",
+    "assets/x-fortnite.webp"
   ],
-  "characters": [
-    "assets/char1.webp",
-    "assets/char2.webp",
-    "assets/char3.webp"
-  ],
+  "characters": [],
   "backgrounds": [
+    "assets/x-hero-collage-poster.webp",
     "assets/x-banner.webp",
-    "assets/bg-park.webp"
+    "assets/x-bull.webp",
+    "assets/x-redcarpet-poster.webp",
+    "assets/x-beanie-model.webp"
   ],
   "resolved": {
     "dex_name": "Uniswap",
-    "dex_logo": "assets/dex.png",
     "buy_url_source": "dex",
     "buy_url": "https://app.uniswap.org/",
     "chart_page": "https://dexscreener.com/ethereum",
@@ -89,7 +94,28 @@
   "exported_at": "2026-12-23T15:06:40.632Z",
   "make_videos": true,
   "videos": [
-    "assets/bg-wall.mp4"
+    "assets/x-hero-collage.mp4",
+    "assets/x-wall-collage.mp4",
+    "assets/x-redcarpet.mp4",
+    "assets/x-deal-with-it.mp4",
+    "assets/x-20267.mp4",
+    "assets/x-gm-minju.mp4",
+    "assets/x-hellokitty.mp4",
+    "assets/x-lebron.mp4",
+    "assets/x-pope.mp4",
+    "assets/x-illini.mp4",
+    "assets/x-wesley.mp4",
+    "assets/x-arena-kids.mp4",
+    "assets/x-family.mp4",
+    "assets/x-mascot.mp4",
+    "assets/x-hongkong.mp4",
+    "assets/x-asa-stage.mp4",
+    "assets/x-67world.mp4",
+    "assets/x-jersey67.mp4",
+    "assets/x-nico-maki.mp4",
+    "assets/x-touchdown.mp4",
+    "assets/x-palms.mp4"
   ],
-  "custom_design": true
+  "custom_design": true,
+  "media_source": "x-media-only: https://x.com/67officialpage"
 }
