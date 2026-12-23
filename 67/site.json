@@ -49,9 +49,24 @@
   "vercel_cname": "",
   "logo": "assets/logo.png",
   "banner": "assets/banner.png",
-  "images": [],
-  "characters": [],
-  "backgrounds": [],
+  "images": [
+    "assets/meme1.webp",
+    "assets/meme2.webp",
+    "assets/meme3.webp",
+    "assets/meme4.webp",
+    "assets/meme5.webp"
+  ],
+  "characters": [
+    "assets/char1.webp",
+    "assets/char2.webp",
+    "assets/char3.webp",
+    "assets/char4.webp"
+  ],
+  "backgrounds": [
+    "assets/gpt-bg1.webp",
+    "assets/gpt-bg2.webp",
+    "assets/gpt-bg3.webp"
+  ],
   "resolved": {
     "dex_name": "Uniswap",
     "dex_logo": "assets/dex.png",
@@ -65,6 +80,19 @@
   "project_id": "pmy0921hk6a6kw",
   "exported_at": "2026-12-23T14:56:42.557Z",
   "make_videos": true,
-  "videos": [],
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#ch-stage",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#ch-pulse",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    }
+  ],
   "custom_design": true
 }
