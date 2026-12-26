@@ -1,0 +1,163 @@
+:root{
+  --bg:#030905;--bg-2:#06120a;--surface:#0a1a0f;--card:#0c2012;
+  --a:#5bff6f;--a2:#ffb84d;--on:#031206;
+  --ink:#e4ffe8;--muted:#7db887;--line:rgba(91,255,111,.22);
+  --glow:rgba(91,255,111,.35);--amber-glow:rgba(255,184,77,.32);
+  --dur-fast:160ms;--dur:420ms;--ease:cubic-bezier(.16,1,.3,1);
+  --font-display:'Chakra Petch',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;background:var(--bg);color:var(--ink);font-family:var(--font-mono);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+
+/* Background layer */
+.rack-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:radial-gradient(ellipse 80% 60% at 50% 15%,rgba(29,185,70,.14),transparent 70%),radial-gradient(circle at 85% 85%,rgba(255,184,77,.07),transparent 55%),var(--bg)}
+.rack-bg .bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.16;mix-blend-mode:screen}
+.rack-bg video.mss-bgvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;pointer-events:none}
+.crt-grid{position:fixed;inset:0;z-index:1;pointer-events:none;background-image:linear-gradient(rgba(91,255,111,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(91,255,111,.045) 1px,transparent 1px);background-size:32px 32px;opacity:.7}
+.crt-scan{position:fixed;inset:0;z-index:2;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px);opacity:.45}
+
+/* Hardware Rack Shell */
+.rack-shell{position:relative;z-index:3;min-height:100dvh;max-width:1380px;margin:0 auto;padding:14px 16px 20px;display:grid;grid-template-rows:auto 1fr auto;gap:12px}
+
+/* Bezel Header with Hardware LED Bay Switches */
+.rack-bezel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;background:linear-gradient(180deg,#0c2013,#07140c);border:1px solid var(--line);border-radius:10px;box-shadow:inset 0 1px 0 rgba(91,255,111,.15),0 8px 28px rgba(0,0,0,.5)}
+.brand-unit{display:flex;align-items:center;gap:10px}
+.brand-logo{width:38px;height:38px;border-radius:6px;border:1px solid var(--a);object-fit:cover;box-shadow:0 0 14px var(--glow)}
+.brand-title{font-family:var(--font-display);font-weight:700;font-size:1.15rem;letter-spacing:.06em;color:var(--a);line-height:1.1}
+.brand-sub{font-size:.7rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+
+.bay-switches{display:flex;flex-wrap:wrap;gap:6px}
+.bay-btn{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 13px;border-radius:6px;border:1px solid var(--line);background:#07130b;color:var(--muted);font-size:.76rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;transition:transform var(--dur-fast) var(--ease),border-color var(--dur-fast),color var(--dur-fast),box-shadow var(--dur-fast)}
+.bay-btn .led{width:7px;height:7px;border-radius:50%;background:#1b3823;box-shadow:inset 0 0 2px #000}
+.bay-btn:hover{border-color:rgba(91,255,111,.55);color:var(--ink);transform:translateY(-1px)}
+.bay-btn[aria-selected="true"]{border-color:var(--a);color:var(--a);background:#0d2715;box-shadow:0 0 16px rgba(91,255,111,.22),inset 0 0 10px rgba(91,255,111,.1)}
+.bay-btn[aria-selected="true"] .led{background:var(--a);box-shadow:0 0 8px var(--a)}
+.bay-btn .hk{font-size:.64rem;opacity:.55;padding:1px 4px;border:1px solid var(--line);border-radius:3px}
+
+.status-pills{display:flex;align-items:center;gap:8px;font-size:.72rem;color:var(--a2)}
+.pulse-dot{width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 10px var(--a);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+
+/* Main Console Viewport */
+.rack-stage{position:relative;display:grid;background:linear-gradient(180deg,rgba(10,26,15,.92),rgba(4,12,7,.96));border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:inset 0 0 40px rgba(0,0,0,.7),0 14px 40px rgba(0,0,0,.55)}
+.bay-panel{display:none;padding:20px;min-height:520px;animation:bayIn .35s var(--ease)}
+.bay-panel.active{display:grid}
+@keyframes bayIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* BAY 01: CRT OSCILLOSCOPE MONITOR */
+.bay-run{grid-template-columns:1.15fr .85fr;gap:20px;align-items:center}
+.crt-monitor{position:relative;border-radius:12px;border:1px solid rgba(91,255,111,.35);background:#020704;overflow:hidden;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;box-shadow:inset 0 0 60px rgba(91,255,111,.08)}
+#scope-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.88;pointer-events:none}
+.crt-hud-top,.crt-hud-bot{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;font-size:.72rem;color:var(--a);letter-spacing:.08em;text-transform:uppercase}
+.crt-hud-top .tag{padding:3px 8px;border:1px solid var(--line);border-radius:4px;background:rgba(3,9,5,.75)}
+.crt-center{position:relative;z-index:2;display:grid;place-items:center;padding:10px 0}
+.hero-mascot{width:min(280px,68%);aspect-ratio:1/1;object-fit:contain;filter:drop-shadow(0 0 24px rgba(91,255,111,.42));animation:floatBob 3.8s ease-in-out infinite;will-change:transform}
+@keyframes floatBob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1.2deg)}}
+
+.run-brief{display:flex;flex-direction:column;gap:16px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--a2)}
+.hero-h1{font-family:var(--font-display);font-weight:700;font-size:clamp(2.6rem,5.4vw,4.6rem);line-height:.96;letter-spacing:-.01em;color:var(--ink);text-shadow:0 0 26px rgba(91,255,111,.35)}
+.hero-h1 span{color:var(--a)}
+.hero-desc{font-size:.94rem;line-height:1.65;color:#bce8c3;max-width:48ch}
+.metric-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.metric-box{padding:12px;border:1px solid var(--line);border-radius:8px;background:rgba(7,19,11,.85)}
+.metric-box .ml{font-size:.66rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.metric-box .mv{font-family:var(--font-display);font-size:1.35rem;font-weight:700;color:var(--a);margin-top:3px}
+.metric-box.amber .mv{color:var(--a2)}
+
+.banner-frame{border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#020704}
+.banner-frame img{width:100%;height:auto;aspect-ratio:3/1;object-fit:cover}
+
+.cta-row{display:flex;flex-wrap:wrap;gap:10px}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:8px;background:var(--a);color:var(--on);font-family:var(--font-display);font-weight:700;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase;box-shadow:0 0 24px var(--glow);transition:transform var(--dur-fast) var(--ease),box-shadow var(--dur-fast)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 0 32px rgba(91,255,111,.6)}
+.btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:8px;border:1px solid var(--a);color:var(--a);background:rgba(91,255,111,.08);font-family:var(--font-display);font-weight:700;font-size:.9rem;letter-spacing:.05em;text-transform:uppercase;transition:transform var(--dur-fast) var(--ease),background var(--dur-fast)}
+.btn-secondary:hover{transform:translateY(-2px);background:rgba(91,255,111,.16)}
+.btn-amber{border-color:var(--a2);color:var(--a2);background:rgba(255,184,77,.08)}
+.btn-amber:hover{background:rgba(255,184,77,.16)}
+
+/* BAY 02: MINIHARD 91 kW / 67% MaxP OSCILLOSCOPE TUNER */
+.bay-overclock{grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.tuner-screen{position:relative;border-radius:10px;border:1px solid rgba(91,255,111,.38);background:#020704;padding:16px;display:flex;flex-direction:column;justify-content:space-between;min-height:380px;overflow:hidden}
+#tuner-canvas{width:100%;height:230px;display:block;border-radius:6px;background:#010502;border:1px solid rgba(91,255,111,.16)}
+.tuner-status{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:.78rem}
+.lock-badge{padding:4px 10px;border-radius:4px;border:1px solid var(--line);color:var(--muted);font-weight:700;letter-spacing:.08em}
+.lock-badge.locked{border-color:var(--a);background:var(--a);color:var(--on);box-shadow:0 0 18px var(--glow)}
+
+.tuner-controls{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:18px;border:1px solid var(--line);border-radius:10px;background:rgba(7,19,11,.85)}
+.tuner-controls h2{font-family:var(--font-display);font-size:1.6rem;color:var(--a);letter-spacing:.03em}
+.tuner-controls p{font-size:.86rem;line-height:1.6;color:#bce8c3}
+.dial-group{display:grid;gap:14px}
+.dial-row{display:grid;gap:6px;padding:12px;border:1px solid var(--line);border-radius:8px;background:#040c07}
+.dial-head{display:flex;justify-content:space-between;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.dial-head strong{color:var(--a);font-size:1rem}
+.dial-head strong.amber{color:var(--a2)}
+input[type="range"].rack-slider{width:100%;accent-color:var(--a);height:8px;cursor:pointer}
+.tuner-log{font-size:.75rem;color:var(--muted);background:#020704;border:1px solid var(--line);border-radius:6px;padding:10px;min-height:66px;line-height:1.5}
+
+/* BAY 03: EPOCH SAMPLE FILMSTRIP */
+.bay-samples{grid-template-columns:1fr;gap:16px}
+.samples-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.samples-head h2{font-family:var(--font-display);font-size:1.6rem;color:var(--a)}
+.filmstrip-stage{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:center}
+.film-viewer{position:relative;border-radius:10px;border:1px solid rgba(91,255,111,.35);background:#020704;overflow:hidden;aspect-ratio:16/10;display:grid;place-items:center}
+.film-viewer img{width:100%;height:100%;object-fit:contain}
+.film-meta{display:flex;flex-direction:column;gap:12px}
+.film-counter{font-size:.76rem;color:var(--a2);letter-spacing:.12em;text-transform:uppercase}
+.film-title{font-family:var(--font-display);font-size:1.45rem;color:var(--ink)}
+.film-caption{font-size:.86rem;color:#bce8c3;line-height:1.6}
+.film-thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:8px;margin-top:4px}
+.thumb-btn{border:1px solid var(--line);border-radius:6px;overflow:hidden;aspect-ratio:1/1;background:#020704;opacity:.6;transition:opacity var(--dur-fast),border-color var(--dur-fast),transform var(--dur-fast)}
+.thumb-btn.active,.thumb-btn:hover{opacity:1;border-color:var(--a);transform:translateY(-2px)}
+.thumb-btn img{width:100%;height:100%;object-fit:cover}
+
+/* BAY 04: TELEMETRY / ETH LINK */
+.bay-telemetry{grid-template-columns:1.25fr .75fr;gap:18px;align-items:stretch}
+.chart-box{border-radius:10px;border:1px solid var(--line);background:#020704;min-height:420px;overflow:hidden;display:flex;flex-direction:column}
+.chart-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);font-size:.75rem;color:var(--a);text-transform:uppercase;letter-spacing:.08em}
+.chart-frame-wrap{flex:1;position:relative;min-height:370px;display:grid;place-items:center}
+.chart-frame-wrap iframe{width:100%;height:100%;min-height:370px;border:0}
+.manifest-card{border:1px solid var(--line);border-radius:10px;background:rgba(7,19,11,.85);padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.manifest-card h2{font-family:var(--font-display);font-size:1.45rem;color:var(--a)}
+.spec-list{display:grid;gap:8px;font-size:.82rem}
+.spec-row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed rgba(91,255,111,.18)}
+.spec-row span:first-child{color:var(--muted)}
+.spec-row span:last-child{color:var(--ink);font-weight:700;text-align:right}
+
+/* PINNED HARDWARE SPEC PLATE (CA, BUY, CHART) */
+.spec-plate{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;background:linear-gradient(180deg,#0a1d11,#050f08);border:1px solid rgba(91,255,111,.35);border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.ca-unit{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ca-label{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--a2);padding:3px 7px;border:1px solid rgba(255,184,77,.4);border-radius:4px}
+code.ca-text{font-family:var(--font-mono);font-size:.84rem;color:var(--a);background:#020704;padding:6px 10px;border-radius:5px;border:1px solid var(--line);word-break:break-all}
+.copy-btn{min-height:36px;padding:0 12px;border-radius:5px;border:1px solid var(--a);color:var(--a);font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:background var(--dur-fast),color var(--dur-fast)}
+.copy-btn:hover,.copy-btn.copied{background:var(--a);color:var(--on)}
+.patch-jacks{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.jack-link{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:5px;border:1px solid var(--line);background:#07140c;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);transition:border-color var(--dur-fast),color var(--dur-fast)}
+.jack-link:hover{border-color:var(--a);color:var(--a)}
+.jack-link.primary{background:var(--a);color:var(--on);border-color:var(--a)}
+
+.toast{position:fixed;bottom:20px;right:20px;z-index:99;padding:10px 16px;border-radius:8px;background:var(--a);color:var(--on);font-weight:700;font-size:.82rem;box-shadow:0 8px 24px rgba(0,0,0,.5);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.show{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .bay-run,.bay-overclock,.filmstrip-stage,.bay-telemetry{grid-template-columns:1fr}
+  .crt-monitor{min-height:320px}
+  .bay-panel{min-height:auto;padding:14px}
+}
+@media (max-width:560px){
+  .rack-shell{padding:10px 10px 16px;gap:10px}
+  .bay-switches{width:100%;display:grid;grid-template-columns:repeat(2,1fr)}
+  .bay-btn{justify-content:center;padding:0 8px;font-size:.72rem}
+  .bay-btn .hk{display:none}
+  .metric-strip{grid-template-columns:1fr 1fr 1fr;gap:6px}
+  .metric-box{padding:8px}
+  .metric-box .mv{font-size:1.05rem}
+  .status-pills{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
