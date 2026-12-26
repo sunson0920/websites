@@ -2,14 +2,28 @@
   var CA = "TBA";
   const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Bay switching (hardware LED tabs + keys 1-4)
   const btns = [...document.querySelectorAll(".bay-btn")];
   const panels = [...document.querySelectorAll(".bay-panel")];
   let chartLoaded = false;
 
+  function syncVideos(activeBayId) {
+    if (reduced) return;
+    document.querySelectorAll("video.mss-bgvid").forEach(v => {
+      const parentBay = v.closest(".bay-panel");
+      const shouldPlay = parentBay && parentBay.id === activeBayId && !document.hidden;
+      if (shouldPlay) {
+        if (!v.src && v.dataset.src) { v.src = v.dataset.src; v.load(); }
+        v.play().catch(() => {});
+      } else {
+        v.pause();
+      }
+    });
+  }
+
   function openBay(id) {
     btns.forEach(b => b.setAttribute("aria-selected", String(b.dataset.bay === id)));
     panels.forEach(p => p.classList.toggle("active", p.id === id));
+    syncVideos(id);
     if (id === "bay-telemetry" && !chartLoaded) {
       const slot = document.getElementById("dex-embed-slot");
       if (slot && slot.dataset.src) {
@@ -22,7 +36,7 @@
         chartLoaded = true;
       }
     }
-    if (id === "bay-overclock") drawTuner();
+    if (id === "bay-overclock") drawTuner(performance.now());
   }
 
   btns.forEach(b => b.addEventListener("click", () => openBay(b.dataset.bay)));
@@ -32,10 +46,37 @@
   window.addEventListener("keydown", e => {
     if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
     if (["1","2","3","4"].includes(e.key)) {
-      const map = ["bay-run","bay-overclock","bay-samples","bay-telemetry"];
-      openBay(map[Number(e.key) - 1]);
+      openBay(["bay-run","bay-overclock","bay-samples","bay-telemetry"][Number(e.key) - 1]);
     }
+    const samplesActive = document.getElementById("bay-samples")?.classList.contains("active");
+    if (samplesActive && e.key === "ArrowRight") selectSample(curSample + 1);
+    if (samplesActive && e.key === "ArrowLeft") selectSample(curSample - 1);
   });
+  document.addEventListener("visibilitychange", () => {
+    const active = panels.find(p => p.classList.contains("active"));
+    if (active) syncVideos(active.id);
+  });
+
+  // Hero Compile Action Clip Toggle (lazy-loaded on click or after paint)
+  const crtCenter = document.getElementById("crt-center");
+  const clipToggle = document.getElementById("clip-toggle");
+  const heroClip = document.getElementById("hero-act-clip");
+  function setHeroClip(on) {
+    if (!crtCenter || !heroClip || reduced) return;
+    if (on) {
+      if (!heroClip.src && heroClip.dataset.src) { heroClip.src = heroClip.dataset.src; heroClip.load(); }
+      heroClip.play().catch(() => {});
+      crtCenter.classList.add("clip-live");
+      clipToggle?.classList.add("on");
+      if (clipToggle) clipToggle.textContent = "LIVE CLIP: ON";
+    } else {
+      heroClip.pause();
+      crtCenter.classList.remove("clip-live");
+      clipToggle?.classList.remove("on");
+      if (clipToggle) clipToggle.textContent = "RUN COMPILE CLIP";
+    }
+  }
+  clipToggle?.addEventListener("click", () => setHeroClip(!crtCenter?.classList.contains("clip-live")));
 
   // CA Copy
   const toast = document.getElementById("toast");
@@ -57,7 +98,7 @@
     });
   });
 
-  // Filmstrip Samples Deck
+  // Filmstrip Samples Deck (5 distinct memes)
   const thumbs = [...document.querySelectorAll(".thumb-btn")];
   const viewerImg = document.getElementById("film-main-img");
   const filmIdx = document.getElementById("film-idx");
@@ -86,6 +127,8 @@
   const lockBadge = document.getElementById("lock-badge");
   const tunerLog = document.getElementById("tuner-log");
   const tunerCanvas = document.getElementById("tuner-canvas");
+  const tunerActor = document.getElementById("tuner-actor");
+  const ocClip = document.getElementById("oc-act-clip");
   let lockedOnce = false;
 
   function drawTuner(time = 0) {
@@ -94,7 +137,7 @@
     if (!ctx) return;
     const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     const w = tunerCanvas.clientWidth || 460;
-    const h = tunerCanvas.clientHeight || 230;
+    const h = tunerCanvas.clientHeight || 190;
     if (tunerCanvas.width !== Math.round(w * dpr)) {
       tunerCanvas.width = Math.round(w * dpr);
       tunerCanvas.height = Math.round(h * dpr);
@@ -103,7 +146,6 @@
     ctx.fillStyle = "#010502";
     ctx.fillRect(0, 0, w, h);
 
-    // Subtle grid
     ctx.strokeStyle = "rgba(91,255,111,0.1)";
     ctx.lineWidth = 1;
     for (let x = 0; x < w; x += 32) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
@@ -116,7 +158,6 @@
 
     const isLocked = Math.abs(kw - 91) <= 2 && Math.abs(mp - 67) <= 2;
 
-    // Target reference wave (dashed amber)
     ctx.strokeStyle = "rgba(255,184,77,0.45)";
     ctx.setLineDash([5, 5]);
     ctx.lineWidth = 1.6;
@@ -129,7 +170,6 @@
     ctx.stroke();
     ctx.setLineDash([]);
 
-    // User tuned wave (phosphor green)
     const freqScale = kw / 91;
     const ampScale = (mp / 67) * 0.31;
     ctx.strokeStyle = isLocked ? "#5bff6f" : "#2fd453";
@@ -149,9 +189,19 @@
       lockBadge.textContent = isLocked ? "LOCKED // 1p6T EPOCH ACTIVE" : "DRIFT // TARGET 91 kW · 67% MaxP";
       lockBadge.classList.toggle("locked", isLocked);
     }
+    if (tunerActor && ocClip && !reduced) {
+      if (isLocked) {
+        if (!ocClip.src && ocClip.dataset.src) { ocClip.src = ocClip.dataset.src; ocClip.load(); }
+        ocClip.play().catch(() => {});
+        tunerActor.classList.add("overclocked");
+      } else {
+        ocClip.pause();
+        tunerActor.classList.remove("overclocked");
+      }
+    }
     if (isLocked && !lockedOnce) {
       lockedOnce = true;
-      if (tunerLog) tunerLog.textContent = "[OK] MINIHARD PHASE LOCKED AT 91 kW · 67% MaxP — PEPE++ TRAINING RUN 1p6T CONVERGING.";
+      if (tunerLog) tunerLog.textContent = "[OK] MINIHARD PHASE LOCKED AT 91 kW · 67% MaxP — PEPE++ OVERCLOCK CLIP ENGAGED.";
       showToast("PHASE LOCKED: 91 kW · 67% MaxP");
     } else if (!isLocked && tunerLog) {
       const dk = 91 - kw, dm = 67 - mp;
@@ -167,9 +217,11 @@
     drawTuner(performance.now());
   });
 
-  // Deferred WebGL GLSL Phosphor Oscilloscope Shader (starts after first paint)
-  function initWebGLScope() {
+  // Deferred WebGL GLSL Phosphor Oscilloscope Shader + lazy bg video start after first paint
+  function initDeferred() {
     if (reduced) return;
+    syncVideos("bay-run");
+
     const canvas = document.getElementById("scope-canvas");
     if (!canvas) return;
     const gl = canvas.getContext("webgl", { alpha: true, antialias: false, powerPreference: "low-power" });
@@ -220,25 +272,21 @@
     resize();
     window.addEventListener("resize", resize, { passive: true });
 
-    let raf = 0;
     function frame(ms) {
       if (!document.hidden) {
-        const bayRun = document.getElementById("bay-run");
-        if (bayRun && bayRun.classList.contains("active")) {
+        if (document.getElementById("bay-run")?.classList.contains("active")) {
           gl.uniform2f(uR, canvas.width, canvas.height);
           gl.uniform1f(uT, ms * 0.001);
           gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
         }
-        const bayOc = document.getElementById("bay-overclock");
-        if (bayOc && bayOc.classList.contains("active")) {
+        if (document.getElementById("bay-overclock")?.classList.contains("active")) {
           drawTuner(ms);
         }
       }
-      raf = requestAnimationFrame(frame);
+      requestAnimationFrame(frame);
     }
-    raf = requestAnimationFrame(frame);
+    requestAnimationFrame(frame);
   }
 
-  // Defer heavy WebGL init until after first paint
-  requestAnimationFrame(() => setTimeout(initWebGLScope, 120));
+  requestAnimationFrame(() => setTimeout(initDeferred, 220));
 })();

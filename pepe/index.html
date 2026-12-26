@@ -11,7 +11,7 @@
 <meta property="og:image" content="assets/banner.webp?v=b45e081b">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo.png?v=0c29a357">
-<link rel="preload" as="image" href="assets/logo.png?v=0c29a357" fetchpriority="high">
+<link rel="preload" as="image" href="assets/char1.webp?v=bced8c16" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@400;700&display=swap" media="print" onload="this.media='all'">
@@ -19,12 +19,14 @@
 <link rel="stylesheet" href="assets/rack.css">
 </head>
 <body data-ca="TBA">
-<div class="rack-bg" aria-hidden="true"></div>
+<div class="rack-bg" aria-hidden="true">
+  <img class="bg-img" src="assets/gpt-bg1.webp?v=237b58ed" alt="" width="1600" height="900" loading="lazy" decoding="async">
+</div>
 <div class="crt-grid" aria-hidden="true"></div>
 <div class="crt-scan" aria-hidden="true"></div>
 
 <div class="rack-shell">
-  <!-- HARDWARE RACK BEZEL + BAY LED SWITCHES -->
+  <!-- HARDWARE RACK BEZEL + LED BAY SWITCHES -->
   <header class="rack-bezel">
     <div class="brand-unit">
       <img class="brand-logo" src="assets/logo.png?v=0c29a357" alt="Pepe++ logo" width="38" height="38">
@@ -51,18 +53,24 @@
   <main class="rack-stage">
     <!-- BAY 01: CRT OSCILLOSCOPE MONITOR -->
     <section id="bay-run" class="bay-panel bay-run active" role="tabpanel">
+      <div class="bay-bg-layer" aria-hidden="true">
+        <img class="bay-bg-img" src="assets/gpt-bg1.webp?v=237b58ed" alt="" width="1600" height="900" loading="lazy" decoding="async">
+        <video class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg1.webp?v=80357e47" data-src="assets/vid-bg1.mp4"></video>
+      </div>
+
       <div class="crt-monitor">
         <canvas id="scope-canvas" aria-hidden="true"></canvas>
         <div class="crt-hud-top">
           <span class="tag">CH1: 1p6T TRACE</span>
-          <span>SYNC: 67% MaxP</span>
+          <button id="clip-toggle" class="clip-toggle" type="button">RUN COMPILE CLIP</button>
         </div>
-        <div class="crt-center">
-          <img class="hero-mascot gchar" src="assets/logo.png?v=0c29a357" alt="Pepe++ ASCII phosphor frog" width="280" height="280" fetchpriority="high">
+        <div id="crt-center" class="crt-center">
+          <img class="hero-mascot gchar" src="assets/char1.webp?v=bced8c16" alt="Pepe++ server-engineer ASCII frog cutout" width="310" height="310" fetchpriority="high">
+          <video id="hero-act-clip" class="act-clip" muted loop playsinline preload="none" poster="assets/char1.webp?v=bced8c16" data-src="assets/act-compile.webm" aria-label="Pepe++ compiling phosphor code"></video>
         </div>
         <div class="crt-hud-bot">
           <span>PWR: 91 kW NOMINAL</span>
-          <span>CHAIN: ETHEREUM</span>
+          <span>SYNC: 67% MaxP</span>
         </div>
       </div>
 
@@ -84,19 +92,28 @@
         <div class="cta-row">
           <a class="btn-primary" href="https://app.uniswap.org/" target="_blank" rel="noopener">BUY $Pepe++ ON UNISWAP</a>
           <a class="btn-secondary" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">DEXSCREENER CHART</a>
-          <button class="btn-secondary btn-amber" data-jump="bay-overclock">TUNE 91 kW SCOPE →</button>
+          <button class="btn-secondary btn-amber" type="button" data-jump="bay-overclock">TUNE 91 kW SCOPE →</button>
         </div>
       </div>
     </section>
 
     <!-- BAY 02: PLAYABLE MINIHARD 91 kW / 67% MaxP TUNER -->
     <section id="bay-overclock" class="bay-panel bay-overclock" role="tabpanel">
+      <div class="bay-bg-layer" aria-hidden="true">
+        <img class="bay-bg-img" src="assets/gpt-bg2.webp?v=01f43499" alt="" width="1600" height="900" loading="lazy" decoding="async">
+        <video class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg2.webp?v=b528b162" data-src="assets/vid-bg2.mp4"></video>
+      </div>
+
       <div class="tuner-screen">
         <div class="crt-hud-top">
           <span class="tag">MINIHARD POWER-CURVE TUNER</span>
           <span>TARGET: 91 kW · 67% MaxP</span>
         </div>
-        <canvas id="tuner-canvas" width="460" height="230" aria-label="Interactive oscilloscope waveform"></canvas>
+        <canvas id="tuner-canvas" width="460" height="190" aria-label="Interactive oscilloscope waveform"></canvas>
+        <div id="tuner-actor" class="tuner-actor">
+          <img class="gchar" src="assets/char2.webp?v=4e117a68" alt="Pepe++ overclocking hardware dial" width="135" height="135" loading="lazy" decoding="async">
+          <video id="oc-act-clip" class="oc-clip" muted loop playsinline preload="none" poster="assets/char2.webp?v=4e117a68" data-src="assets/act-overclock.webm" aria-label="Pepe++ overclocking burst animation"></video>
+        </div>
         <div class="tuner-status">
           <span id="lock-badge" class="lock-badge">DRIFT // TARGET 91 kW · 67% MaxP</span>
           <button id="auto-lock-btn" class="copy-btn" type="button">AUTO-LOCK</button>
@@ -106,7 +123,7 @@
       <div class="tuner-controls">
         <div>
           <h2>OVERCLOCK // 91 kW</h2>
-          <p>Dial the Minihard rack draw and MaxP load until the phosphor green Pepe++ waveform locks onto the amber reference curve.</p>
+          <p>Dial the Minihard rack draw and MaxP load until the phosphor green Pepe++ waveform locks onto the amber reference curve and triggers the live overclock burst.</p>
         </div>
 
         <div class="dial-group">
@@ -124,7 +141,7 @@
       </div>
     </section>
 
-    <!-- BAY 03: EPOCH SAMPLE FILMSTRIP -->
+    <!-- BAY 03: EPOCH SAMPLE FILMSTRIP (5 DISTINCT MEMES) -->
     <section id="bay-samples" class="bay-panel bay-samples" role="tabpanel">
       <div class="samples-head">
         <h2>SAMPLES // EPOCH_DECK</h2>
@@ -135,18 +152,27 @@
       </div>
       <div class="filmstrip-stage">
         <div class="film-viewer">
-          <img id="film-main-img" class="gimg" src="assets/banner.webp?v=b45e081b" alt="Pepe++ Epoch 01" width="960" height="600" loading="lazy" decoding="async">
+          <img id="film-main-img" class="gimg" src="assets/meme1.webp?v=e70e9516" alt="91 kW NOMINAL $Pepe++" width="960" height="960" loading="lazy" decoding="async">
         </div>
         <div class="film-meta">
-          <div id="film-idx" class="film-counter">EPOCH SAMPLE 01 / 02</div>
-          <div id="film-title" class="film-title">1p6T // 91 kW · 67% MaxP</div>
-          <p id="film-cap" class="film-caption">Initial CRT oscilloscope capture from the first Minihard training run. Full epoch sample deck compiling now.</p>
+          <div id="film-idx" class="film-counter">EPOCH SAMPLE 01 / 05</div>
+          <div id="film-title" class="film-title">91 kW NOMINAL</div>
+          <p id="film-cap" class="film-caption">Pepe++ standing in front of the Minihard compute rack wall as 1p6T phosphor waveforms lock nominal.</p>
           <div class="film-thumbs">
-            <button class="thumb-btn active" type="button" data-src="assets/banner.webp?v=b45e081b" data-title="1p6T // 91 kW · 67% MaxP" data-cap="Initial CRT oscilloscope capture from the first Minihard training run.">
-              <img src="assets/banner.webp?v=b45e081b" alt="Sample 1" width="120" height="120" loading="lazy" decoding="async">
+            <button class="thumb-btn active" type="button" data-src="assets/meme1.webp?v=e70e9516" data-title="91 kW NOMINAL" data-cap="Pepe++ standing in front of the Minihard compute rack wall as 1p6T phosphor waveforms lock nominal.">
+              <img class="gimg" src="assets/meme1.webp?v=e70e9516" alt="91 kW NOMINAL" width="160" height="160" loading="lazy" decoding="async">
             </button>
-            <button class="thumb-btn" type="button" data-src="assets/logo.png?v=0c29a357" data-title="ASCII PHOSPHOR CORE" data-cap="Original Pepe++ matrix glyph rendered on deep CRT phosphor.">
-              <img src="assets/logo.png?v=0c29a357" alt="Sample 2" width="120" height="120" loading="lazy" decoding="async">
+            <button class="thumb-btn" type="button" data-src="assets/meme2.webp?v=894759e9" data-title="67% MaxP LOCKED" data-cap="Cranking the amber hardware throttle straight into the 67% MaxP sweet spot.">
+              <img class="gimg" src="assets/meme2.webp?v=894759e9" alt="67% MaxP LOCKED" width="160" height="160" loading="lazy" decoding="async">
+            </button>
+            <button class="thumb-btn" type="button" data-src="assets/meme3.webp?v=9e234054" data-title="EPOCH 1p6T RUNNING" data-cap="3 AM server-room calm. Coffee hot, phosphor green trace steady, epoch 1p6T running.">
+              <img class="gimg" src="assets/meme3.webp?v=9e234054" alt="EPOCH 1p6T RUNNING" width="160" height="160" loading="lazy" decoding="async">
+            </button>
+            <button class="thumb-btn" type="button" data-src="assets/meme4.webp?v=89e726f9" data-title="COMPILED ON ETH" data-cap="Direct fiber patch into Ethereum mainnet — zero bloat, pure phosphor compilation.">
+              <img class="gimg" src="assets/meme4.webp?v=89e726f9" alt="COMPILED ON ETH" width="160" height="160" loading="lazy" decoding="async">
+            </button>
+            <button class="thumb-btn" type="button" data-src="assets/meme5.webp?v=5097f916" data-title="NO LOSS ONLY CONVERGENCE" data-cap="Full phosphor zen above the oscilloscope grid. Gradient descent complete.">
+              <img class="gimg" src="assets/meme5.webp?v=5097f916" alt="NO LOSS ONLY CONVERGENCE" width="160" height="160" loading="lazy" decoding="async">
             </button>
           </div>
         </div>
@@ -167,8 +193,11 @@
 
       <div class="manifest-card">
         <div>
-          <h2>RUN MANIFEST</h2>
-          <div class="spec-list" style="margin-top:12px">
+          <div class="manifest-head">
+            <h2>RUN MANIFEST</h2>
+            <img class="manifest-mascot gchar" src="assets/char3.webp?v=249bf4fa" alt="Pepe++ levitating phosphor frog" width="92" height="92" loading="lazy" decoding="async">
+          </div>
+          <div class="spec-list" style="margin-top:10px">
             <div class="spec-row"><span>Token</span><span>Pepe++ ($Pepe++)</span></div>
             <div class="spec-row"><span>Chain</span><span>Ethereum</span></div>
             <div class="spec-row"><span>DEX</span><span>Uniswap</span></div>
