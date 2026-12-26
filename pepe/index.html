@@ -10,227 +10,258 @@
 <meta property="og:description" content="The first training run on Elon's SpaceX Minihard compute chart. 91 kW · 67% MaxP.">
 <meta property="og:image" content="assets/banner.webp?v=b45e081b">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/logo.png?v=0c29a357">
+<link rel="icon" href="assets/logo-96.webp">
 <link rel="preload" as="image" href="assets/char1.webp?v=bced8c16" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@400;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@400;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/rack.css">
+<link rel="stylesheet" href="assets/scroll.css">
 </head>
 <body data-ca="TBA">
-<div class="rack-bg" aria-hidden="true">
-  <img class="bg-img" src="assets/gpt-bg1.webp?v=237b58ed" alt="" width="1600" height="900" loading="lazy" decoding="async">
-</div>
-<div class="crt-grid" aria-hidden="true"></div>
-<div class="crt-scan" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 
-<div class="rack-shell">
-  <!-- HARDWARE RACK BEZEL + LED BAY SWITCHES -->
-  <header class="rack-bezel">
-    <div class="brand-unit">
-      <img class="brand-logo" src="assets/logo.png?v=0c29a357" alt="Pepe++ logo" width="38" height="38">
-      <div>
-        <div class="brand-title">PEPE++ <span style="opacity:.65">// $Pepe++</span></div>
-        <div class="brand-sub">MINIHARD NODE 1p6T · ETHEREUM</div>
+<!-- STICKY TOP NAV -->
+<header class="topnav" id="topnav">
+  <a class="brand" href="#top" aria-label="Pepe++ home">
+    <img class="brand-logo" src="assets/logo-96.webp" alt="Pepe++ logo" width="44" height="44" decoding="async">
+    <span class="brand-text"><b>PEPE++</b><small>$Pepe++ · 1p6T · ETHEREUM</small></span>
+  </a>
+  <nav class="navlinks" id="navlinks" aria-label="Sections">
+    <a href="#run" data-nav="run">Run</a>
+    <a href="#telemetry" data-nav="telemetry">Telemetry</a>
+    <a href="#clips" data-nav="clips">Clips</a>
+    <a href="#samples" data-nav="samples">Samples</a>
+    <a href="#origin" data-nav="origin">Origin</a>
+    <a href="#contract" data-nav="contract">Contract</a>
+    <a class="nav-buy" href="https://app.uniswap.org/" target="_blank" rel="noopener">Buy on Uniswap</a>
+  </nav>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
+</header>
+
+<main id="top">
+  <!-- 1. HERO -->
+  <section class="hero" id="run">
+    <div class="sec-bg" aria-hidden="true">
+      <img src="assets/vid-bg1.webp?v=80357e47" alt="" width="960" height="540" decoding="async" fetchpriority="low">
+      <video class="bgvid" muted loop playsinline preload="none" poster="assets/vid-bg1.webp?v=80357e47" data-src="assets/vid-bg1.mp4"></video>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span class="dot"></span>FIRST TRAINING RUN // SPACEX MINIHARD</p>
+        <h1 class="hero-title">PEPE<span>++</span></h1>
+        <p class="hero-tick">$Pepe++</p>
+        <p class="lead">The first training run on Elon's SpaceX Minihard compute chart. Compiled in raw phosphor green on Ethereum — 1p6T parameters humming at 91 kW and 67% MaxP.</p>
+        <div class="ca-bar" id="ca-hero">
+          <span class="ca-label">ETH CA</span>
+          <code class="ca-text" data-ca="TBA">TBA</code>
+          <button class="copy-btn" type="button" data-ca="TBA">COPY CA</button>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://app.uniswap.org/" target="_blank" rel="noopener">BUY $Pepe++ ON UNISWAP</a>
+          <a class="btn btn-ghost" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">DEXSCREENER CHART</a>
+          <a class="btn btn-amber" href="#telemetry">SCROLL TO TELEMETRY ↓</a>
+        </div>
+      </div>
+      <div class="hero-scope">
+        <div class="crt">
+          <div class="crt-bar"><span>CH1: 1p6T TRACE</span><span class="amber">91 kW · 67% MaxP</span></div>
+          <div class="crt-screen">
+            <canvas class="wave" data-wave="hero" aria-hidden="true"></canvas>
+            <img class="hero-char" src="assets/char1.webp?v=bced8c16" alt="Pepe++ ASCII frog server engineer holding a cable" width="599" height="947" fetchpriority="high" decoding="async">
+          </div>
+          <div class="crt-bar"><span>PWR: 91 kW NOMINAL</span><span>SYNC: 67% MaxP</span></div>
+        </div>
+        <div class="readouts">
+          <div class="ro"><small>CLUSTER</small><b>1p6T</b></div>
+          <div class="ro"><small>DRAW</small><b>91 kW</b></div>
+          <div class="ro amber"><small>LOAD</small><b>67% MaxP</b></div>
+        </div>
       </div>
     </div>
+    <a class="scroll-cue" href="#telemetry" aria-label="Scroll down"><span></span>SCROLL</a>
+  </section>
 
-    <nav class="bay-switches" role="tablist" aria-label="Console Bays">
-      <button class="bay-btn" role="tab" aria-selected="true" data-bay="bay-run"><span class="led"></span>01:RUN <span class="hk">1</span></button>
-      <button class="bay-btn" role="tab" aria-selected="false" data-bay="bay-overclock"><span class="led"></span>02:OVERCLOCK <span class="hk">2</span></button>
-      <button class="bay-btn" role="tab" aria-selected="false" data-bay="bay-samples"><span class="led"></span>03:SAMPLES <span class="hk">3</span></button>
-      <button class="bay-btn" role="tab" aria-selected="false" data-bay="bay-telemetry"><span class="led"></span>04:TELEMETRY <span class="hk">4</span></button>
+  <!-- BANNER STRIP -->
+  <section class="banner-strip" aria-label="Pepe++ banner">
+    <img src="assets/banner.webp?v=b45e081b" alt="Pepe++ banner: 91 kW nominal, $Pepe++ on a phosphor oscilloscope" width="1500" height="500" loading="lazy" decoding="async">
+  </section>
+
+  <!-- 2. TELEMETRY + LORE -->
+  <section class="telemetry" id="telemetry">
+    <div class="sec-bg dim" aria-hidden="true">
+      <img src="assets/gpt-bg1.webp?v=237b58ed" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    </div>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker"><span class="dot"></span>02 // MINIHARD POWER TELEMETRY</p>
+        <h2>Tune the trace to <span class="g">91 kW</span> · <span class="a">67% MaxP</span></h2>
+        <p class="sub">Drag the two dials until the green phosphor trace locks onto the amber reference curve of the first training run.</p>
+      </div>
+      <div class="tele-grid">
+        <div class="scope-panel reveal">
+          <div class="crt-bar"><span>MINIHARD POWER-CURVE</span><span id="lock-badge" class="lock-badge">DRIFT</span></div>
+          <div class="scope-screen">
+            <canvas class="wave" id="tuner-canvas" data-wave="tuner" aria-label="Oscilloscope waveform"></canvas>
+            <div class="scope-actor">
+              <img class="actor-img" src="assets/char2.webp?v=4e117a68" alt="Pepe++ frog with goggles turning an overclock dial" width="640" height="725" loading="lazy" decoding="async">
+              <video class="actor-clip" id="oc-clip" muted loop playsinline preload="none" data-src="assets/act-overclock.webm" aria-label="Pepe++ overclock burst"></video>
+            </div>
+          </div>
+          <div class="dials">
+            <label class="dial"><span>Power Draw <strong id="kw-val">72 kW</strong></span>
+              <input id="kw-slider" type="range" min="40" max="140" value="72" aria-label="Power draw in kilowatts"></label>
+            <label class="dial"><span>MaxP Load <strong id="mp-val" class="a">50% MaxP</strong></span>
+              <input id="mp-slider" type="range" min="20" max="100" value="50" aria-label="MaxP load percentage"></label>
+            <div class="dial-foot"><span id="tuner-log">[TUNE] Align green trace to amber target.</span><button class="copy-btn" id="auto-lock" type="button">AUTO-LOCK</button></div>
+          </div>
+        </div>
+        <div class="lore reveal">
+          <h3>LORE // RUN LOG 1p6T</h3>
+          <ol class="log">
+            <li><span>01</span><p>On Elon's SpaceX Minihard compute chart, the very first training run carries a codename: <b>1p6T (pepe++)</b>.</p></li>
+            <li><span>02</span><p>Its readout sits at <b class="g">91 kW</b> and <b class="a">67% MaxP</b> — the numbers $Pepe++ is compiled around.</p></li>
+            <li><span>03</span><p>Pepe++ ($Pepe++) brings that first run on-chain, in raw phosphor green, on Ethereum.</p></li>
+          </ol>
+          <a class="origin-link" href="https://x.com/elonmusk/status/2136610716605878511" target="_blank" rel="noopener">VIEW THE ORIGIN POST ON X ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CLIPS BAND -->
+  <section class="clips" id="clips">
+    <div class="sec-bg dim" aria-hidden="true">
+      <img src="assets/vid-bg2.webp?v=b528b162" alt="" width="960" height="540" loading="lazy" decoding="async">
+      <video class="bgvid" muted loop playsinline preload="none" poster="assets/vid-bg2.webp?v=b528b162" data-src="assets/vid-bg2.mp4"></video>
+    </div>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker"><span class="dot"></span>03 // CHARACTER CLIPS</p>
+        <h2>Pepe++ on the <span class="g">cluster floor</span></h2>
+      </div>
+      <div class="clip-grid">
+        <figure class="clip-card reveal">
+          <div class="clip-stage">
+            <img src="assets/char1.webp?v=bced8c16" alt="Pepe++ ASCII frog server engineer" width="599" height="947" loading="lazy" decoding="async">
+            <video class="clip-vid" muted loop playsinline preload="none" data-src="assets/act-compile.webm" aria-label="Pepe++ compiling phosphor code"></video>
+          </div>
+          <figcaption><b>COMPILE</b><span>Pepe++ patches the cable and compiles 1p6T on Ethereum.</span></figcaption>
+        </figure>
+        <figure class="clip-card reveal mid">
+          <div class="clip-stage float">
+            <img src="assets/char3.webp?v=249bf4fa" alt="Pepe++ frog levitating in phosphor green" width="640" height="704" loading="lazy" decoding="async">
+          </div>
+          <figcaption><b>CONVERGENCE</b><span>No loss, only convergence — floating over the scope grid.</span></figcaption>
+        </figure>
+        <figure class="clip-card reveal">
+          <div class="clip-stage">
+            <img src="assets/char2.webp?v=4e117a68" alt="Pepe++ frog with goggles" width="640" height="725" loading="lazy" decoding="async">
+            <video class="clip-vid" muted loop playsinline preload="none" data-src="assets/act-overclock.webm" aria-label="Pepe++ overclocking burst"></video>
+          </div>
+          <figcaption><b>OVERCLOCK</b><span>Goggles on, dial turned, locked at 67% MaxP.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SAMPLES -->
+  <section class="samples" id="samples">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker"><span class="dot"></span>04 // EPOCH SAMPLES</p>
+        <h2>Training-run <span class="g">frames</span></h2>
+      </div>
+      <div class="mosaic">
+        <figure class="tile t1 reveal"><img src="assets/meme1.webp?v=e70e9516" alt="91 kW NOMINAL $Pepe++" width="960" height="960" loading="lazy" decoding="async"><figcaption>01 · 91 kW NOMINAL</figcaption></figure>
+        <figure class="tile t2 reveal"><img src="assets/meme2.webp?v=894759e9" alt="67% MaxP LOCKED $Pepe++" width="960" height="960" loading="lazy" decoding="async"><figcaption>02 · 67% MaxP LOCKED</figcaption></figure>
+        <figure class="tile t3 reveal"><img src="assets/meme3.webp?v=9e234054" alt="EPOCH 1p6T RUNNING $Pepe++" width="960" height="960" loading="lazy" decoding="async"><figcaption>03 · EPOCH 1p6T RUNNING</figcaption></figure>
+        <figure class="tile t4 reveal"><img src="assets/meme4.webp?v=89e726f9" alt="COMPILED ON ETH $Pepe++" width="960" height="960" loading="lazy" decoding="async"><figcaption>04 · COMPILED ON ETH</figcaption></figure>
+        <figure class="tile t5 reveal"><img src="assets/meme5.webp?v=5097f916" alt="NO LOSS ONLY CONVERGENCE $Pepe++" width="960" height="960" loading="lazy" decoding="async"><figcaption>05 · NO LOSS ONLY CONVERGENCE</figcaption></figure>
+        <figure class="tile t6 reveal portrait"><img src="assets/framed/char1.jpg" alt="Pepe++ server engineer portrait" width="1024" height="1024" loading="lazy" decoding="async"><figcaption>CREW · ENGINEER</figcaption></figure>
+        <figure class="tile t7 reveal portrait"><img src="assets/framed/char2.jpg" alt="Pepe++ overclock operator portrait" width="1024" height="1024" loading="lazy" decoding="async"><figcaption>CREW · OPERATOR</figcaption></figure>
+        <figure class="tile t8 reveal portrait"><img src="assets/framed/char3.jpg" alt="Pepe++ levitating portrait" width="1024" height="1024" loading="lazy" decoding="async"><figcaption>CREW · ZEN MODE</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ORIGIN -->
+  <section class="origin" id="origin">
+    <div class="sec-bg dim" aria-hidden="true">
+      <img src="assets/gpt-bg2.webp?v=01f43499" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    </div>
+    <div class="wrap origin-grid">
+      <div class="reveal">
+        <p class="kicker"><span class="dot"></span>05 // ORIGIN SIGNAL</p>
+        <h2>Born from a <span class="g">compute chart</span></h2>
+        <p class="sub">The name Pepe++ comes from the run label <b>1p6T (pepe++)</b> on Elon's SpaceX Minihard compute chart.</p>
+        <a class="btn btn-primary" href="https://x.com/elonmusk/status/2136610716605878511" target="_blank" rel="noopener">OPEN ORIGIN POST ON X ↗</a>
+      </div>
+      <a class="origin-card reveal" href="https://x.com/elonmusk/status/2136610716605878511" target="_blank" rel="noopener">
+        <div class="oc-head"><img src="assets/logo-96.webp" alt="" width="36" height="36" loading="lazy" decoding="async"><span><b>Pepe++</b><small>codename · 1p6T (pepe++)</small></span><span class="oc-x">𝕏</span></div>
+        <dl class="oc-rows">
+          <div><dt>Run</dt><dd>1p6T (pepe++)</dd></div>
+          <div><dt>Chart</dt><dd>SpaceX Minihard</dd></div>
+          <div><dt>Draw</dt><dd class="g">91 kW</dd></div>
+          <div><dt>Load</dt><dd class="a">67% MaxP</dd></div>
+        </dl>
+        <span class="oc-foot">x.com · origin signal ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 6. CONTRACT -->
+  <section class="contract" id="contract">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker"><span class="dot"></span>06 // CONTRACT &amp; LINKS</p>
+        <h2>Run <span class="g">manifest</span></h2>
+      </div>
+      <div class="contract-grid">
+        <div class="manifest reveal">
+          <div class="manifest-top">
+            <img src="assets/logo-160.webp" alt="Pepe++ logo" width="84" height="84" loading="lazy" decoding="async">
+            <div><b>Pepe++ ($Pepe++)</b><small>1p6T · 91 kW · 67% MaxP</small></div>
+          </div>
+          <dl class="spec">
+            <div><dt>Token</dt><dd>Pepe++ ($Pepe++)</dd></div>
+            <div><dt>Chain</dt><dd>Ethereum</dd></div>
+            <div><dt>DEX</dt><dd>Uniswap</dd></div>
+            <div><dt>Cluster</dt><dd>SpaceX Minihard · 1p6T</dd></div>
+            <div><dt>Power</dt><dd>91 kW · 67% MaxP</dd></div>
+            <div><dt>Contract</dt><dd class="ca-text" data-ca="TBA">TBA</dd></div>
+          </dl>
+        </div>
+        <div class="contract-side reveal">
+          <div class="ca-bar big">
+            <span class="ca-label">ETH CA</span>
+            <code class="ca-text" data-ca="TBA">TBA</code>
+            <button class="copy-btn" type="button" data-ca="TBA">COPY CA</button>
+          </div>
+          <div class="link-grid">
+            <a class="btn btn-primary" href="https://app.uniswap.org/" target="_blank" rel="noopener">BUY ON UNISWAP</a>
+            <a class="btn btn-ghost" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">DEXSCREENER CHART</a>
+            <a class="btn btn-ghost" href="https://x.com/elonmusk/status/2136610716605878511" target="_blank" rel="noopener">ORIGIN POST ON X ↗</a>
+          </div>
+          <figure class="ca-card"><img src="assets/x-ca-card.webp" alt="Pepe++ official CA card in CRT phosphor green" width="1280" height="720" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top"><img class="brand-logo" src="assets/logo-96.webp" alt="Pepe++ logo" width="40" height="40" loading="lazy" decoding="async"><span class="brand-text"><b>PEPE++</b><small>$Pepe++ · Ethereum</small></span></a>
+    <p class="foot-ca">CA: <span class="ca-text" data-ca="TBA">TBA</span></p>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#run">Run</a><a href="#telemetry">Telemetry</a><a href="#clips">Clips</a><a href="#samples">Samples</a><a href="#origin">Origin</a><a href="#contract">Contract</a>
     </nav>
-
-    <div class="status-pills">
-      <span class="pulse-dot"></span>
-      <span>91 kW · 67% MaxP</span>
-    </div>
-  </header>
-
-  <!-- MAIN CONSOLE VIEWPORT -->
-  <main class="rack-stage">
-    <!-- BAY 01: CRT OSCILLOSCOPE MONITOR -->
-    <section id="bay-run" class="bay-panel bay-run active" role="tabpanel">
-      <div class="bay-bg-layer" aria-hidden="true">
-        <img class="bay-bg-img" src="assets/gpt-bg1.webp?v=237b58ed" alt="" width="1600" height="900" loading="lazy" decoding="async">
-        <video class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg1.webp?v=80357e47" data-src="assets/vid-bg1.mp4"></video>
-      </div>
-
-      <div class="crt-monitor">
-        <canvas id="scope-canvas" aria-hidden="true"></canvas>
-        <div class="crt-hud-top">
-          <span class="tag">CH1: 1p6T TRACE</span>
-          <button id="clip-toggle" class="clip-toggle" type="button">RUN COMPILE CLIP</button>
-        </div>
-        <div id="crt-center" class="crt-center">
-          <img class="hero-mascot gchar" src="assets/char1.webp?v=bced8c16" alt="Pepe++ server-engineer ASCII frog cutout" width="310" height="310" fetchpriority="high">
-          <video id="hero-act-clip" class="act-clip" muted loop playsinline preload="none" poster="assets/char1.webp?v=bced8c16" data-src="assets/act-compile.webm" aria-label="Pepe++ compiling phosphor code"></video>
-        </div>
-        <div class="crt-hud-bot">
-          <span>PWR: 91 kW NOMINAL</span>
-          <span>SYNC: 67% MaxP</span>
-        </div>
-      </div>
-
-      <div class="run-brief">
-        <div class="kicker"><span>●</span> FIRST TRAINING RUN // SPACEX MINIHARD</div>
-        <h1 class="hero-h1">PEPE<span>++</span></h1>
-        <p class="hero-desc">The first training run on Elon's SpaceX Minihard compute chart. Compiled in raw phosphor green on Ethereum — 1p6T parameters humming at 91 kW and 67% MaxP.</p>
-
-        <div class="metric-strip">
-          <div class="metric-box"><div class="ml">Cluster</div><div class="mv">1p6T</div></div>
-          <div class="metric-box"><div class="ml">Draw</div><div class="mv">91 kW</div></div>
-          <div class="metric-box amber"><div class="ml">Load</div><div class="mv">67% MaxP</div></div>
-        </div>
-
-        <div class="banner-frame">
-          <img src="assets/banner.webp?v=b45e081b" alt="Pepe++ 1p6T 91 kW 67% MaxP oscilloscope banner" width="1200" height="400" loading="lazy" decoding="async">
-        </div>
-
-        <div class="cta-row">
-          <a class="btn-primary" href="https://app.uniswap.org/" target="_blank" rel="noopener">BUY $Pepe++ ON UNISWAP</a>
-          <a class="btn-secondary" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">DEXSCREENER CHART</a>
-          <button class="btn-secondary btn-amber" type="button" data-jump="bay-overclock">TUNE 91 kW SCOPE →</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAY 02: PLAYABLE MINIHARD 91 kW / 67% MaxP TUNER -->
-    <section id="bay-overclock" class="bay-panel bay-overclock" role="tabpanel">
-      <div class="bay-bg-layer" aria-hidden="true">
-        <img class="bay-bg-img" src="assets/gpt-bg2.webp?v=01f43499" alt="" width="1600" height="900" loading="lazy" decoding="async">
-        <video class="mss-bgvid" muted loop playsinline preload="none" poster="assets/vid-bg2.webp?v=b528b162" data-src="assets/vid-bg2.mp4"></video>
-      </div>
-
-      <div class="tuner-screen">
-        <div class="crt-hud-top">
-          <span class="tag">MINIHARD POWER-CURVE TUNER</span>
-          <span>TARGET: 91 kW · 67% MaxP</span>
-        </div>
-        <canvas id="tuner-canvas" width="460" height="190" aria-label="Interactive oscilloscope waveform"></canvas>
-        <div id="tuner-actor" class="tuner-actor">
-          <img class="gchar" src="assets/char2.webp?v=4e117a68" alt="Pepe++ overclocking hardware dial" width="135" height="135" loading="lazy" decoding="async">
-          <video id="oc-act-clip" class="oc-clip" muted loop playsinline preload="none" poster="assets/char2.webp?v=4e117a68" data-src="assets/act-overclock.webm" aria-label="Pepe++ overclocking burst animation"></video>
-        </div>
-        <div class="tuner-status">
-          <span id="lock-badge" class="lock-badge">DRIFT // TARGET 91 kW · 67% MaxP</span>
-          <button id="auto-lock-btn" class="copy-btn" type="button">AUTO-LOCK</button>
-        </div>
-      </div>
-
-      <div class="tuner-controls">
-        <div>
-          <h2>OVERCLOCK // 91 kW</h2>
-          <p>Dial the Minihard rack draw and MaxP load until the phosphor green Pepe++ waveform locks onto the amber reference curve and triggers the live overclock burst.</p>
-        </div>
-
-        <div class="dial-group">
-          <div class="dial-row">
-            <div class="dial-head"><span>Power Draw (kW)</span><strong id="kw-val">72 kW</strong></div>
-            <input id="kw-slider" class="rack-slider" type="range" min="40" max="140" value="72" aria-label="Power draw in kilowatts">
-          </div>
-          <div class="dial-row">
-            <div class="dial-head"><span>MaxP Load (%)</span><strong id="mp-val" class="amber">50% MaxP</strong></div>
-            <input id="mp-slider" class="rack-slider" type="range" min="20" max="100" value="50" aria-label="MaxP load percentage">
-          </div>
-        </div>
-
-        <div id="tuner-log" class="tuner-log">[TUNE] Align green trace to amber target (91 kW · 67% MaxP).</div>
-      </div>
-    </section>
-
-    <!-- BAY 03: EPOCH SAMPLE FILMSTRIP (5 DISTINCT MEMES) -->
-    <section id="bay-samples" class="bay-panel bay-samples" role="tabpanel">
-      <div class="samples-head">
-        <h2>SAMPLES // EPOCH_DECK</h2>
-        <div class="cta-row">
-          <button id="sample-prev" class="copy-btn" type="button">← PREV</button>
-          <button id="sample-next" class="copy-btn" type="button">NEXT →</button>
-        </div>
-      </div>
-      <div class="filmstrip-stage">
-        <div class="film-viewer">
-          <img id="film-main-img" class="gimg" src="assets/meme1.webp?v=e70e9516" alt="91 kW NOMINAL $Pepe++" width="960" height="960" loading="lazy" decoding="async">
-        </div>
-        <div class="film-meta">
-          <div id="film-idx" class="film-counter">EPOCH SAMPLE 01 / 05</div>
-          <div id="film-title" class="film-title">91 kW NOMINAL</div>
-          <p id="film-cap" class="film-caption">Pepe++ standing in front of the Minihard compute rack wall as 1p6T phosphor waveforms lock nominal.</p>
-          <div class="film-thumbs">
-            <button class="thumb-btn active" type="button" data-src="assets/meme1.webp?v=e70e9516" data-title="91 kW NOMINAL" data-cap="Pepe++ standing in front of the Minihard compute rack wall as 1p6T phosphor waveforms lock nominal.">
-              <img class="gimg" src="assets/meme1.webp?v=e70e9516" alt="91 kW NOMINAL" width="160" height="160" loading="lazy" decoding="async">
-            </button>
-            <button class="thumb-btn" type="button" data-src="assets/meme2.webp?v=894759e9" data-title="67% MaxP LOCKED" data-cap="Cranking the amber hardware throttle straight into the 67% MaxP sweet spot.">
-              <img class="gimg" src="assets/meme2.webp?v=894759e9" alt="67% MaxP LOCKED" width="160" height="160" loading="lazy" decoding="async">
-            </button>
-            <button class="thumb-btn" type="button" data-src="assets/meme3.webp?v=9e234054" data-title="EPOCH 1p6T RUNNING" data-cap="3 AM server-room calm. Coffee hot, phosphor green trace steady, epoch 1p6T running.">
-              <img class="gimg" src="assets/meme3.webp?v=9e234054" alt="EPOCH 1p6T RUNNING" width="160" height="160" loading="lazy" decoding="async">
-            </button>
-            <button class="thumb-btn" type="button" data-src="assets/meme4.webp?v=89e726f9" data-title="COMPILED ON ETH" data-cap="Direct fiber patch into Ethereum mainnet — zero bloat, pure phosphor compilation.">
-              <img class="gimg" src="assets/meme4.webp?v=89e726f9" alt="COMPILED ON ETH" width="160" height="160" loading="lazy" decoding="async">
-            </button>
-            <button class="thumb-btn" type="button" data-src="assets/meme5.webp?v=5097f916" data-title="NO LOSS ONLY CONVERGENCE" data-cap="Full phosphor zen above the oscilloscope grid. Gradient descent complete.">
-              <img class="gimg" src="assets/meme5.webp?v=5097f916" alt="NO LOSS ONLY CONVERGENCE" width="160" height="160" loading="lazy" decoding="async">
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAY 04: TELEMETRY & ETH LINK -->
-    <section id="bay-telemetry" class="bay-panel bay-telemetry" role="tabpanel">
-      <div class="chart-box">
-        <div class="chart-bar">
-          <span>DEXSCREENER // ETHEREUM</span>
-          <a href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">OPEN FULL CHART ↗</a>
-        </div>
-        <div id="dex-embed-slot" class="chart-frame-wrap" data-src="https://dexscreener.com/ethereum?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15">
-          <span style="color:var(--muted);font-size:.82rem">Loading Ethereum telemetry...</span>
-        </div>
-      </div>
-
-      <div class="manifest-card">
-        <div>
-          <div class="manifest-head">
-            <h2>RUN MANIFEST</h2>
-            <img class="manifest-mascot gchar" src="assets/char3.webp?v=249bf4fa" alt="Pepe++ levitating phosphor frog" width="92" height="92" loading="lazy" decoding="async">
-          </div>
-          <div class="spec-list" style="margin-top:10px">
-            <div class="spec-row"><span>Token</span><span>Pepe++ ($Pepe++)</span></div>
-            <div class="spec-row"><span>Chain</span><span>Ethereum</span></div>
-            <div class="spec-row"><span>DEX</span><span>Uniswap</span></div>
-            <div class="spec-row"><span>Cluster</span><span>SpaceX Minihard · 1p6T</span></div>
-            <div class="spec-row"><span>Power</span><span>91 kW · 67% MaxP</span></div>
-            <div class="spec-row"><span>Contract</span><span>TBA</span></div>
-          </div>
-        </div>
-
-        <div class="cta-row">
-          <a class="btn-primary" style="width:100%" href="https://app.uniswap.org/" target="_blank" rel="noopener">TRADE ON UNISWAP</a>
-          <a class="btn-secondary" style="width:100%" href="https://x.com/elonmusk/status/2136610716605878511" target="_blank" rel="noopener">ORIGIN SIGNAL ON X ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- PINNED HARDWARE SPEC PLATE (CA + BUY + CHART) -->
-  <footer class="spec-plate">
-    <div class="ca-unit">
-      <span class="ca-label">ETH CA</span>
-      <code class="ca-text" data-ca="TBA">TBA</code>
-      <button class="copy-btn" type="button" data-ca="TBA">COPY CA</button>
-    </div>
-    <div class="patch-jacks">
-      <a class="jack-link primary" href="https://app.uniswap.org/" target="_blank" rel="noopener">UNISWAP</a>
-      <a class="jack-link" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener">DEXSCREENER</a>
-      <a class="jack-link" href="https://x.com/elonmusk/status/2136610716605878511" target="_blank" rel="noopener">ORIGIN X</a>
-    </div>
-  </footer>
-</div>
+  </div>
+</footer>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="assets/rack.js" defer></script>
+<script src="assets/scroll.js" defer></script>
 </body>
 </html>

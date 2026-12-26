@@ -81,13 +81,13 @@
   "videos": [
     {
       "slot": "bg",
-      "selector": "#bay-run",
+      "selector": "#run",
       "src": "assets/vid-bg1.mp4",
       "poster": "assets/vid-bg1.webp"
     },
     {
       "slot": "bg",
-      "selector": "#bay-overclock",
+      "selector": "#clips",
       "src": "assets/vid-bg2.mp4",
       "poster": "assets/vid-bg2.webp"
     }
