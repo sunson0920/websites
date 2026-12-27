@@ -65,5 +65,7 @@
   "project_id": "pmy5kgq3o35xnn",
   "exported_at": "2026-12-27T08:08:33.223Z",
   "make_videos": true,
-  "videos": []
+  "videos": [],
+  "custom_design": true,
+  "archetype": "quantum-observatory-blueprint-scroll"
 }
