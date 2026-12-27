@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="mss-custom" content="1">
+<title>OI — Bhutan Architecture on BNB</title>
+<meta name="description" content="OI. HeYi said that the architecture of Bhutan was also very beautiful. $OI on BNB Chain, PancakeSwap.">
+<meta property="og:title" content="OI ($OI)">
+<meta property="og:description" content="HeYi said that the architecture of Bhutan was also very beautiful.">
+<meta property="og:image" content="assets/banner.webp">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" as="image" href="assets/logo.png" fetchpriority="high">
+<style>
+:root{--red:#7a1f14;--red2:#a8321f;--gold:#f0b90b;--gold2:#ffd86b;--ink:#140806;--cream:#fbeed3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.beams{position:relative;background:
+ repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 14px,#8e2a1a 14px 18px,#b5432a 18px 96px,#6d1a10 96px 104px),
+ linear-gradient(#5a140c,#2a0a06)}
+.beams:before{content:"";position:absolute;inset:0;pointer-events:none;background:
+ repeating-linear-gradient(90deg,transparent 0 30px,rgba(240,185,11,.10) 30px 33px,transparent 33px 60px),
+ radial-gradient(ellipse at 50% 0%,rgba(255,216,107,.22),transparent 60%)}
+.orn{height:26px;background:
+ repeating-linear-gradient(90deg,var(--gold) 0 10px,#1d6fb8 10px 16px,#e8e0c8 16px 22px,var(--red2) 22px 34px,#1d6fb8 34px 38px,var(--gold2) 38px 46px),
+ #000;border-top:2px solid #3a0d07;border-bottom:2px solid #3a0d07;position:relative;z-index:2;
+ background-size:auto;box-shadow:0 0 24px rgba(240,185,11,.35)}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:10px 22px;background:rgba(20,8,6,.92);border-bottom:1px solid rgba(240,185,11,.35)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em;font-size:22px;color:var(--gold2)}
+.brand img{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
+.links{display:flex;gap:22px;font-family:system-ui,sans-serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.links a:hover{color:var(--gold2)}
+.btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;letter-spacing:.06em;padding:12px 22px;border-radius:999px;border:2px solid var(--gold);transition:transform .3s,box-shadow .3s}
+.btn.gold{background:linear-gradient(135deg,#ffe08a,var(--gold) 50%,#c98a00);color:#2a1205;box-shadow:0 6px 0 #7a5200,0 10px 30px rgba(240,185,11,.35)}
+.btn.ghost{color:var(--gold2);background:rgba(0,0,0,.35)}
+.btn:hover{transform:translateY(-3px)}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:60px 20px 70px;perspective:1200px;overflow:hidden}
+.hero .in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:22px}
+.stage{position:relative;width:min(340px,72vw);aspect-ratio:1;transform-style:preserve-3d;animation:floaty 6s ease-in-out infinite}
+.stage:before{content:"";position:absolute;inset:-14%;border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(255,216,107,.55),transparent 30%,transparent 60%,rgba(240,185,11,.45),transparent 85%);animation:spin 14s linear infinite;filter:blur(2px)}
+.stage:after{content:"";position:absolute;inset:-4%;border-radius:18px;border:3px solid var(--gold);transform:translateZ(-40px) rotate(6deg);box-shadow:0 0 40px rgba(240,185,11,.4)}
+.stage img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:14px;border:4px solid #f6d27a;box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 8px rgba(90,20,12,.9);transform:rotateX(6deg)}
+@keyframes floaty{0%,100%{transform:translateY(0) rotateY(-6deg)}50%{transform:translateY(-14px) rotateY(6deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+h1{font-size:clamp(72px,16vw,180px);line-height:.9;letter-spacing:.06em;background:linear-gradient(180deg,#fff3c4,#f0b90b 45%,#9c6a00 70%,#ffe08a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 0 #5a140c) drop-shadow(0 14px 24px rgba(0,0,0,.6))}
+.sub{font-family:system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:13px;color:var(--gold2)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.ca{display:flex;align-items:center;gap:10px;font-family:ui-monospace,Menlo,monospace;font-size:14px;padding:10px 14px;border:1px dashed var(--gold);border-radius:10px;background:rgba(0,0,0,.45);max-width:92vw}
+.ca code{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60vw}
+.ca button{font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#2a1205;border:0;border-radius:6px;padding:6px 10px;cursor:pointer}
+section{position:relative}
+.story{padding:90px 20px;background:radial-gradient(ellipse at 50% 40%,#3a120b,#140806 70%)}
+.story .wrap{max-width:980px;margin:auto;text-align:center;perspective:1000px}
+.quote{font-size:clamp(28px,5vw,60px);line-height:1.2;color:#fff3d6;text-shadow:0 4px 0 #6d1a10,0 0 30px rgba(240,185,11,.25)}
+.quote em{font-style:normal;color:var(--gold2)}
+.frame{margin:46px auto 0;max-width:900px;padding:14px;background:linear-gradient(135deg,#f6d27a,#8a5a00,#f6d27a);border-radius:8px;box-shadow:0 30px 70px rgba(0,0,0,.65);transform:rotateX(8deg);transition:transform .5s}
+.frame:hover{transform:rotateX(0)}
+.frame img{display:block;width:100%;height:auto;border:3px solid #3a0d07}
+.note{margin-top:26px;font-family:system-ui,sans-serif;font-size:14px;opacity:.7}
+.band{padding:70px 0;overflow:hidden;perspective:900px}
+.band h2,.contract h2{text-align:center;font-size:clamp(30px,5vw,54px);color:var(--gold2);letter-spacing:.08em;position:relative;z-index:2;text-shadow:0 4px 0 #4a100a}
+.pillars{position:relative;z-index:2;display:flex;justify-content:center;gap:clamp(10px,3vw,40px);margin-top:40px;transform-style:preserve-3d;padding:0 12px}
+.pillar{flex:1;max-width:220px;height:clamp(180px,30vw,320px);border-radius:6px 6px 2px 2px;position:relative;transform-origin:bottom center;animation:sway 5s ease-in-out infinite;
+ background:linear-gradient(90deg,#4a100a,#a8321f 30%,#c8553a 50%,#8e2a1a 75%,#3a0c07);box-shadow:inset 0 0 0 3px rgba(240,185,11,.5),0 20px 40px rgba(0,0,0,.5)}
+.pillar:nth-child(2){animation-delay:-1.2s}.pillar:nth-child(3){animation-delay:-2.4s}.pillar:nth-child(4){animation-delay:-3.6s}
+.pillar:before{content:"";position:absolute;left:-8%;right:-8%;top:0;height:22%;background:repeating-linear-gradient(90deg,#f0b90b 0 12px,#1d6fb8 12px 18px,#f3ead2 18px 24px,#b5432a 24px 36px);border:2px solid #3a0d07}
+.pillar span{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(40px,8vw,90px);font-weight:700;color:#ffe08a;text-shadow:0 4px 0 #4a100a,0 0 20px rgba(240,185,11,.6)}
+@keyframes sway{0%,100%{transform:rotateY(-14deg) rotateX(2deg)}50%{transform:rotateY(14deg) rotateX(-2deg)}}
+.contract{padding:90px 20px;background:radial-gradient(ellipse at 50% 100%,#4a160d,#140806 70%)}
+.plaque{max-width:720px;margin:36px auto 0;padding:34px 24px;text-align:center;border-radius:14px;border:2px solid var(--gold);background:linear-gradient(160deg,#2a0d08,#4a160d);box-shadow:0 0 0 6px #1a0705,0 0 0 8px rgba(240,185,11,.5),0 30px 60px rgba(0,0,0,.6);display:flex;flex-direction:column;align-items:center;gap:20px}
+.plaque .ca{width:100%;justify-content:center}
+.chain{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+footer{padding:34px 20px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;opacity:.8;background:#0c0403}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .45s ease,transform .45s ease}
+.rv.on{opacity:1;transform:none}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--gold);color:#2a1205;font-family:system-ui,sans-serif;font-weight:700;padding:10px 18px;border-radius:999px;transition:opacity .3s,transform .3s;z-index:50}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:640px){.links a:not(.btn){display:none}.hero{min-height:80vh;padding-top:40px}.pillars .pillar:nth-child(4){display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="OI logo" width="40" height="40"><span>OI</span></a>
+  <div class="links"><a href="#story">Bhutan</a><a href="#contract">Contract</a><a class="btn gold" style="padding:8px 16px" id="navBuy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy</a></div>
+</nav>
+
+<section class="hero beams" id="top">
+  <div class="in">
+    <div class="stage"><img src="assets/logo.png" alt="OI" width="500" height="500" fetchpriority="high"></div>
+    <div class="sub">$OI · BNB Chain · PancakeSwap</div>
+    <h1>OI</h1>
+    <div class="ca"><span>CA:</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
+    <div class="cta">
+      <a class="btn gold buy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy on PancakeSwap</a>
+      <a class="btn ghost chart" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">Chart on DexScreener</a>
+    </div>
+  </div>
+</section>
+<div class="orn"></div>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <blockquote class="quote rv">“<em>HeYi</em> said that the architecture of Bhutan was also very beautiful.”</blockquote>
+    <div class="frame rv"><img src="assets/banner.webp" alt="Under a painted Bhutanese ceiling" width="1500" height="500" loading="lazy"></div>
+    <p class="note rv">Painted beams, gold trim and deep red timber — the ceiling that inspired $OI.</p>
+  </div>
+</section>
+<div class="orn"></div>
+
+<section class="band beams" id="beams">
+  <h2 class="rv">OI · OI · OI</h2>
+  <div class="pillars rv" aria-hidden="true">
+    <div class="pillar"><span>O</span></div>
+    <div class="pillar"><span>I</span></div>
+    <div class="pillar"><span>O</span></div>
+    <div class="pillar"><span>I</span></div>
+  </div>
+</section>
+<div class="orn"></div>
+
+<section class="contract" id="contract">
+  <h2 class="rv">Contract</h2>
+  <div class="plaque rv">
+    <div class="chain">BNB Smart Chain · PancakeSwap</div>
+    <div class="ca"><span>CA:</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
+    <div class="cta">
+      <a class="btn gold buy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy on PancakeSwap</a>
+      <a class="btn ghost chart" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">DexScreener</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="orn" style="margin:-34px -20px 24px"></div>
+  $OI · CA: <code class="ca-text" data-ca="TBA">TBA</code><br>
+  Community meme token. Not affiliated with or endorsed by CZ, He Yi or Binance.
+</footer>
+<div id="toast">CA copied</div>
+
+<script>
+var CA = "TBA";
+(function(){
+  var ok = CA && CA !== "TBA" && /^0x[a-fA-F0-9]{40}$/.test(CA);
+  document.querySelectorAll(".ca-text").forEach(function(e){e.textContent=CA;e.setAttribute("data-ca",CA)});
+  if(ok){
+    document.querySelectorAll(".buy").forEach(function(a){a.href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency="+CA});
+    var nb=document.getElementById("navBuy");nb.href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency="+CA;
+    document.querySelectorAll(".chart").forEach(function(a){a.href="https://dexscreener.com/bsc/"+CA});
+  }
+  var t=document.getElementById("toast"),tm;
+  document.querySelectorAll(".copy").forEach(function(b){b.addEventListener("click",function(){
+    var done=function(){t.classList.add("on");clearTimeout(tm);tm=setTimeout(function(){t.classList.remove("on")},1400)};
+    if(navigator.clipboard){navigator.clipboard.writeText(CA).then(done,done)}else{done()}
+  })});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
