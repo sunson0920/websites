@@ -4,113 +4,221 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="mss-custom" content="1">
-<title>OI — Bhutan Architecture on BNB</title>
-<meta name="description" content="OI. HeYi said that the architecture of Bhutan was also very beautiful. $OI on BNB Chain, PancakeSwap.">
+<title>OI — The Architecture of Bhutan on BNB</title>
+<meta name="description" content="OI. HeYi said: “The architecture of Bhutan is also very beautiful.” $OI on BNB Chain, PancakeSwap.">
 <meta property="og:title" content="OI ($OI)">
-<meta property="og:description" content="HeYi said that the architecture of Bhutan was also very beautiful.">
+<meta property="og:description" content="The architecture of Bhutan is also very beautiful.">
 <meta property="og:image" content="assets/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png">
-<link rel="preload" as="image" href="assets/logo.png" fetchpriority="high">
+<link rel="preload" as="image" href="assets/ceiling-m.webp" media="(max-width: 760px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/ceiling.webp" media="(min-width: 761px)" fetchpriority="high">
 <style>
-:root{--red:#7a1f14;--red2:#a8321f;--gold:#f0b90b;--gold2:#ffd86b;--ink:#140806;--cream:#fbeed3}
+:root{--gold:#f0b90b;--gold2:#ffd978;--gold3:#fff1c2;--red:#8e2416;--ink:#0e0504;--cream:#fbeed3;--line:rgba(240,185,11,.38)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body{background:var(--ink);color:var(--cream);font-family:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.beams{position:relative;background:
- repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 14px,#8e2a1a 14px 18px,#b5432a 18px 96px,#6d1a10 96px 104px),
- linear-gradient(#5a140c,#2a0a06)}
-.beams:before{content:"";position:absolute;inset:0;pointer-events:none;background:
- repeating-linear-gradient(90deg,transparent 0 30px,rgba(240,185,11,.10) 30px 33px,transparent 33px 60px),
- radial-gradient(ellipse at 50% 0%,rgba(255,216,107,.22),transparent 60%)}
-.orn{height:26px;background:
- repeating-linear-gradient(90deg,var(--gold) 0 10px,#1d6fb8 10px 16px,#e8e0c8 16px 22px,var(--red2) 22px 34px,#1d6fb8 34px 38px,var(--gold2) 38px 46px),
- #000;border-top:2px solid #3a0d07;border-bottom:2px solid #3a0d07;position:relative;z-index:2;
- background-size:auto;box-shadow:0 0 24px rgba(240,185,11,.35)}
-nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:10px 22px;background:rgba(20,8,6,.92);border-bottom:1px solid rgba(240,185,11,.35)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em;font-size:22px;color:var(--gold2)}
-.brand img{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
-.links{display:flex;gap:22px;font-family:system-ui,sans-serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
-.links a:hover{color:var(--gold2)}
-.btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;letter-spacing:.06em;padding:12px 22px;border-radius:999px;border:2px solid var(--gold);transition:transform .3s,box-shadow .3s}
-.btn.gold{background:linear-gradient(135deg,#ffe08a,var(--gold) 50%,#c98a00);color:#2a1205;box-shadow:0 6px 0 #7a5200,0 10px 30px rgba(240,185,11,.35)}
-.btn.ghost{color:var(--gold2);background:rgba(0,0,0,.35)}
+img{max-width:100%}
+.sans{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+
+/* ornament divider */
+.orn{height:clamp(54px,7vw,92px);background:url(assets/ornament.webp) center/auto 100% repeat-x,#1a0705;position:relative;z-index:3;box-shadow:0 0 0 1px rgba(240,185,11,.35),0 10px 40px rgba(0,0,0,.6),inset 0 0 30px rgba(0,0,0,.35)}
+
+/* nav */
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:30;width:min(1080px,calc(100% - 24px));display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 12px;border-radius:999px;background:linear-gradient(180deg,rgba(34,12,8,.94),rgba(14,5,4,.94));border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,217,120,.18)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.16em;font-size:22px;color:var(--gold2)}
+.brand img{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;box-shadow:0 0 14px rgba(240,185,11,.45)}
+.links{display:flex;align-items:center;gap:6px;font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.links>a:not(.btn){padding:8px 12px;border-radius:999px;color:#f3dfb4;transition:color .3s,background .3s}
+.links>a:not(.btn):hover{color:var(--gold3);background:rgba(240,185,11,.1)}
+.xbtn{display:inline-flex;align-items:center;gap:8px}
+.xbtn svg{width:15px;height:15px;fill:currentColor}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:system-ui,sans-serif;font-weight:700;letter-spacing:.05em;font-size:15px;padding:13px 24px;border-radius:999px;border:1px solid var(--gold);position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.btn.gold{background:linear-gradient(180deg,#fff0b8 0%,#f6c634 38%,#d99a06 70%,#f3c33a 100%);color:#2a1205;border-color:#ffe49a;box-shadow:0 5px 0 #7a4f00,0 14px 34px rgba(240,185,11,.38),inset 0 1px 0 #fff8dc}
+.btn.ghost{color:var(--gold2);background:linear-gradient(180deg,rgba(60,20,12,.9),rgba(20,6,4,.9));box-shadow:inset 0 0 0 1px rgba(255,217,120,.15),0 8px 24px rgba(0,0,0,.4)}
 .btn:hover{transform:translateY(-3px)}
-.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:60px 20px 70px;perspective:1200px;overflow:hidden}
-.hero .in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:22px}
-.stage{position:relative;width:min(340px,72vw);aspect-ratio:1;transform-style:preserve-3d;animation:floaty 6s ease-in-out infinite}
-.stage:before{content:"";position:absolute;inset:-14%;border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(255,216,107,.55),transparent 30%,transparent 60%,rgba(240,185,11,.45),transparent 85%);animation:spin 14s linear infinite;filter:blur(2px)}
-.stage:after{content:"";position:absolute;inset:-4%;border-radius:18px;border:3px solid var(--gold);transform:translateZ(-40px) rotate(6deg);box-shadow:0 0 40px rgba(240,185,11,.4)}
-.stage img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:14px;border:4px solid #f6d27a;box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 8px rgba(90,20,12,.9);transform:rotateX(6deg)}
-@keyframes floaty{0%,100%{transform:translateY(0) rotateY(-6deg)}50%{transform:translateY(-14px) rotateY(6deg)}}
+.btn.gold:after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,60%{left:-60%}85%,100%{left:130%}}
+.nav .btn{padding:9px 18px;font-size:13px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:120px 20px 80px;overflow:hidden;perspective:1400px;background:#1a0705}
+.hero .bg{position:absolute;inset:-4%;background:url(assets/ceiling.webp) center 30%/cover no-repeat;transform:scale(1.06);animation:drift 22s ease-in-out infinite alternate;will-change:transform}
+@keyframes drift{from{transform:scale(1.06) translate3d(0,0,0)}to{transform:scale(1.14) translate3d(0,-2%,0)}}
+.hero .veil{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(14,5,4,.25) 0%,rgba(14,5,4,.62) 55%,rgba(14,5,4,.92) 100%),linear-gradient(180deg,rgba(14,5,4,.55),rgba(14,5,4,.1) 40%,rgba(14,5,4,.85))}
+.hero .glow{position:absolute;left:50%;top:42%;width:min(900px,120vw);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,200,80,.28),rgba(240,185,11,.08) 40%,transparent 68%);animation:pulse 6s ease-in-out infinite;pointer-events:none}
+@keyframes pulse{0%,100%{opacity:.7;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}
+.dust{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.dust i{position:absolute;bottom:-10px;width:5px;height:5px;border-radius:50%;background:radial-gradient(circle,#fff3c4,#f0b90b 60%,transparent 72%);opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:.9}90%{opacity:.5}100%{transform:translate3d(20px,-110vh,0);opacity:0}}
+.hero .in{position:relative;z-index:2;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:clamp(28px,6vw,84px);width:min(1100px,100%)}
+.stage{position:relative;width:min(380px,78vw);aspect-ratio:1;transform-style:preserve-3d;animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0) rotateY(-8deg) rotateX(3deg)}50%{transform:translateY(-16px) rotateY(8deg) rotateX(-2deg)}}
+.ring{position:absolute;inset:-12%;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 8%,rgba(255,217,120,.75) 14%,transparent 22% 50%,rgba(240,185,11,.6) 58%,transparent 66%);-webkit-mask:radial-gradient(circle,transparent 62%,#000 64%,#000 70%,transparent 72%);mask:radial-gradient(circle,transparent 62%,#000 64%,#000 70%,transparent 72%);animation:spin 16s linear infinite}
+.ring.r2{inset:-20%;opacity:.55;animation-direction:reverse;animation-duration:26s}
 @keyframes spin{to{transform:rotate(360deg)}}
-h1{font-size:clamp(72px,16vw,180px);line-height:.9;letter-spacing:.06em;background:linear-gradient(180deg,#fff3c4,#f0b90b 45%,#9c6a00 70%,#ffe08a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 0 #5a140c) drop-shadow(0 14px 24px rgba(0,0,0,.6))}
-.sub{font-family:system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:13px;color:var(--gold2)}
-.cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
-.ca{display:flex;align-items:center;gap:10px;font-family:ui-monospace,Menlo,monospace;font-size:14px;padding:10px 14px;border:1px dashed var(--gold);border-radius:10px;background:rgba(0,0,0,.45);max-width:92vw}
-.ca code{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60vw}
-.ca button{font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#2a1205;border:0;border-radius:6px;padding:6px 10px;cursor:pointer}
+.stage .back{position:absolute;inset:-3%;border-radius:22px;border:2px solid rgba(240,185,11,.7);transform:translateZ(-50px) rotate(7deg);box-shadow:0 0 50px rgba(240,185,11,.35)}
+.stage img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:18px;border:3px solid #f6d27a;outline:8px solid rgba(58,13,7,.92);box-shadow:0 40px 80px rgba(0,0,0,.7),0 0 60px rgba(240,185,11,.28)}
+.copy{text-align:left}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold2);padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(14,5,4,.55)}
+.eyebrow:before,.eyebrow:after{content:"◆";font-size:8px;color:var(--gold)}
+h1{font-size:clamp(96px,15vw,210px);line-height:.86;letter-spacing:.04em;margin:18px 0 6px;background:linear-gradient(180deg,#fff8dc 0%,#ffe08a 28%,#f0b90b 52%,#9c6a00 74%,#ffe9a3 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 5px 0 #5a140c) drop-shadow(0 16px 30px rgba(0,0,0,.7))}
+.tag{font-size:clamp(18px,2.2vw,26px);font-style:italic;color:#fff1cf;text-shadow:0 2px 12px rgba(0,0,0,.8);margin-bottom:26px}
+.ca{display:inline-flex;align-items:center;gap:12px;font-family:ui-monospace,Menlo,monospace;font-size:14px;padding:8px 8px 8px 18px;border-radius:999px;background:linear-gradient(180deg,rgba(30,9,6,.92),rgba(12,4,3,.92));border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,217,120,.14),0 10px 26px rgba(0,0,0,.45);max-width:100%}
+.ca .lbl{font-family:system-ui,sans-serif;font-weight:700;font-size:11px;letter-spacing:.2em;color:var(--gold)}
+.ca code{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:46vw;color:#fff3d6}
+.ca button{font-family:system-ui,sans-serif;font-weight:700;font-size:13px;background:linear-gradient(180deg,#ffe08a,var(--gold));color:#2a1205;border:0;border-radius:999px;padding:8px 14px;cursor:pointer}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+
 section{position:relative}
-.story{padding:90px 20px;background:radial-gradient(ellipse at 50% 40%,#3a120b,#140806 70%)}
-.story .wrap{max-width:980px;margin:auto;text-align:center;perspective:1000px}
-.quote{font-size:clamp(28px,5vw,60px);line-height:1.2;color:#fff3d6;text-shadow:0 4px 0 #6d1a10,0 0 30px rgba(240,185,11,.25)}
-.quote em{font-style:normal;color:var(--gold2)}
-.frame{margin:46px auto 0;max-width:900px;padding:14px;background:linear-gradient(135deg,#f6d27a,#8a5a00,#f6d27a);border-radius:8px;box-shadow:0 30px 70px rgba(0,0,0,.65);transform:rotateX(8deg);transition:transform .5s}
-.frame:hover{transform:rotateX(0)}
-.frame img{display:block;width:100%;height:auto;border:3px solid #3a0d07}
-.note{margin-top:26px;font-family:system-ui,sans-serif;font-size:14px;opacity:.7}
-.band{padding:70px 0;overflow:hidden;perspective:900px}
-.band h2,.contract h2{text-align:center;font-size:clamp(30px,5vw,54px);color:var(--gold2);letter-spacing:.08em;position:relative;z-index:2;text-shadow:0 4px 0 #4a100a}
-.pillars{position:relative;z-index:2;display:flex;justify-content:center;gap:clamp(10px,3vw,40px);margin-top:40px;transform-style:preserve-3d;padding:0 12px}
-.pillar{flex:1;max-width:220px;height:clamp(180px,30vw,320px);border-radius:6px 6px 2px 2px;position:relative;transform-origin:bottom center;animation:sway 5s ease-in-out infinite;
- background:linear-gradient(90deg,#4a100a,#a8321f 30%,#c8553a 50%,#8e2a1a 75%,#3a0c07);box-shadow:inset 0 0 0 3px rgba(240,185,11,.5),0 20px 40px rgba(0,0,0,.5)}
-.pillar:nth-child(2){animation-delay:-1.2s}.pillar:nth-child(3){animation-delay:-2.4s}.pillar:nth-child(4){animation-delay:-3.6s}
-.pillar:before{content:"";position:absolute;left:-8%;right:-8%;top:0;height:22%;background:repeating-linear-gradient(90deg,#f0b90b 0 12px,#1d6fb8 12px 18px,#f3ead2 18px 24px,#b5432a 24px 36px);border:2px solid #3a0d07}
-.pillar span{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(40px,8vw,90px);font-weight:700;color:#ffe08a;text-shadow:0 4px 0 #4a100a,0 0 20px rgba(240,185,11,.6)}
-@keyframes sway{0%,100%{transform:rotateY(-14deg) rotateX(2deg)}50%{transform:rotateY(14deg) rotateX(-2deg)}}
-.contract{padding:90px 20px;background:radial-gradient(ellipse at 50% 100%,#4a160d,#140806 70%)}
-.plaque{max-width:720px;margin:36px auto 0;padding:34px 24px;text-align:center;border-radius:14px;border:2px solid var(--gold);background:linear-gradient(160deg,#2a0d08,#4a160d);box-shadow:0 0 0 6px #1a0705,0 0 0 8px rgba(240,185,11,.5),0 30px 60px rgba(0,0,0,.6);display:flex;flex-direction:column;align-items:center;gap:20px}
+.kicker{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);text-align:center}
+
+/* story */
+.story{padding:clamp(70px,9vw,120px) 20px;background:radial-gradient(ellipse at 50% 0%,#3a120b 0%,#160705 55%,#0e0504 100%)}
+.story:before{content:"";position:absolute;inset:0;background:url(assets/ornament.webp) center/cover;opacity:.07;pointer-events:none}
+.story .wrap{position:relative;max-width:1120px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+.story .kicker{text-align:left}
+.quote{font-size:clamp(30px,4.4vw,58px);line-height:1.14;color:#fff3d6;margin:16px 0 22px;text-shadow:0 3px 0 #5a140c,0 0 34px rgba(240,185,11,.22)}
+.quote em{font-style:normal;color:#f6c634;text-shadow:0 2px 0 #5a140c,0 0 26px rgba(240,185,11,.35)}
+.attrib{font-family:system-ui,sans-serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#e9c98a}
+.frame{margin-top:30px;padding:10px;background:linear-gradient(135deg,#fff0b8,#9c6a00 35%,#f6d27a 65%,#7a4f00);border-radius:10px;box-shadow:0 30px 70px rgba(0,0,0,.65),0 0 0 1px rgba(255,240,184,.4);transform:perspective(1000px) rotateX(4deg);transition:transform .5s}
+.frame:hover{transform:perspective(1000px) rotateX(0)}
+.frame img{display:block;width:100%;height:auto;border-radius:4px;border:2px solid #3a0d07}
+.note{margin-top:16px;font-family:system-ui,sans-serif;font-size:13px;opacity:.7}
+
+/* embed */
+.post{display:flex;flex-direction:column;align-items:center;gap:14px}
+.tweet-fallback{width:100%;max-width:520px;padding:24px;border-radius:18px;background:linear-gradient(160deg,#1c0a07,#2c100b);border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,217,120,.12);font-family:system-ui,sans-serif;transition:opacity .4s}
+.tweet-fallback .who{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.tweet-fallback .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#ffe08a,#c98a00);color:#2a1205;font-weight:800;font-family:Georgia,serif;font-size:20px}
+.tweet-fallback .nm{font-weight:700;color:#fff3d6}
+.tweet-fallback .hd{font-size:13px;color:#c9a86a}
+.tweet-fallback .tx{font-size:20px;line-height:1.4;color:#fbeed3;font-family:Georgia,serif}
+.tweet-fallback .lk{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:700;font-size:14px;color:var(--gold2)}
+.tweet-fallback .lk svg,.post .xbtn svg{width:14px;height:14px;fill:currentColor}
+.tweet-slot{width:100%;max-width:550px;display:flex;justify-content:center}
+.tweet-slot:empty{display:none}
+.post.loaded .tweet-fallback{display:none}
+
+/* band */
+.band{padding:clamp(70px,8vw,110px) 0;overflow:hidden;perspective:1000px;background:#1a0705}
+.band .bg{position:absolute;inset:0;background:url(assets/ceiling.webp) center/cover;opacity:.28;transform:scale(1.1)}
+.band .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,5,4,.9),rgba(26,7,5,.55),rgba(14,5,4,.92))}
+.band h2{position:relative;z-index:2;text-align:center;font-size:clamp(34px,5.5vw,64px);letter-spacing:.18em;background:linear-gradient(180deg,#fff1c2,#f0b90b 60%,#b8860b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #4a100a)}
+.pillars{position:relative;z-index:2;display:flex;justify-content:center;gap:clamp(10px,3vw,40px);margin-top:44px;transform-style:preserve-3d;padding:0 14px}
+.pillar{flex:1;max-width:220px;height:clamp(190px,28vw,330px);border-radius:8px 8px 3px 3px;position:relative;transform-origin:bottom center;animation:sway 6s ease-in-out infinite;background:linear-gradient(90deg,#3a0c07,#8e2a1a 28%,#c8553a 50%,#8e2a1a 74%,#2e0906);box-shadow:inset 0 0 0 3px rgba(240,185,11,.55),inset 0 0 0 6px rgba(58,13,7,.8),0 26px 50px rgba(0,0,0,.6)}
+.pillar:nth-child(2){animation-delay:-1.5s}.pillar:nth-child(3){animation-delay:-3s}.pillar:nth-child(4){animation-delay:-4.5s}
+.pillar:before{content:"";position:absolute;left:-10%;right:-10%;top:-6px;height:26%;background:url(assets/ornament.webp) center/auto 100% repeat-x;border:2px solid #3a0d07;border-radius:4px;box-shadow:0 6px 14px rgba(0,0,0,.5)}
+.pillar:after{content:"";position:absolute;left:-6%;right:-6%;bottom:-8px;height:8%;background:linear-gradient(180deg,#f6d27a,#8a5a00);border:2px solid #3a0d07;border-radius:3px}
+.pillar span{position:absolute;inset:0;display:grid;place-items:center;padding-top:12%;font-size:clamp(44px,8vw,96px);font-weight:700;background:linear-gradient(180deg,#fff3c4,#f0b90b 60%,#a8740a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #4a100a) drop-shadow(0 0 18px rgba(240,185,11,.45))}
+@keyframes sway{0%,100%{transform:rotateY(-12deg) rotateX(2deg)}50%{transform:rotateY(12deg) rotateX(-2deg)}}
+
+/* contract */
+.contract{padding:clamp(70px,9vw,120px) 20px;background:radial-gradient(ellipse at 50% 110%,#4a160d,#140806 60%,#0e0504)}
+.contract h2{text-align:center;font-size:clamp(34px,5vw,58px);letter-spacing:.1em;margin-top:10px;background:linear-gradient(180deg,#fff1c2,#f0b90b 65%,#b8860b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #4a100a)}
+.plaque{max-width:740px;margin:38px auto 0;padding:40px 26px;text-align:center;border-radius:18px;border:1px solid var(--gold);background:linear-gradient(160deg,#2a0d08,#45140c);box-shadow:0 0 0 7px #140604,0 0 0 8px rgba(240,185,11,.5),0 34px 70px rgba(0,0,0,.65);display:flex;flex-direction:column;align-items:center;gap:22px;position:relative}
+.plaque:before,.plaque:after{content:"❖";position:absolute;color:var(--gold);font-size:18px;top:12px}
+.plaque:before{left:16px}.plaque:after{right:16px}
 .plaque .ca{width:100%;justify-content:center}
-.chain{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
-footer{padding:34px 20px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;opacity:.8;background:#0c0403}
+.chain{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold2)}
+.plaque .cta{justify-content:center;margin-top:0}
+
+footer{padding:40px 20px 46px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:#d8bd8c;background:#0a0302}
+.flogo{width:64px;height:64px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;margin-bottom:14px;box-shadow:0 0 24px rgba(240,185,11,.4)}
+.fsoc{display:flex;justify-content:center;gap:12px;margin:16px 0}
+.fsoc a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);color:var(--gold2);font-weight:700;transition:transform .3s}
+.fsoc a:hover{transform:translateY(-2px)}
+.fsoc svg{width:14px;height:14px;fill:currentColor}
+.disc{margin-top:14px;opacity:.7;font-size:12px}
+
 .rv{opacity:0;transform:translateY(28px);transition:opacity .45s ease,transform .45s ease}
 .rv.on{opacity:1;transform:none}
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--gold);color:#2a1205;font-family:system-ui,sans-serif;font-weight:700;padding:10px 18px;border-radius:999px;transition:opacity .3s,transform .3s;z-index:50}
 #toast.on{opacity:1;transform:translate(-50%,0)}
-@media (max-width:640px){.links a:not(.btn){display:none}.hero{min-height:80vh;padding-top:40px}.pillars .pillar:nth-child(4){display:none}}
+
+@media (max-width:860px){
+  .hero .in{grid-template-columns:1fr;justify-items:center;text-align:center;gap:30px}
+  .copy{text-align:center}
+  .cta{justify-content:center}
+  .story .wrap{grid-template-columns:1fr}
+  .story .kicker{text-align:center}
+  .story .txt{text-align:center}
+}
+@media (max-width:760px){.hero .bg{background-image:url(assets/ceiling-m.webp)}.band .bg{background-image:url(assets/ceiling-m.webp)}}
+@media (max-width:640px){
+  .links>a:not(.btn):not(.xnav){display:none}
+  .hero{padding-top:104px}
+  .stage{width:min(290px,74vw)}
+  .pillars .pillar:nth-child(4){display:none}
+  h1{font-size:clamp(90px,30vw,140px)}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="xi" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol></svg>
+
+<nav class="nav">
   <a class="brand" href="#top"><img src="assets/logo.png" alt="OI logo" width="40" height="40"><span>OI</span></a>
-  <div class="links"><a href="#story">Bhutan</a><a href="#contract">Contract</a><a class="btn gold" style="padding:8px 16px" id="navBuy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy</a></div>
+  <div class="links">
+    <a href="#story">Bhutan</a>
+    <a href="#contract">Contract</a>
+    <a class="xnav xbtn" href="https://x.com/oicoinx" target="_blank" rel="noopener" aria-label="OI on X"><svg><use href="#xi"/></svg></a>
+    <a class="btn gold" id="navBuy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy</a>
+  </div>
 </nav>
 
-<section class="hero beams" id="top">
+<section class="hero" id="top">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="dust" aria-hidden="true">
+    <i style="left:8%;animation-duration:11s"></i><i style="left:18%;animation-duration:14s;animation-delay:-4s"></i><i style="left:29%;animation-duration:9s;animation-delay:-2s"></i><i style="left:41%;animation-duration:13s;animation-delay:-7s"></i><i style="left:52%;animation-duration:10s;animation-delay:-1s"></i><i style="left:63%;animation-duration:15s;animation-delay:-9s"></i><i style="left:74%;animation-duration:12s;animation-delay:-5s"></i><i style="left:86%;animation-duration:10s;animation-delay:-3s"></i><i style="left:94%;animation-duration:16s;animation-delay:-8s"></i>
+  </div>
   <div class="in">
-    <div class="stage"><img src="assets/logo.png" alt="OI" width="500" height="500" fetchpriority="high"></div>
-    <div class="sub">$OI · BNB Chain · PancakeSwap</div>
-    <h1>OI</h1>
-    <div class="ca"><span>CA:</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
-    <div class="cta">
-      <a class="btn gold buy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy on PancakeSwap</a>
-      <a class="btn ghost chart" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">Chart on DexScreener</a>
+    <div class="stage"><div class="ring"></div><div class="ring r2"></div><div class="back"></div><img src="assets/logo.png" alt="OI" width="500" height="500" fetchpriority="high"></div>
+    <div class="copy">
+      <div class="eyebrow">$OI · BNB Chain · PancakeSwap</div>
+      <h1>OI</h1>
+      <p class="tag">“The architecture of Bhutan is also very beautiful.”</p>
+      <div class="ca"><span class="lbl">CA</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
+      <div class="cta">
+        <a class="btn gold buy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy on PancakeSwap</a>
+        <a class="btn ghost chart" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">Chart on DexScreener</a>
+        <a class="btn ghost xbtn" href="https://x.com/oicoinx" target="_blank" rel="noopener"><svg><use href="#xi"/></svg> Follow on X</a>
+      </div>
     </div>
   </div>
 </section>
-<div class="orn"></div>
+<div class="orn" role="presentation"></div>
 
 <section class="story" id="story">
   <div class="wrap">
-    <blockquote class="quote rv">“<em>HeYi</em> said that the architecture of Bhutan was also very beautiful.”</blockquote>
-    <div class="frame rv"><img src="assets/banner.webp" alt="Under a painted Bhutanese ceiling" width="1500" height="500" loading="lazy"></div>
-    <p class="note rv">Painted beams, gold trim and deep red timber — the ceiling that inspired $OI.</p>
+    <div class="txt rv">
+      <div class="kicker">The Bhutan Story</div>
+      <blockquote class="quote">HeYi said: “<em>The architecture of Bhutan is also very beautiful.</em>”</blockquote>
+      <div class="attrib">— Yi He on X</div>
+      <div class="frame"><img src="assets/banner.webp" alt="Under a painted Bhutanese ceiling" width="1500" height="500" loading="lazy"></div>
+      <p class="note">Painted beams, gold trim and deep red timber — the ceiling that inspired $OI.</p>
+    </div>
+    <div class="post rv" id="post">
+      <div class="tweet-slot" id="tweetSlot"><blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-align="center"><a href="https://x.com/heyibinance/status/2137097677817196933">The architecture of Bhutan is also very beautiful. — Yi He (@heyibinance)</a></blockquote></div>
+      <div class="tweet-fallback">
+        <div class="who"><div class="av">Y</div><div><div class="nm">Yi He</div><div class="hd">@heyibinance</div></div></div>
+        <p class="tx">The architecture of Bhutan is also very beautiful.</p>
+        <a class="lk" href="https://x.com/heyibinance/status/2137097677817196933" target="_blank" rel="noopener"><svg><use href="#xi"/></svg> View post on X</a>
+      </div>
+    </div>
   </div>
 </section>
-<div class="orn"></div>
+<div class="orn" role="presentation"></div>
 
-<section class="band beams" id="beams">
+<section class="band" id="beams">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
   <h2 class="rv">OI · OI · OI</h2>
   <div class="pillars rv" aria-hidden="true">
     <div class="pillar"><span>O</span></div>
@@ -119,13 +227,14 @@ footer{padding:34px 20px;text-align:center;font-family:system-ui,sans-serif;font
     <div class="pillar"><span>I</span></div>
   </div>
 </section>
-<div class="orn"></div>
+<div class="orn" role="presentation"></div>
 
 <section class="contract" id="contract">
+  <div class="kicker rv">BNB Smart Chain</div>
   <h2 class="rv">Contract</h2>
   <div class="plaque rv">
-    <div class="chain">BNB Smart Chain · PancakeSwap</div>
-    <div class="ca"><span>CA:</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
+    <div class="chain">$OI · PancakeSwap</div>
+    <div class="ca"><span class="lbl">CA</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
     <div class="cta">
       <a class="btn gold buy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy on PancakeSwap</a>
       <a class="btn ghost chart" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">DexScreener</a>
@@ -134,9 +243,11 @@ footer{padding:34px 20px;text-align:center;font-family:system-ui,sans-serif;font
 </section>
 
 <footer>
-  <div class="orn" style="margin:-34px -20px 24px"></div>
-  $OI · CA: <code class="ca-text" data-ca="TBA">TBA</code><br>
-  Community meme token. Not affiliated with or endorsed by CZ, He Yi or Binance.
+  <div class="orn" style="margin:-40px -20px 30px" role="presentation"></div>
+  <img class="flogo" src="assets/logo.png" alt="OI" width="64" height="64" loading="lazy"><br>
+  $OI · CA: <code class="ca-text" data-ca="TBA">TBA</code>
+  <div class="fsoc"><a class="xbtn" href="https://x.com/oicoinx" target="_blank" rel="noopener"><svg><use href="#xi"/></svg> @oicoinx</a></div>
+  <div class="disc">Community meme token. Not affiliated with or endorsed by CZ, He Yi or Binance.</div>
 </footer>
 <div id="toast">CA copied</div>
 
@@ -147,16 +258,39 @@ var CA = "TBA";
   document.querySelectorAll(".ca-text").forEach(function(e){e.textContent=CA;e.setAttribute("data-ca",CA)});
   if(ok){
     document.querySelectorAll(".buy").forEach(function(a){a.href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency="+CA});
-    var nb=document.getElementById("navBuy");nb.href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency="+CA;
+    document.getElementById("navBuy").href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency="+CA;
     document.querySelectorAll(".chart").forEach(function(a){a.href="https://dexscreener.com/bsc/"+CA});
   }
   var t=document.getElementById("toast"),tm;
   document.querySelectorAll(".copy").forEach(function(b){b.addEventListener("click",function(){
-    var done=function(){t.classList.add("on");clearTimeout(tm);tm=setTimeout(function(){t.classList.remove("on")},1400)};
+    var done=function(){t.textContent = CA==="TBA" ? "CA is TBA" : "CA copied"; t.classList.add("on");clearTimeout(tm);tm=setTimeout(function(){t.classList.remove("on")},1400)};
     if(navigator.clipboard){navigator.clipboard.writeText(CA).then(done,done)}else{done()}
   })});
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}})},{threshold:.15});
   document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+
+  // Lazy official X embed, loaded only when the story section nears the viewport
+  var post=document.getElementById("post"), slot=document.getElementById("tweetSlot"), started=false;
+  function render(){
+    if(!window.twttr || !twttr.widgets) return;
+    twttr.widgets.load(slot);
+    var tries=0, iv=setInterval(function(){
+      tries++;
+      if(slot.querySelector("iframe")){ clearInterval(iv); setTimeout(function(){ post.classList.add("loaded"); }, 400); }
+      else if(tries>40){ clearInterval(iv); }
+    }, 250);
+  }
+  function loadEmbed(){
+    if(started) return; started=true;
+    if(window.twttr && twttr.widgets){render();return}
+    var s=document.createElement("script"); s.src="https://platform.twitter.com/widgets.js"; s.async=true; s.charset="utf-8";
+    s.onload=function(){ if(window.twttr && twttr.ready){twttr.ready(render)} else {render()} };
+    document.body.appendChild(s);
+  }
+  if("IntersectionObserver" in window){
+    var eo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){loadEmbed();eo.disconnect()}})},{rootMargin:"600px 0px"});
+    eo.observe(post);
+  } else { window.addEventListener("load", loadEmbed); }
 })();
 </script>
 </body>

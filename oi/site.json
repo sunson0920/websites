@@ -30,11 +30,16 @@
     }
   ],
   "tagline": "",
-  "about": "HeYi said that the architecture of Bhutan was also very beautiful.\n",
-  "x_url": "",
+  "about": "HeYi said: \"The architecture of Bhutan is also very beautiful.\"\n",
+  "x_url": "https://x.com/oicoinx",
   "tg_url": "",
-  "ref_x_url": "",
-  "socials": [],
+  "ref_x_url": "https://x.com/heyibinance/status/2137097677817196933",
+  "socials": [
+    {
+      "type": "x",
+      "url": "https://x.com/oicoinx"
+    }
+  ],
   "buy_url": "",
   "dexs_url": "",
   "supply": "",
@@ -51,7 +56,10 @@
   "banner": "assets/banner.webp",
   "images": [],
   "characters": [],
-  "backgrounds": [],
+  "backgrounds": [
+    "assets/ceiling.webp",
+    "assets/ornament.webp"
+  ],
   "resolved": {
     "dex_name": "PancakeSwap",
     "dex_logo": "",
