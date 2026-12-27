@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-23T15:21:01.048678Z",
+  "media_source": "x-media-only: @67officialpage",
+  "posts": [
+    {
+      "id": "67-01-official-ca",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "The Official 67 Coin $67\n\nCA: TBA (official contract posts here first)\n\nthe official home of 67. the biggest meme in the world.\n\n#67 #67to67Billion #Ethereum #memecoin",
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/x-hero-collage.mp4"
+        }
+      ],
+      "alt": "67 collage of spotted 67 moments with a giant white 67"
+    },
+    {
+      "id": "67-02-spot",
+      "archetype": "lore-one-liner",
+      "text": "the official home of 67. the biggest meme in the world.\n\nspot one, post one in 67 Community.\n\n$67 #67 #67to67Billion #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/x-avatar.webp"
+        }
+      ],
+      "alt": "Gold 67 profile picture, a circle collage with a big white 67"
+    },
+    {
+      "id": "67-03-beanie",
+      "archetype": "meme-reaction",
+      "text": "it's cold out. the 67 stays visible. 🥶\n\n67varsity beanie.\n\n$67 #67 #Ethereum #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/x-beanie-model.webp"
+        },
+        {
+          "type": "image",
+          "src": "assets/x-beanie.webp"
+        }
+      ],
+      "alt": "67varsity beanie posts"
+    },
+    {
+      "id": "67-04-cooking",
+      "archetype": "teaser",
+      "text": "Cooking 👨‍🍳\n\nSomething is coming... 👨‍🍳👨‍🍳👨‍🍳\n\n$67 #67 #67to67Billion #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/x-cooking.webp"
+        }
+      ],
+      "alt": "Cooking post"
+    },
+    {
+      "id": "67-05-bull",
+      "archetype": "chart-as-story",
+      "text": "When the bull starts, there's one coin you just can't fade.\n\n$67 #67 #Ethereum #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/x-fortnite.webp"
+        }
+      ],
+      "alt": "Trending memes chart"
+    },
+    {
+      "id": "67-06-spotted",
+      "archetype": "community-spotlight",
+      "text": "drop the best 67 you spotted this week.\n\nOrder 67 at Five Guys. A whole SIX SEVEN coffee shop. Stadium math: 70 minus 3 = 67.\n\n$67 #67 #67to67Billion #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/x-fiveguys.webp"
+        },
+        {
+          "type": "image",
+          "src": "assets/x-coffeeshop.webp"
+        },
+        {
+          "type": "image",
+          "src": "assets/x-stadium-bts.webp"
+        }
+      ],
+      "alt": "67 spotted at Five Guys, a coffee shop and a stadium sign"
+    }
+  ]
+}

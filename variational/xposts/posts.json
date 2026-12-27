@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-21T09:35:33.993Z",
+  "site": "https://variationaleth.com",
+  "ca": "0xc50e627ccd37e2ef17a9adcea40be94f9bd28782",
+  "posts": [
+    {
+      "id": "var-official-ca",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "📌 Official CA — Variational\n\nethereum:0xc50e627ccd37e2ef17a9adcea40be94f9bd28782\n\nOne account. Every market. Verify only at https://variationaleth.com\n\n#Variational #Ethereum #DeFi",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post1.png"
+        }
+      ],
+      "alt": "Variational official CA brand card with the blue wave logo above the wordmark and OFFICIAL CA over blue-violet dotted waves."
+    },
+    {
+      "id": "var-every-market",
+      "archetype": "lore",
+      "pinned": false,
+      "text": "One account. Every market.\n\n550+ crypto, stock and commodity markets, zero trading fees, settled on-chain.\n\n#Variational #Ethereum #OnChain",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post2.png"
+        }
+      ],
+      "alt": "Glass tiles of gold, oil, a chart, a crystal and a globe rising from dotted blue-violet waves under the headline One Account. Every Market."
+    },
+    {
+      "id": "var-zero-fees",
+      "archetype": "feature-spotlight",
+      "pinned": false,
+      "text": "Zero trading fees, whatever the size.\n\nOn Variational Omni a $100 position and a $1,000,000 position pay the same fee: 0%.\n\n#Variational #DeFi #Ethereum",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post3.png"
+        }
+      ],
+      "alt": "Dark glass trading panel with candlesticks and the Variational logo, fronted by a glowing 0% badge labeled TRADING FEES."
+    },
+    {
+      "id": "var-peer-to-peer",
+      "archetype": "protocol-explainer",
+      "pinned": false,
+      "text": "Peer-to-peer, settled on-chain.\n\nThe Variational Protocol clears derivatives between two counterparties in isolated escrow contracts. One liquidation never touches anyone else's margin.\n\n#Variational #DeFi #OnChain",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post4.png"
+        }
+      ],
+      "alt": "Two glass cubes linked by blue light beams to a glowing central escrow cube, with the Variational logo above, on violet dotted waves."
+    },
+    {
+      "id": "var-one-protocol",
+      "archetype": "builder-update",
+      "pinned": false,
+      "text": "Same protocol, many apps.\n\nOmni is the first app on the Variational Protocol. Pro, with customizable OTC derivatives for institutions, is next.\n\n#Variational #Ethereum #DeFi",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post5.png"
+        }
+      ],
+      "alt": "Tall glass monolith engraved with the Variational logo, with smaller glass app panels orbiting it over blue-violet dotted waves."
+    },
+    {
+      "id": "var-community",
+      "archetype": "community",
+      "pinned": false,
+      "text": "gm to everyone watching derivatives move on-chain.\n\nThe future of derivatives settles on-chain.\n\n#Variational #Ethereum #DeFi",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/post6.png"
+        }
+      ],
+      "alt": "Dotted blue globe wrapped in orbiting rings of connected light nodes beneath the Variational logo, with a violet horizon glow and the caption Settles on-chain."
+    }
+  ]
+}

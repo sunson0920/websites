@@ -1,0 +1,108 @@
+{
+  "format": "meme-site-studio/site@1",
+  "name": "星星人",
+  "ticker": "星星人",
+  "template": "ai",
+  "char_style": "cutout",
+  "domain": "twinklebnb.fun",
+  "ca": "TBA",
+  "chain": "bsc",
+  "theme_mode": "auto",
+  "theme_preset": "",
+  "theme_primary": "#9945FF",
+  "theme_secondary": "#14F195",
+  "domain_status": "not_connected",
+  "dns_records": [
+    {
+      "type": "A",
+      "name": "@",
+      "value": "76.76.21.21",
+      "host": "twinklebnb.fun"
+    },
+    {
+      "type": "CNAME",
+      "name": "www",
+      "value": "cname.vercel-dns.com",
+      "host": "www.twinklebnb.fun"
+    }
+  ],
+  "tagline": "",
+  "about": "Born in the dark, shining anyway ⭐ I'm 星星人, the little star who turns your wishes into light.",
+  "x_url": "https://x.com/twinklebnbx",
+  "tg_url": "",
+  "ref_x_url": "",
+  "socials": [],
+  "buy_url": "",
+  "dexs_url": "",
+  "supply": "",
+  "tax": "",
+  "lp": "",
+  "dex": "pancakeswap",
+  "dex_auto": true,
+  "dex_name": "PancakeSwap",
+  "native": "",
+  "wallet": "",
+  "vercel_a": "",
+  "vercel_cname": "",
+  "logo": "assets/logo.png",
+  "banner": "assets/banner.webp",
+  "images": [
+    "assets/meme1.webp",
+    "assets/meme2.webp",
+    "assets/meme3.webp",
+    "assets/meme4.webp",
+    "assets/meme5.webp",
+    "assets/meme6.webp",
+    "assets/meme7.webp",
+    "assets/meme8.webp"
+  ],
+  "characters": [
+    "assets/char1.webp",
+    "assets/char2.webp",
+    "assets/char3.webp",
+    "assets/char4.webp"
+  ],
+  "backgrounds": [
+    "assets/gpt-bg1.webp",
+    "assets/gpt-bg2.webp",
+    "assets/gpt-bg3.webp"
+  ],
+  "resolved": {
+    "dex_name": "PancakeSwap",
+    "dex_logo": "assets/dex.png",
+    "buy_url_source": "dex",
+    "buy_url": "https://pancakeswap.finance/",
+    "chart_page": "https://dexscreener.com/bsc",
+    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "chain_name": "BNB Chain"
+  },
+  "site_slug": "token",
+  "project_id": "pmxuikevqyw5yx",
+  "exported_at": "2026-12-19T14:45:12.814Z",
+  "make_videos": true,
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#hero",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#lore",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#gallery",
+      "src": "assets/vid-bg3.mp4",
+      "poster": "assets/vid-bg3.webp"
+    }
+  ],
+  "design_mode": "ai",
+  "base_template": "ut-hyperinu",
+  "theme": "auto",
+  "custom_design": true,
+  "archetype": "starlight-planetarium-observatory"
+}

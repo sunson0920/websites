@@ -1,0 +1,90 @@
+{
+ "generated_at": "2026-12-14T13:03:42.920Z",
+ "posts": [
+  {
+   "id": "ca-1",
+   "archetype": "official-ca",
+   "pinned": true,
+   "text": "The SAFU Club is open. One contract, one dance floor.\n\nbsc:0xa00350226d21b421332401c614f9cd8ad5a67777\n\n$CZJAK #CZJAK #BNBChain #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "xposts/ca-card.webp"
+    }
+   ],
+   "alt": "Gold and black card with the CZJAK wojak logo in a gold ring and the words CZJAK, official, BNB Chain."
+  },
+  {
+   "id": "build-1",
+   "archetype": "builder-update",
+   "text": "New site, new moves. The wojak walks in, pushes the letters and opens the VIP door.\n\nczjak2.vercel.app\n\n#CZJAK #BSC #memecoin",
+   "media": [
+    {
+     "type": "video",
+     "src": "xposts/dance-floor.mp4"
+    }
+   ],
+   "alt": "The CZJAK wojak in a black hoodie dances on a glowing gold LED nightclub floor under a disco ball."
+  },
+  {
+   "id": "meme-1",
+   "archetype": "meme-reaction",
+   "text": "Red candle at the bar? He orders one green, please. 🕯️\n\n#CZJAK #BNB #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "assets/club4.webp"
+    }
+   ],
+   "alt": "The CZJAK wojak at a gold bar holding a glowing green candle-shaped drink, caption One green candle pls."
+  },
+  {
+   "id": "gm-1",
+   "archetype": "gm",
+   "text": "gm from the decks. DJ CZJAK is dropping the dip remix at 120 BPM. 🎧\n\n#CZJAK #BNBChain #BSC",
+   "media": [
+    {
+     "type": "image",
+     "src": "assets/club1.webp"
+    }
+   ],
+   "alt": "The CZJAK wojak as a DJ with headphones at a gold turntable booth, caption Drop the dip."
+  },
+  {
+   "id": "lore-1",
+   "archetype": "lore one-liner",
+   "text": "He saw the dip and fixed his glasses. Then he drove straight to the club.\n\n$CZJAK\nbsc:0xa00350226d21b421332401c614f9cd8ad5a67777\n\n#CZJAK #BNBChain #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "xposts/lore-arrival.webp"
+    }
+   ],
+   "alt": "The CZJAK wojak waves from a gold sports car parked on a glowing gold nightclub dance floor."
+  },
+  {
+   "id": "comm-1",
+   "archetype": "community spotlight",
+   "text": "Tonight's guest list: hodlers only. Drop your best CZJAK dance move below. 🕺\n\n#CZJAK #BSC #memecoin #BNB",
+   "media": [
+    {
+     "type": "image",
+     "src": "assets/club2.webp"
+    },
+    {
+     "type": "image",
+     "src": "assets/club3.webp"
+    },
+    {
+     "type": "image",
+     "src": "assets/club5.webp"
+    },
+    {
+     "type": "image",
+     "src": "assets/club6.webp"
+    }
+   ],
+   "alt": "Four CZJAK club memes: the SAFU dance, a bouncer at the velvet rope, breakdancing, and a golden VIP ticket."
+  }
+ ]
+}

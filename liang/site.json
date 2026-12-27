@@ -1,0 +1,81 @@
+{
+  "format": "meme-site-studio/site@1",
+  "name": "Justice for Liang Jie Cai",
+  "ticker": "梁杰才",
+  "template": "c24-bnbpup",
+  "char_style": "cutout",
+  "domain": "liangcoin.lol",
+  "ca": "0xd5a07faddbad6be2d3e5aa26688368ce56e7c8ee",
+  "chain": "bsc",
+  "theme_mode": "preset",
+  "theme_preset": "sunset-orange",
+  "theme_primary": "#f97316",
+  "theme_secondary": "#fbbf24",
+  "domain_status": "live",
+  "dns_records": [
+    {
+      "type": "A",
+      "name": "@",
+      "value": "76.76.21.21",
+      "host": "liangcoin.lol"
+    },
+    {
+      "type": "CNAME",
+      "name": "www",
+      "value": "cname.vercel-dns.com",
+      "host": "www.liangcoin.lol"
+    }
+  ],
+  "tagline": "",
+  "about": "Justice for Liang Jie Cai\n",
+  "x_url": "https://x.com/liangcoinx",
+  "tg_url": "",
+  "ref_x_url": "",
+  "socials": [],
+  "buy_url": "",
+  "dexs_url": "",
+  "supply": "",
+  "tax": "",
+  "lp": "",
+  "dex": "pancakeswap",
+  "dex_auto": true,
+  "dex_name": "PancakeSwap",
+  "native": "",
+  "wallet": "",
+  "vercel_a": "",
+  "vercel_cname": "",
+  "logo": "assets/logo.png",
+  "banner": "assets/banner.webp",
+  "images": [
+    "assets/meme_m1.webp",
+    "assets/meme_m2.webp",
+    "assets/meme_m3.webp",
+    "assets/meme_m4.webp",
+    "assets/meme_m5.webp",
+    "assets/meme_m6.webp"
+  ],
+  "characters": [
+    "assets/char_hero.webp",
+    "assets/char_sig.webp",
+    "assets/char_fin.webp"
+  ],
+  "backgrounds": [
+    "assets/gpt-bg1.webp",
+    "assets/gpt-bg2.webp",
+    "assets/gpt-bg3.webp"
+  ],
+  "resolved": {
+    "dex_name": "PancakeSwap",
+    "dex_logo": "assets/dex.png",
+    "buy_url_source": "dex",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xd5a07faddbad6be2d3e5aa26688368ce56e7c8ee",
+    "chart_page": "https://dexscreener.com/bsc/0xd5a07faddbad6be2d3e5aa26688368ce56e7c8ee",
+    "chart_embed": "https://dexscreener.com/bsc/0xd5a07faddbad6be2d3e5aa26688368ce56e7c8ee?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "chain_name": "BNB Chain"
+  },
+  "site_slug": "liang",
+  "project_id": "pmxfhvzsdqpklt",
+  "exported_at": "2026-12-09T02:35:04.671Z",
+  "make_videos": false,
+  "videos": []
+}

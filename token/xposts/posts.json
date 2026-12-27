@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-19T14:50:02Z",
+  "posts": [
+    {
+      "id": "ca-1",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "Born in the dark, shining anyway ⭐\n\n$星星人 official contract address:\nCA: TBA (updating the moment the starlight observatory goes live on BNB Chain)\n\nAlways verify here first.\n\n#星星人 #BNB #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/ca-card.webp"
+        }
+      ],
+      "alt": "TWINKLE TWINKLE ($星星人) official signal brand card featuring the golden-hooded star-child holding a glowing wishing star"
+    },
+    {
+      "id": "lore-2",
+      "archetype": "lore-one-liner",
+      "text": "Most people wait for the sky to clear. 星星人 lights it up from the dark ⭐\n\nOne small hooded star catching drifting wishes across BNB Chain.\n\n#星星人 #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/banner.webp"
+        }
+      ],
+      "alt": "星星人 flying across a starry midnight sky with golden shooting stars and a smiling crescent moon"
+    },
+    {
+      "id": "gm-3",
+      "archetype": "gm",
+      "text": "gm stargazers ⭐\n\nStarlight tea is warm, telescope is pointed up, and $星星人 is wide awake on the midnight clouds.\n\n#星星人 #BNB #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme3.webp"
+        }
+      ],
+      "alt": "星星人 sitting on twilight clouds sipping a warm mug of golden starlight tea captioned GM STARGAZERS"
+    },
+    {
+      "id": "meme-4",
+      "archetype": "meme-reaction",
+      "text": "Zero panic when your hammock is hung between two golden clouds ⭐\n\nComfy hold mode with $星星人.\n\n#星星人 #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme4.webp"
+        }
+      ],
+      "alt": "星星人 relaxing in a golden star hammock reading a glowing constellation map captioned COMFY HOLD"
+    },
+    {
+      "id": "chart-5",
+      "archetype": "chart-as-story",
+      "text": "Dark forest outside, bright golden star lantern in hand ⭐\n\nEvery quiet candle just makes $星星人 shine louder.\n\n#星星人 #BNB #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme1.webp"
+        }
+      ],
+      "alt": "星星人 carrying a glowing golden star lantern through a dark crystal forest captioned SHINING IN THE DARK"
+    },
+    {
+      "id": "spotlight-6",
+      "archetype": "community-spotlight",
+      "text": "One little star is a spark. A whole planetarium of wish-makers is a constellation ⭐\n\nShoutout to every stargazer keeping the $星星人 observatory bright.\n\n#星星人 #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/meme8.webp"
+        }
+      ],
+      "alt": "星星人 conducting a choir of smiling golden stars inside a planetarium dome captioned BORN TO TWINKLE"
+    }
+  ]
+}

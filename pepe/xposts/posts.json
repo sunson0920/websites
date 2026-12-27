@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-26T00:54:24.229Z",
+  "posts": [
+    {
+      "id": "pepe-01-official-ca",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "First training run on the Minihard compute chart. 🐸\n\n91 kW · 67% MaxP · 1p6T on Ethereum.\n\nCA: TBA (contract address pending — watch this pinned slot for the verified $Pepe++ launch CA)\n\n#PepePlus #ETH #Ethereum #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/x-ca-card.jpg"
+        }
+      ],
+      "alt": "Pepe++ official CA announcement brand card in CRT phosphor green reading OFFICIAL CA $Pepe++ // 1p6T"
+    },
+    {
+      "id": "pepe-02-lore",
+      "archetype": "lore-one-liner",
+      "text": "Dark racks humming in phosphor green while 1p6T parameters wake up inside SpaceX Minihard. 🐸\n\n$Pepe++ was never drawn on canvas — it compiled on an oscilloscope.\n\n#PepePlus #ETH #memecoin",
+      "media": [
+        {
+          "type": "video",
+          "src": "xposts/vid-bg1.mp4"
+        }
+      ],
+      "alt": "Ambient dark compute-cluster server hall pulsing with emerald green and amber telemetry LEDs"
+    },
+    {
+      "id": "pepe-03-chart-story",
+      "archetype": "chart-as-story",
+      "text": "Needle creeping past 90 kW until the green trace locks dead-center at 67% MaxP. 🐸\n\nSteady hands on the analog dial. $Pepe++ holds the frequency.\n\n#PepePlus #Ethereum #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/meme2.jpg"
+        }
+      ],
+      "alt": "ASCII phosphor Pepe++ frog wearing amber lab goggles cranking a glowing overclock dial labeled 67% MaxP LOCKED"
+    },
+    {
+      "id": "pepe-04-gm",
+      "archetype": "gm",
+      "text": "gm from the 3 AM server aisle. 🐸\n\nCoffee hot, CRT warm, epoch 1p6T still running clean on Ethereum.\n\n#PepePlus #ETH #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/meme3.jpg"
+        }
+      ],
+      "alt": "Pepe++ frog calmly sipping coffee at 3 AM in front of a glowing green CRT oscilloscope labeled EPOCH 1p6T RUNNING"
+    },
+    {
+      "id": "pepe-05-builder-update",
+      "archetype": "builder-update",
+      "text": "Minihard Oscilloscope Rack v1 is live — tune the 91 kW · 67% MaxP wave yourself. 🐸\n\nWebGL phosphor trace, live epoch deck, zero bloat on $Pepe++.\n\n#PepePlus #Ethereum #memecoin",
+      "media": [
+        {
+          "type": "video",
+          "src": "xposts/act-compile.mp4"
+        }
+      ],
+      "alt": "Animated glowing green ASCII Pepe++ frog compiling phosphor code sparks on a dark CRT background"
+    },
+    {
+      "id": "pepe-06-meme-reaction",
+      "archetype": "meme-reaction",
+      "text": "Zero noise, flat loss curve, pure emerald sine waves. 🐸\n\nWhen $Pepe++ reaches convergence you just let the cluster hum.\n\n#PepePlus #ETH #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/meme5.jpg"
+        }
+      ],
+      "alt": "Pepe++ frog levitating calmly above a glowing green oscilloscope grid labeled NO LOSS ONLY CONVERGENCE"
+    }
+  ]
+}

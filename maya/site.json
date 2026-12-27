@@ -1,0 +1,80 @@
+{
+  "format": "meme-site-studio/site@1",
+  "name": "Maya The Samoyed ",
+  "ticker": "MAYA",
+  "template": "c76-ember-vault",
+  "domain": "mayasite.lol",
+  "ca": "H2PjSbA2365uxBUJ3EBePSm67AYPuRMgcyswBnrVpump",
+  "chain": "solana",
+  "theme_mode": "preset",
+  "theme_preset": "solana",
+  "theme_primary": "#9945ff",
+  "theme_secondary": "#14f195",
+  "domain_status": "live",
+  "dns_records": [
+    {
+      "type": "A",
+      "name": "@",
+      "value": "76.76.21.21",
+      "host": "mayasite.lol"
+    },
+    {
+      "type": "CNAME",
+      "name": "www",
+      "value": "cname.vercel-dns.com",
+      "host": "www.mayasite.lol"
+    }
+  ],
+  "tagline": "",
+  "about": "Maya The Samoyed - $MAYA Born in Germany. Raised by Lingli Ye. Destined to farm memes across every timeline.",
+  "x_url": "https://x.com/mayasol_x",
+  "tg_url": "",
+  "ref_x_url": "",
+  "socials": [],
+  "buy_url": "",
+  "dexs_url": "",
+  "supply": "",
+  "tax": "",
+  "lp": "",
+  "dex": "pumpfun",
+  "dex_auto": false,
+  "dex_name": "Pump.fun",
+  "native": "",
+  "wallet": "",
+  "vercel_a": "",
+  "vercel_cname": "",
+  "logo": "assets/logo.png",
+  "banner": "assets/banner.webp",
+  "images": [
+    "assets/memes/meme1.webp",
+    "assets/memes/meme2.webp",
+    "assets/memes/meme3.webp",
+    "assets/memes/meme4.webp",
+    "assets/memes/meme5.webp",
+    "assets/memes/meme6.webp"
+  ],
+  "characters": [
+    "assets/memes/char1.webp",
+    "assets/memes/char2.webp",
+    "assets/memes/char3.webp"
+  ],
+  "backgrounds": [
+    "assets/tpl/bg1.webp",
+    "assets/tpl/bg2.webp",
+    "assets/tpl/bg3.webp"
+  ],
+  "resolved": {
+    "dex_name": "Pump.fun",
+    "dex_logo": "assets/dex.png",
+    "buy_url_source": "dex",
+    "buy_url": "https://pump.fun/coin/H2PjSbA2365uxBUJ3EBePSm67AYPuRMgcyswBnrVpump",
+    "chart_page": "https://dexscreener.com/solana/H2PjSbA2365uxBUJ3EBePSm67AYPuRMgcyswBnrVpump",
+    "chart_embed": "https://dexscreener.com/solana/H2PjSbA2365uxBUJ3EBePSm67AYPuRMgcyswBnrVpump?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "chain_name": "Solana"
+  },
+  "site_slug": "maya",
+  "project_id": "pmwzc876qlbnpz",
+  "exported_at": "2026-11-27T21:04:45.460Z",
+  "make_videos": false,
+  "videos": []
+}

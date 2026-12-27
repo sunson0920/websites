@@ -1,0 +1,96 @@
+{
+  "format": "meme-site-studio/site@1",
+  "name": "Pepe++",
+  "ticker": "Pepe++",
+  "template": "ai",
+  "design_mode": "ai",
+  "base_template": "ut-hyperinu",
+  "char_style": "framed",
+  "domain": "pepeplus.lol",
+  "ca": "TBA",
+  "chain": "ethereum",
+  "theme_mode": "auto",
+  "theme_preset": "",
+  "theme_primary": "#9945FF",
+  "theme_secondary": "#14F195",
+  "theme": "auto",
+  "domain_status": "not_connected",
+  "dns_records": [
+    {
+      "type": "A",
+      "name": "@",
+      "value": "76.76.21.21",
+      "host": "pepeplus.lol"
+    },
+    {
+      "type": "CNAME",
+      "name": "www",
+      "value": "cname.vercel-dns.com",
+      "host": "www.pepeplus.lol"
+    }
+  ],
+  "tagline": "",
+  "about": "the first training run on Elon's SpaceX Minihard compute chart. 91 kW · 67% MaxP.\n",
+  "x_url": "",
+  "tg_url": "",
+  "ref_x_url": "https://x.com/elonmusk/status/2136610716605878511",
+  "socials": [],
+  "buy_url": "",
+  "dexs_url": "",
+  "supply": "",
+  "tax": "",
+  "lp": "",
+  "dex": "uniswap",
+  "dex_auto": true,
+  "dex_name": "Uniswap",
+  "native": "",
+  "wallet": "",
+  "vercel_a": "",
+  "vercel_cname": "",
+  "logo": "assets/logo.png",
+  "banner": "assets/banner.webp",
+  "images": [
+    "assets/meme1.webp",
+    "assets/meme2.webp",
+    "assets/meme3.webp",
+    "assets/meme4.webp",
+    "assets/meme5.webp"
+  ],
+  "characters": [
+    "assets/char1.webp",
+    "assets/char2.webp",
+    "assets/char3.webp"
+  ],
+  "backgrounds": [
+    "assets/gpt-bg1.webp",
+    "assets/gpt-bg2.webp"
+  ],
+  "resolved": {
+    "dex_name": "Uniswap",
+    "dex_logo": "assets/dex.png",
+    "buy_url_source": "dex",
+    "buy_url": "https://app.uniswap.org/",
+    "chart_page": "https://dexscreener.com/ethereum",
+    "chart_embed": "https://dexscreener.com/ethereum?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "chain_name": "Ethereum"
+  },
+  "site_slug": "pepe",
+  "project_id": "pmy3p3qlrlxsw8",
+  "exported_at": "2026-12-26T00:42:53.075Z",
+  "make_videos": true,
+  "videos": [
+    {
+      "slot": "bg",
+      "selector": "#run",
+      "src": "assets/vid-bg1.mp4",
+      "poster": "assets/vid-bg1.webp"
+    },
+    {
+      "slot": "bg",
+      "selector": "#clips",
+      "src": "assets/vid-bg2.mp4",
+      "poster": "assets/vid-bg2.webp"
+    }
+  ],
+  "custom_design": true
+}

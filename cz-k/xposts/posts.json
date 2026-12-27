@@ -1,0 +1,78 @@
+{
+ "generated_at": "2026-12-15T12:19:21.327Z",
+ "posts": [
+  {
+   "id": "ca-1",
+   "archetype": "official-ca",
+   "pinned": true,
+   "text": "人生像K线. The official chart starts here.\n\nbsc:0x93e9a19410e04ecda8ddbc7f807b3860a0887777\n\n#人生K线 #BNB #BSC #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "xposts/ca-card.webp"
+    }
+   ],
+   "alt": "Navy and gold card with the 人生K线 logo, the words CZ的人生K线, Official Contract, BNB Chain Live, and red and green candles."
+  },
+  {
+   "id": "build-1",
+   "archetype": "builder-update",
+   "text": "New broadcast is live. Mr. K walks on set, pushes the letters into place and refuses to let go of his candle.\n\nczlinechart.lol\n\n#人生K线 #BSC #memecoin",
+   "media": [
+    {
+     "type": "video",
+     "src": "xposts/hold-desk.mp4"
+    }
+   ],
+   "alt": "Mr. K, a green candlestick cartoon in a black suit and gold glasses, hugs a glowing green candle in a navy and gold TV news studio."
+  },
+  {
+   "id": "meme-1",
+   "archetype": "meme-reaction",
+   "text": "Red candles everywhere. Mr. K pours another cup of tea. 🕯️\n\n#人生K线 #BNB #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "assets/meme4.webp"
+    }
+   ],
+   "alt": "Mr. K calmly sipping tea on top of a red candle while red candles crash around him, caption Red day. Calm day."
+  },
+  {
+   "id": "gm-1",
+   "archetype": "gm",
+   "text": "gm. Today's forecast: one more candle on the chart of life.\n\n#人生K线 #BNBChain #BSC",
+   "media": [
+    {
+     "type": "image",
+     "src": "assets/meme2.webp"
+    }
+   ],
+   "alt": "Mr. K riding a rising green candle toward a golden sunrise, caption Life is a K-line."
+  },
+  {
+   "id": "lore-1",
+   "archetype": "lore one-liner",
+   "text": "Every dip on his chart was a lesson. He kept every single one.\n\n$CZ的人生K线\n\n#人生K线 #BNB #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "assets/meme7.webp"
+    }
+   ],
+   "alt": "Mr. K pointing at a wall chart of his life drawn as red and green candles under a sunrise, caption Every dip was a lesson."
+  },
+  {
+   "id": "chart-1",
+   "archetype": "chart-as-story",
+   "text": "\"If you can't hold, you won't be rich.\" Mr. K took it literally. 🕯️\n\n#人生K线 #BSC #memecoin",
+   "media": [
+    {
+     "type": "image",
+     "src": "assets/meme1.webp"
+    }
+   ],
+   "alt": "Mr. K hugging a giant green candle through a storm of red candles and lightning, caption Can't hold? Can't rich."
+  }
+ ]
+}

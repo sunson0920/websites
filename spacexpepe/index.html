@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpaceX Pepe ($SEPE) | Next Stop, Mars</title>
+  <meta name="description" content="SpaceX Pepe ($SEPE) is the frog in the white suit. Purple goggles on, headphones in, trajectory set for Mars. 0% tax. LP burned. Supply 1,000,000,000.">
+  <link rel="canonical" href="https://spacexpepe.fun/">
+  <meta name="theme-color" content="#05060f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SpaceX Pepe">
+  <meta property="og:url" content="https://spacexpepe.fun/">
+  <meta property="og:title" content="SpaceX Pepe ($SEPE)">
+  <meta property="og:description" content="One small hop for a frog. One giant leap for the timeline.">
+  <meta property="og:image" content="https://spacexpepe.fun/assets/banner.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="2400">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="SpaceX Pepe in a white suit beside the SpaceX wordmark and a Starship night launch">
+  <meta property="og:image" content="https://spacexpepe.fun/assets/logo.png">
+  <meta property="og:image:alt" content="SpaceX Pepe mascot logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SpaceX Pepe ($SEPE)">
+  <meta name="twitter:description" content="White suit. Purple visor. Headphones on. Next stop: Mars.">
+  <meta name="twitter:image" content="https://spacexpepe.fun/assets/banner.jpg">
+  <meta name="twitter:image:alt" content="SpaceX Pepe in a white suit beside the SpaceX wordmark and a Starship night launch">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" href="assets/banner.webp" imagesrcset="assets/banner-1200.webp 1200w, assets/banner.webp 2400w" imagesizes="(min-width: 1220px) 1180px, calc(100vw - 32px)">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="glow glow-c" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!--
+    EDIT
+    Contract:  the text inside #contract-address  (only copy of the address)
+    Buy:       href on every a.buy-link
+    Chart:     href on a.chart-link
+    X:         href on a.social-x
+    Telegram:  href on a.social-tg
+    href="#" is a placeholder.
+  -->
+
+  <div class="page">
+    <header class="nav" id="top">
+      <div class="nav-inner">
+        <a class="brand" href="#top">
+          <img src="assets/logo.png" alt="" width="40" height="40">
+          <span class="brand-name">SpaceX Pepe</span>
+        </a>
+        <nav class="nav-links" id="site-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#tokenomics">Tokenomics</a>
+          <a href="#how">How to Buy</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#community">Community</a>
+        </nav>
+        <a class="btn btn-buy buy-link" href="#" data-external>Buy<span class="buy-ticker"> $SEPE</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Menu</span>
+          <span class="burger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="sky-traffic" aria-hidden="true">
+          <span class="booster b1"></span>
+          <span class="booster b2"></span>
+          <span class="booster b3"></span>
+        </div>
+        <figure class="banner">
+          <picture>
+            <source
+              type="image/webp"
+              srcset="assets/banner-1200.webp 1200w, assets/banner.webp 2400w"
+              sizes="(min-width: 1220px) 1180px, calc(100vw - 32px)">
+            <img
+              src="assets/banner.jpg"
+              width="2400"
+              height="800"
+              alt="SpaceX Pepe in a white suit and purple goggles beside the SpaceX wordmark, with a Starship rocket launching at night"
+              fetchpriority="high"
+              decoding="async">
+          </picture>
+          <figcaption>
+            <span class="rec" aria-hidden="true"></span>
+            <span>Night window · booster lit</span>
+          </figcaption>
+        </figure>
+
+        <div class="hero-copy">
+          <div class="hero-lockup">
+            <div class="portrait">
+              <img src="assets/logo.png" width="512" height="512" alt="SpaceX Pepe, a green frog in a white suit, purple glowing goggles, white headphones, and a black t-shirt">
+            </div>
+            <div>
+              <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Mission status · pad clear</p>
+              <h1 id="hero-title">SpaceX <span class="grad">Pepe</span></h1>
+              <p class="ticker">$SEPE</p>
+            </div>
+          </div>
+          <p class="tagline">One small hop for a frog. One giant leap for the timeline.</p>
+          <p class="support">White suit. Purple visor. Headphones on. The next window is Mars.</p>
+          <div class="ca-box">
+            <div>
+              <p class="ca-kicker">Contract</p>
+              <!-- CONTRACT ADDRESS: edit this text. The copy button copies it. -->
+              <p id="contract-address" class="ca-text">CA: Coming soon</p>
+            </div>
+            <button class="copy-btn" id="copy-ca" type="button">
+              <span>Copy</span>
+            </button>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-buy buy-link" href="#" data-external>Buy $SEPE</a>
+            <a class="btn btn-ghost chart-link" href="#" data-external>Chart</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <p>
+            <span>SpaceX Pepe</span>
+            <span>$SEPE</span>
+            <span>Mars or bust</span>
+            <span>0% tax</span>
+            <span>LP burned</span>
+            <span>1,000,000,000 supply</span>
+            <span>Headphones on</span>
+          </p>
+          <p>
+            <span>SpaceX Pepe</span>
+            <span>$SEPE</span>
+            <span>Mars or bust</span>
+            <span>0% tax</span>
+            <span>LP burned</span>
+            <span>1,000,000,000 supply</span>
+            <span>Headphones on</span>
+          </p>
+        </div>
+      </div>
+
+      <section class="section" id="about">
+        <div class="about-grid">
+          <div class="reveal">
+            <p class="eyebrow">About</p>
+            <h2>A frog with a launch window.</h2>
+            <div class="prose">
+              <p>SpaceX Pepe showed up dressed for the pad: white suit, purple goggles already lit, white headphones on, black tee with the only letter that matters. The starfield behind him is not a backdrop. It is the itinerary.</p>
+              <p><strong>$SEPE</strong> is the ticker painted on the booster. One billion supply, zero tax, liquidity burned. The rest is the crew in the chat, refreshing the stream like it is a launch.</p>
+            </div>
+          </div>
+          <ul class="crew reveal">
+            <li><strong>Suit</strong><span>White. Pressed. Pocket square stays in through max-q.</span></li>
+            <li><strong>Visor</strong><span>Purple, glowing, and not sold as a separate SKU.</span></li>
+            <li><strong>Audio</strong><span>White headphones. The countdown is a playlist.</span></li>
+            <li><strong>Chest</strong><span>Black tee. One mark. You already know which.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="tokenomics">
+        <div class="section-head reveal">
+          <p class="eyebrow">Tokenomics</p>
+          <h2>Meme math. No mystery second stage.</h2>
+          <p class="support">The whole sheet fits on a mission patch. Nothing else is hiding in the fairing.</p>
+        </div>
+        <ul class="stats">
+          <li class="stat reveal">
+            <strong>0%</strong>
+            <span class="stat-label">Tax</span>
+            <p>Buy and sell. The frog does not take a cut.</p>
+          </li>
+          <li class="stat reveal">
+            <strong>Burned</strong>
+            <span class="stat-label">Liquidity</span>
+            <p>LP burned. The pool stays in orbit.</p>
+          </li>
+          <li class="stat reveal">
+            <strong class="stat-supply">1,000,000,000</strong>
+            <span class="stat-label">Supply</span>
+            <p>Fixed. No surprise second mint.</p>
+          </li>
+          <li class="stat reveal">
+            <strong>Mars</strong>
+            <span class="stat-label">Destination</span>
+            <p>Not a promise. A direction of travel.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="how">
+        <div class="section-head reveal">
+          <p class="eyebrow">How to buy</p>
+          <h2>Four steps. No flight school.</h2>
+          <p class="support">The contract box above is still on the pad. When it leaves “Coming soon,” you are cleared to swap.</p>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-no">01</span>
+            <h3>Wallet on</h3>
+            <p>Install a wallet and wake it up. Mission control needs a signer.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-no">02</span>
+            <h3>Fuel the tanks</h3>
+            <p>Add the native coin for the chain you trade on. No fuel, no liftoff.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-no">03</span>
+            <h3>Paste the CA</h3>
+            <p>Copy the contract from this page once it is live. Until then the clock is still counting.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-no">04</span>
+            <h3>Ignition</h3>
+            <p>Swap for $SEPE, confirm the transaction, and get in the headset.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" id="roadmap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Roadmap</p>
+          <h2>Four burns. One frog.</h2>
+          <p class="support">A flight plan, not a whitepaper. Launch, orbit, moon, then the red planet.</p>
+        </div>
+        <div class="timeline-wrap">
+        <span class="rider" aria-hidden="true"></span>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="node" aria-hidden="true"></span>
+            <p class="phase">Phase 01</p>
+            <h3>Launch</h3>
+            <p>Site is live. Suit is on. The contract walks to the pad and the headsets fill up.</p>
+          </li>
+          <li class="reveal">
+            <span class="node" aria-hidden="true"></span>
+            <p class="phase">Phase 02</p>
+            <h3>Orbit</h3>
+            <p>First candles. Memes leave the group chat. Holders learn which way is up.</p>
+          </li>
+          <li class="reveal">
+            <span class="node" aria-hidden="true"></span>
+            <p class="phase">Phase 03</p>
+            <h3>Moon</h3>
+            <p>The chart clears the atmosphere. Headphones stay on. The pool stays burned.</p>
+          </li>
+          <li class="reveal">
+            <span class="node" aria-hidden="true"></span>
+            <p class="phase">Phase 04</p>
+            <h3>Mars</h3>
+            <p>Red dust, a flag, and a frog who will not take the suit off for the photo.</p>
+          </li>
+        </ol>
+        </div>
+      </section>
+
+      <section class="section" id="community">
+        <div class="community-panel reveal">
+          <p class="eyebrow">Join the crew</p>
+          <h2>Ground control to Major Pepe.</h2>
+          <p class="support">Charts in one tab. Mission chat in the other. Pull up a headset.</p>
+          <div class="socials">
+            <a class="btn btn-ghost social-x" href="#" data-external aria-label="SpaceX Pepe on X">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>X</span>
+            </a>
+            <a class="btn btn-ghost social-tg" href="#" data-external aria-label="SpaceX Pepe on Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M9.04 15.3 8.7 19.6c.4 0 .58-.18.8-.4l1.92-1.86 3.98 2.94c.73.4 1.25.19 1.44-.68l2.62-12.34c.24-1.08-.39-1.57-1.16-1.26L3.2 10.08c-1.05.41-1.04 1-.19 1.27l4.36 1.36 10.12-6.38c.48-.3.91-.14.55.19L9.04 15.3z"/></svg>
+              <span>Telegram</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="" width="36" height="36">
+          <span>SpaceX Pepe · $SEPE</span>
+        </div>
+        <p class="footer-meta">
+          <span>spacexpepe.fun</span>
+          <span>0% tax</span>
+          <span>LP burned</span>
+          <span>Supply 1,000,000,000</span>
+        </p>
+        <p class="disclaimer">$SEPE is a meme coin made for fun. It has no intrinsic value and can go to zero. Nothing on this page is an offer, a solicitation, or financial advice. This is an unofficial fan project and is not affiliated with, endorsed by, or connected to SpaceX, xAI, or X Corp. Do your own research.</p>
+      </div>
+    </footer>
+  </div>
+
+  <div class="vignette" aria-hidden="true"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
