@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="mss-custom" content="1">
+<title>CZ Asset Sheep ($CAs)</title>
+<meta name="description" content="CZ Asset Sheep ($CAs). With the rise of meme coins, hackers are targeting social media accounts to post CAs. $CAs on BNB Chain, PancakeSwap.">
+<meta property="og:title" content="CZ Asset Sheep ($CAs)">
+<meta property="og:description" content="With the rise of meme coins, hackers are targeting social media accounts to post CAs.">
+<meta property="og:image" content="assets/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" as="image" href="assets/logo.png" fetchpriority="high">
+<style>
+:root{--y:#f7b500;--y2:#ffc928;--y3:#ffe07a;--ink:#111111;--ink2:#1c1c1c;--red:#e0201b;--gold:#e8a800;--paper:#fff8e1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--y);color:var(--ink);font-family:"Arial Black","Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+
+/* nav: full-width black bar */
+nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:10px clamp(14px,4vw,48px);background:var(--ink);color:#fff;border-bottom:4px solid var(--red)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-.01em;font-size:20px}
+.brand img{width:42px;height:42px;border-radius:50%;border:3px solid var(--y2);object-fit:cover}
+.brand small{color:var(--y2);font-size:16px;position:relative}
+.brand small:after{content:"";position:absolute;left:-2px;right:-2px;bottom:-5px;height:3px;background:var(--red);border-radius:3px;transform:rotate(-2deg)}
+.links{display:flex;align-items:center;gap:4px;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.links>a:not(.btn){padding:8px 12px;border-radius:8px;color:#f4f4f4;transition:color .3s,background .3s}
+.links>a:not(.btn):hover{color:var(--y2);background:#262626}
+.xbtn{display:inline-flex;align-items:center;gap:8px}
+.xbtn svg{width:15px;height:15px;fill:currentColor}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:900;letter-spacing:.02em;font-size:15px;padding:14px 24px;border-radius:14px;border:3px solid var(--ink);position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.btn.gold{background:var(--y2);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.btn.dark{background:var(--ink);color:var(--y2);box-shadow:5px 5px 0 rgba(0,0,0,.25)}
+.btn.lite{background:#fff;color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.btn:hover{transform:translate(-2px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.btn.gold:after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,60%{left:-60%}85%,100%{left:130%}}
+nav .btn{padding:9px 16px;font-size:13px;border-color:var(--y2);box-shadow:3px 3px 0 var(--y2)}
+
+section{position:relative}
+
+/* hero: yellow studio, text left, sheep right */
+.hero{min-height:calc(100svh - 66px);display:grid;place-items:center;padding:clamp(30px,5vw,60px) clamp(16px,5vw,64px) clamp(40px,6vw,70px);overflow:hidden;perspective:1200px;background:radial-gradient(circle at 70% 40%,#ffd24d 0%,var(--y) 45%,#eda600 100%)}
+.coins{position:absolute;inset:0;pointer-events:none;transform-style:preserve-3d}
+.coin{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe58a,#f5b800 55%,#d89400);border:3px solid #c98a00;box-shadow:inset 0 0 0 6px rgba(255,236,160,.55),0 14px 30px rgba(120,70,0,.25);animation:coinf 9s ease-in-out infinite;opacity:.85}
+.coin:after{content:"";position:absolute;inset:18%;border-radius:50%;border:2px dashed rgba(150,95,0,.45)}
+@keyframes coinf{0%,100%{transform:translate3d(0,0,0) rotateY(0) rotate(-8deg)}50%{transform:translate3d(0,-26px,0) rotateY(55deg) rotate(8deg)}}
+.hero .in{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:clamp(24px,5vw,70px);width:min(1200px,100%)}
+.copy{text-align:left}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;background:var(--ink);color:var(--y2);padding:8px 14px;border-radius:6px;transform:rotate(-1.5deg)}
+h1{font-size:clamp(52px,8.4vw,124px);line-height:.92;letter-spacing:-.035em;margin:22px 0 10px;color:var(--ink);text-shadow:4px 4px 0 rgba(255,255,255,.35)}
+h1 span{display:block}
+.tick{display:inline-block;position:relative;font-size:clamp(40px,6vw,84px);letter-spacing:-.02em;margin:6px 0 18px;padding:0 6px}
+.tick svg{position:absolute;left:-2%;bottom:-14px;width:104%;height:26px;overflow:visible}
+.tick svg path{fill:none;stroke:var(--red);stroke-width:9;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.1s .4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.angle{font-family:Georgia,serif;font-style:italic;font-size:clamp(18px,1.9vw,24px);line-height:1.35;margin:18px 0 26px;max-width:600px}
+.ca{display:inline-flex;align-items:center;gap:12px;font-family:ui-monospace,Menlo,monospace;font-size:14px;padding:7px 7px 7px 16px;border-radius:12px;background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);max-width:100%}
+.ca .lbl{font-family:inherit;font-weight:900;font-size:12px;letter-spacing:.12em;background:var(--ink);color:var(--y2);padding:4px 7px;border-radius:6px}
+.ca code{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:44vw}
+.ca button{font-family:inherit;font-weight:900;font-size:13px;background:var(--y2);color:var(--ink);border:2px solid var(--ink);border-radius:8px;padding:7px 12px;cursor:pointer}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.portrait{position:relative;justify-self:center;width:min(460px,82vw);aspect-ratio:1;transform-style:preserve-3d;animation:tilt 7s ease-in-out infinite}
+@keyframes tilt{0%,100%{transform:rotate(-3deg) rotateY(-10deg) translateY(0)}50%{transform:rotate(2deg) rotateY(10deg) translateY(-12px)}}
+.portrait .plate{position:absolute;inset:6%;border-radius:28px;background:var(--ink);transform:translate(18px,20px) rotate(4deg)}
+.portrait .plate2{position:absolute;inset:6%;border-radius:28px;border:4px solid var(--red);transform:translate(-14px,-12px) rotate(-5deg)}
+.portrait img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:26px;border:5px solid var(--ink);box-shadow:0 30px 60px rgba(90,55,0,.35)}
+.stamp{position:absolute;right:-6%;bottom:4%;z-index:3;width:clamp(84px,10vw,128px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--red);color:#fff;font-size:clamp(12px,1.3vw,16px);line-height:1.1;border:4px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.3);transform:rotate(12deg);animation:stamp 3.6s ease-in-out infinite}
+@keyframes stamp{0%,100%{transform:rotate(12deg) scale(1)}50%{transform:rotate(4deg) scale(1.06)}}
+
+/* ticker tape */
+.tape{background:var(--ink);color:var(--y2);overflow:hidden;border-top:4px solid var(--red);border-bottom:4px solid var(--red);padding:12px 0;white-space:nowrap}
+.tape .row{display:inline-flex;gap:38px;animation:tape 26s linear infinite;will-change:transform}
+.tape b{font-size:clamp(16px,2vw,22px);letter-spacing:.04em}
+.tape i{font-style:normal;color:var(--red)}
+@keyframes tape{to{transform:translate3d(-50%,0,0)}}
+
+/* angle / story */
+.angle-sec{padding:clamp(64px,8vw,110px) clamp(16px,5vw,64px);background:var(--y)}
+.angle-sec .wrap{max-width:1180px;margin:auto;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.kicker{display:inline-block;font-size:12px;letter-spacing:.24em;text-transform:uppercase;background:var(--red);color:#fff;padding:6px 12px;border-radius:4px;transform:rotate(-2deg)}
+.quote{font-family:Georgia,serif;font-size:clamp(32px,4.6vw,62px);line-height:1.08;margin:22px 0 18px;letter-spacing:-.01em}
+.quote em{font-style:italic;position:relative;white-space:nowrap}
+.quote em:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:7px;background:var(--red);border-radius:6px;transform:rotate(-1.5deg) scaleX(0);transform-origin:left;transition:transform .5s .2s ease}
+.rv.on .quote em:after,.quote em.seen:after{transform:rotate(-1.5deg) scaleX(1)}
+.zh{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;font-size:clamp(18px,2vw,24px);font-weight:700;opacity:.85}
+.src{margin-top:10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.banner{padding:12px;background:#fff;border:4px solid var(--ink);border-radius:18px;box-shadow:12px 12px 0 var(--ink);transform:rotate(1.5deg);transition:transform .45s}
+.banner:hover{transform:rotate(0)}
+.banner img{display:block;width:100%;height:auto;border-radius:8px}
+
+/* post */
+.post-sec{padding:clamp(64px,8vw,110px) clamp(16px,5vw,64px);background:var(--ink);color:#fff;overflow:hidden}
+.post-sec:before{content:"CAs";position:absolute;right:-2%;top:-8%;font-size:clamp(160px,30vw,420px);color:rgba(255,201,40,.07);letter-spacing:-.05em;pointer-events:none}
+.post-sec .wrap{position:relative;max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.post-sec h2,.contract h2{font-size:clamp(34px,5vw,64px);letter-spacing:-.03em;line-height:1}
+.post-sec h2{margin:18px 0 18px;color:var(--y2)}
+.post-sec p{font-family:Georgia,serif;font-size:clamp(17px,1.8vw,21px);line-height:1.5;color:#eee;max-width:480px}
+.post-sec .cz{margin-top:22px;padding:18px 20px;border-left:6px solid var(--red);background:#1d1d1d;border-radius:0 12px 12px 0;font-family:Georgia,serif;font-size:16px;line-height:1.5;color:#f3f3f3}
+.post-sec .cz b{color:var(--y2);font-family:"Arial Black",Arial,sans-serif;position:relative}
+.post-sec .cz b:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;background:var(--red);border-radius:3px}
+.post{display:flex;flex-direction:column;align-items:center;gap:14px}
+.tweet-fallback{width:100%;max-width:520px;padding:24px;border-radius:18px;background:#fff;color:var(--ink);border:4px solid var(--y2);box-shadow:10px 10px 0 var(--y2);font-family:Arial,sans-serif}
+.tweet-fallback .who{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.tweet-fallback .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--y2);font-weight:900;font-size:18px}
+.tweet-fallback .nm{font-weight:800}
+.tweet-fallback .hd{font-size:13px;color:#666}
+.tweet-fallback .tx{font-size:22px;line-height:1.4;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;font-weight:700}
+.tweet-fallback .qt{margin-top:14px;padding:12px 14px;border:2px solid #ddd;border-radius:12px;font-family:Georgia,serif;font-size:15px;line-height:1.45;color:#333}
+.tweet-fallback .qt small{display:block;font-family:Arial,sans-serif;font-weight:700;margin-bottom:6px;color:#111}
+.tweet-fallback .lk{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:800;font-size:14px}
+.tweet-fallback .lk svg{width:14px;height:14px;fill:currentColor}
+.tweet-slot{width:100%;max-width:550px;display:flex;justify-content:center}
+.post.loaded .tweet-fallback{display:none}
+
+/* contract: gold coin card */
+.contract{padding:clamp(64px,8vw,110px) clamp(16px,5vw,64px);background:radial-gradient(circle at 50% 0%,#ffd24d,var(--y) 60%,#eda600);text-align:center;overflow:hidden}
+.contract h2{margin-top:14px}
+.coin-card{position:relative;max-width:720px;margin:40px auto 0;padding:clamp(34px,5vw,56px) 24px;border-radius:36px;background:linear-gradient(160deg,#ffe58a,#f5b800 50%,#e0a000);border:5px solid var(--ink);box-shadow:12px 12px 0 var(--ink);display:flex;flex-direction:column;align-items:center;gap:22px}
+.coin-card:before{content:"";position:absolute;inset:14px;border-radius:24px;border:3px dashed rgba(17,17,17,.45);pointer-events:none}
+.coin-card .chain{font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.coin-card .ca{width:min(100%,520px);justify-content:center}
+.coin-card .cta{justify-content:center;margin-top:0}
+
+footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Arial,sans-serif;font-size:13px;background:var(--ink);color:#ddd;border-top:4px solid var(--red)}
+.flogo{width:66px;height:66px;border-radius:50%;border:3px solid var(--y2);object-fit:cover;margin-bottom:12px}
+.fsoc{display:flex;justify-content:center;gap:12px;margin:16px 0}
+.fsoc a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:10px;border:2px solid var(--y2);color:var(--y2);font-weight:800;transition:transform .3s}
+.fsoc a:hover{transform:translateY(-2px)}
+.fsoc svg{width:14px;height:14px;fill:currentColor}
+.disc{margin-top:14px;opacity:.75;font-size:12px}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .45s ease,transform .45s ease}
+.rv.on{opacity:1;transform:none}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--y2);font-weight:900;padding:10px 18px;border-radius:10px;transition:opacity .3s,transform .3s;z-index:50}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:880px){
+  .hero .in,.angle-sec .wrap,.post-sec .wrap{grid-template-columns:1fr}
+  .hero .in{justify-items:center;text-align:center}
+  .copy{text-align:center;order:2}
+  .portrait{order:1;width:min(320px,74vw)}
+  .angle{margin-left:auto;margin-right:auto}
+  .cta{justify-content:center}
+  .angle-sec .wrap{text-align:center}
+}
+@media (max-width:640px){
+  .links>a:not(.btn):not(.xnav){display:none}
+  .brand{font-size:17px}
+  .brand small{display:none}
+  h1{font-size:clamp(46px,14vw,70px)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.tick svg path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="xi" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol></svg>
+
+<nav>
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="CZ Asset Sheep logo" width="42" height="42"><span>CZ Asset Sheep</span><small>$CAs</small></a>
+  <div class="links">
+    <a href="#angle">The Angle</a>
+    <a href="#post">Post</a>
+    <a href="#contract">Contract</a>
+    <a class="xnav xbtn" href="https://x.com/czassetsheep" target="_blank" rel="noopener" aria-label="CZ Asset Sheep on X"><svg><use href="#xi"/></svg></a>
+    <a class="btn gold" id="navBuy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy</a>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="coins" aria-hidden="true">
+    <div class="coin" style="width:120px;height:120px;left:4%;top:12%;animation-delay:-1s"></div>
+    <div class="coin" style="width:70px;height:70px;left:40%;top:6%;animation-delay:-3s;animation-duration:11s"></div>
+    <div class="coin" style="width:160px;height:160px;right:3%;top:8%;animation-delay:-5s"></div>
+    <div class="coin" style="width:90px;height:90px;left:8%;bottom:8%;animation-delay:-2s;animation-duration:10s"></div>
+    <div class="coin" style="width:130px;height:130px;right:10%;bottom:4%;animation-delay:-6s;animation-duration:12s"></div>
+    <div class="coin" style="width:56px;height:56px;left:48%;bottom:14%;animation-delay:-4s"></div>
+  </div>
+  <div class="in">
+    <div class="copy">
+      <div class="eyebrow">$CAs · BNB Chain · PancakeSwap</div>
+      <h1><span>CZ Asset</span><span>Sheep</span></h1>
+      <div class="tick">$CAs
+        <svg viewBox="0 0 400 26" preserveAspectRatio="none" aria-hidden="true"><path d="M6 16 C 90 8, 200 22, 394 10"/></svg>
+      </div>
+      <p class="angle">“With the rise of meme coins, hackers are targeting social media accounts to post CAs.”</p>
+      <div class="ca"><span class="lbl">CA</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
+      <div class="cta">
+        <a class="btn gold buy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy on PancakeSwap</a>
+        <a class="btn lite chart" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">Chart on DexScreener</a>
+        <a class="btn dark xbtn" href="https://x.com/czassetsheep" target="_blank" rel="noopener"><svg><use href="#xi"/></svg> Follow on X</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="plate2"></div><div class="plate"></div>
+      <img src="assets/logo.png" alt="CZ Asset Sheep holding a CAs coin" width="512" height="512" fetchpriority="high">
+      <div class="stamp">THE<br>ANGLE</div>
+    </div>
+  </div>
+</section>
+
+<div class="tape" aria-hidden="true"><div class="row">
+  <b>$CAs</b><i>◆</i><b>CZ ASSET SHEEP</b><i>◆</i><b>POST CAs</b><i>◆</i><b>MEME COINS</b><i>◆</i><b>$CAs</b><i>◆</i><b>BNB CHAIN</b><i>◆</i>
+  <b>$CAs</b><i>◆</i><b>CZ ASSET SHEEP</b><i>◆</i><b>POST CAs</b><i>◆</i><b>MEME COINS</b><i>◆</i><b>$CAs</b><i>◆</i><b>BNB CHAIN</b><i>◆</i>
+</div></div>
+
+<section class="angle-sec" id="angle">
+  <div class="wrap">
+    <div class="txt rv">
+      <span class="kicker">The Angle</span>
+      <blockquote class="quote">“With the rise of meme coins, hackers are targeting social media accounts to post <em>CAs</em>.”</blockquote>
+      <div class="zh" lang="zh">这个是CZ给的角度 最顶尖的</div>
+      <div class="src">— @digua1992_ on X</div>
+    </div>
+    <div class="banner rv"><img src="assets/banner.webp" alt="CZ Asset Sheep $CAs banner" width="1500" height="500" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="post-sec" id="post">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">From X</span>
+      <h2>Post <b style="position:relative">CAs<i style="position:absolute;left:0;right:0;bottom:-6px;height:6px;background:var(--red);border-radius:4px;transform:rotate(-2deg)"></i></b></h2>
+      <p>The sheep holds up the coin. The red underline does the rest.</p>
+      <div class="cz">CZ wrote: “With the rise of meme coins, hackers are targeting social media accounts (as they usually have lower security measures) to post <b>CAs</b>. Beware that official accounts do not endorse any specific memes.”</div>
+    </div>
+    <div class="post rv" id="postEmbed">
+      <div class="tweet-slot" id="tweetSlot"><blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-align="center"><a href="https://x.com/digua1992_/status/2137460993781555427">这个是CZ给的角度 最顶尖的 — @digua1992_</a></blockquote></div>
+      <div class="tweet-fallback">
+        <div class="who"><div class="av">地</div><div><div class="nm">让加密再次伟大</div><div class="hd">@digua1992_</div></div></div>
+        <p class="tx" lang="zh">这个是CZ给的角度 最顶尖的</p>
+        <div class="qt"><small>Quoting CZ 🔶 BNB (@cz_binance)</small>With the rise of meme coins, hackers are targeting social media accounts (as they usually have lower security measures) to post CAs. Beware that official accounts do not endorse any specific memes.</div>
+        <a class="lk" href="https://x.com/digua1992_/status/2137460993781555427" target="_blank" rel="noopener"><svg><use href="#xi"/></svg> View post on X</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contract" id="contract">
+  <span class="kicker rv">BNB Smart Chain</span>
+  <h2 class="rv">Contract</h2>
+  <div class="coin-card rv">
+    <div class="chain">CZ Asset Sheep · $CAs · PancakeSwap</div>
+    <div class="ca"><span class="lbl">CA</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
+    <div class="cta">
+      <a class="btn dark buy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy on PancakeSwap</a>
+      <a class="btn lite chart" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">DexScreener</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img class="flogo" src="assets/logo.png" alt="CZ Asset Sheep" width="66" height="66" loading="lazy"><br>
+  CZ Asset Sheep · $CAs · CA: <code class="ca-text" data-ca="TBA">TBA</code>
+  <div class="fsoc"><a class="xbtn" href="https://x.com/czassetsheep" target="_blank" rel="noopener"><svg><use href="#xi"/></svg> @czassetsheep</a></div>
+  <div class="disc">Community meme coin. Not affiliated with or endorsed by CZ or Binance.</div>
+</footer>
+<div id="toast">CA copied</div>
+
+<script>
+var CA = "TBA";
+(function(){
+  var ok = CA && CA !== "TBA" && /^0x[a-fA-F0-9]{40}$/.test(CA);
+  document.querySelectorAll(".ca-text").forEach(function(e){e.textContent=CA;e.setAttribute("data-ca",CA)});
+  if(ok){
+    document.querySelectorAll(".buy").forEach(function(a){a.href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency="+CA});
+    document.getElementById("navBuy").href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency="+CA;
+    document.querySelectorAll(".chart").forEach(function(a){a.href="https://dexscreener.com/bsc/"+CA});
+  }
+  var t=document.getElementById("toast"),tm;
+  document.querySelectorAll(".copy").forEach(function(b){b.addEventListener("click",function(){
+    var done=function(){t.textContent = CA==="TBA" ? "CA is TBA" : "CA copied"; t.classList.add("on");clearTimeout(tm);tm=setTimeout(function(){t.classList.remove("on")},1400)};
+    if(navigator.clipboard){navigator.clipboard.writeText(CA).then(done,done)}else{done()}
+  })});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+
+  var post=document.getElementById("postEmbed"), slot=document.getElementById("tweetSlot"), started=false;
+  function render(){
+    if(!window.twttr || !twttr.widgets) return;
+    twttr.widgets.load(slot);
+    var tries=0, iv=setInterval(function(){
+      tries++;
+      if(slot.querySelector("iframe")){ clearInterval(iv); setTimeout(function(){ post.classList.add("loaded"); }, 400); }
+      else if(tries>40){ clearInterval(iv); }
+    }, 250);
+  }
+  function loadEmbed(){
+    if(started) return; started=true;
+    if(window.twttr && twttr.widgets){render();return}
+    var s=document.createElement("script"); s.src="https://platform.twitter.com/widgets.js"; s.async=true; s.charset="utf-8";
+    s.onload=function(){ if(window.twttr && twttr.ready){twttr.ready(render)} else {render()} };
+    document.body.appendChild(s);
+  }
+  if("IntersectionObserver" in window){
+    var eo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){loadEmbed();eo.disconnect()}})},{rootMargin:"600px 0px"});
+    eo.observe(post);
+  } else { window.addEventListener("load", loadEmbed); }
+})();
+</script>
+</body>
+</html>

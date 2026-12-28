@@ -1,0 +1,75 @@
+{
+  "format": "meme-site-studio/site@1",
+  "name": "CZ Asset Sheep",
+  "ticker": "CAs",
+  "template": "ai",
+  "design_mode": "ai",
+  "base_template": "",
+  "char_style": "framed",
+  "domain": "czassetsheep.lol",
+  "ca": "TBA",
+  "chain": "bsc",
+  "theme_mode": "auto",
+  "theme_preset": "",
+  "theme_primary": "#F7B500",
+  "theme_secondary": "#111111",
+  "theme": "auto",
+  "domain_status": "not_connected",
+  "dns_records": [
+    {
+      "type": "A",
+      "name": "@",
+      "value": "76.76.21.21",
+      "host": "czassetsheep.lol"
+    },
+    {
+      "type": "CNAME",
+      "name": "www",
+      "value": "cname.vercel-dns.com",
+      "host": "www.czassetsheep.lol"
+    }
+  ],
+  "tagline": "",
+  "about": "With the rise of meme coins, hackers are targeting social media accounts to post CAs.\n",
+  "x_url": "https://x.com/czassetsheep",
+  "tg_url": "",
+  "ref_x_url": "https://x.com/digua1992_/status/2137460993781555427",
+  "socials": [
+    {
+      "type": "x",
+      "url": "https://x.com/czassetsheep"
+    }
+  ],
+  "buy_url": "",
+  "dexs_url": "",
+  "supply": "",
+  "tax": "",
+  "lp": "",
+  "dex": "pancakeswap",
+  "dex_auto": true,
+  "dex_name": "PancakeSwap",
+  "native": "",
+  "wallet": "",
+  "vercel_a": "",
+  "vercel_cname": "",
+  "logo": "assets/logo.png",
+  "banner": "assets/banner.webp",
+  "images": [],
+  "characters": [],
+  "backgrounds": [],
+  "resolved": {
+    "dex_name": "PancakeSwap",
+    "dex_logo": "",
+    "buy_url_source": "dex",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc",
+    "chart_page": "https://dexscreener.com/bsc",
+    "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
+    "chain_name": "BNB Chain"
+  },
+  "site_slug": "cas",
+  "project_id": "",
+  "exported_at": "2026-12-28T08:30:56.265210Z",
+  "make_videos": false,
+  "videos": [],
+  "custom_design": true
+}
