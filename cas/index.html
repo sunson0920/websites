@@ -169,7 +169,7 @@ footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Aria
     <a href="#post">Post</a>
     <a href="#contract">Contract</a>
     <a class="xnav xbtn" href="https://x.com/czassetsheep" target="_blank" rel="noopener" aria-label="CZ Asset Sheep on X"><svg><use href="#xi"/></svg></a>
-    <a class="btn gold" id="navBuy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy</a>
+    <a class="btn gold" id="navBuy" href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xacceaecde7dfde4778f231d966038465eefd7777" target="_blank" rel="noopener">Buy</a>
   </div>
 </nav>
 
@@ -190,10 +190,10 @@ footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Aria
         <svg viewBox="0 0 400 26" preserveAspectRatio="none" aria-hidden="true"><path d="M6 16 C 90 8, 200 22, 394 10"/></svg>
       </div>
       <p class="angle">“With the rise of meme coins, hackers are targeting social media accounts to post CAs.”</p>
-      <div class="ca"><span class="lbl">CA</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
+      <div class="ca"><span class="lbl">CA</span> <code class="ca-text" data-ca="0xacceaecde7dfde4778f231d966038465eefd7777">0xacceaecde7dfde4778f231d966038465eefd7777</code> <button type="button" class="copy">Copy</button></div>
       <div class="cta">
-        <a class="btn gold buy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy on PancakeSwap</a>
-        <a class="btn lite chart" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">Chart on DexScreener</a>
+        <a class="btn gold buy" href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xacceaecde7dfde4778f231d966038465eefd7777" target="_blank" rel="noopener">Buy on PancakeSwap</a>
+        <a class="btn lite chart" href="https://dexscreener.com/bsc/0xacceaecde7dfde4778f231d966038465eefd7777" target="_blank" rel="noopener">Chart on DexScreener</a>
         <a class="btn dark xbtn" href="https://x.com/czassetsheep" target="_blank" rel="noopener"><svg><use href="#xi"/></svg> Follow on X</a>
       </div>
     </div>
@@ -246,24 +246,24 @@ footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Aria
   <h2 class="rv">Contract</h2>
   <div class="coin-card rv">
     <div class="chain">CZ Asset Sheep · $CAs · PancakeSwap</div>
-    <div class="ca"><span class="lbl">CA</span> <code class="ca-text" data-ca="TBA">TBA</code> <button type="button" class="copy">Copy</button></div>
+    <div class="ca"><span class="lbl">CA</span> <code class="ca-text" data-ca="0xacceaecde7dfde4778f231d966038465eefd7777">0xacceaecde7dfde4778f231d966038465eefd7777</code> <button type="button" class="copy">Copy</button></div>
     <div class="cta">
-      <a class="btn dark buy" href="https://pancakeswap.finance/swap?chain=bsc" target="_blank" rel="noopener">Buy on PancakeSwap</a>
-      <a class="btn lite chart" href="https://dexscreener.com/bsc" target="_blank" rel="noopener">DexScreener</a>
+      <a class="btn dark buy" href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xacceaecde7dfde4778f231d966038465eefd7777" target="_blank" rel="noopener">Buy on PancakeSwap</a>
+      <a class="btn lite chart" href="https://dexscreener.com/bsc/0xacceaecde7dfde4778f231d966038465eefd7777" target="_blank" rel="noopener">DexScreener</a>
     </div>
   </div>
 </section>
 
 <footer>
   <img class="flogo" src="assets/logo.png" alt="CZ Asset Sheep" width="66" height="66" loading="lazy"><br>
-  CZ Asset Sheep · $CAs · CA: <code class="ca-text" data-ca="TBA">TBA</code>
+  CZ Asset Sheep · $CAs · CA: <code class="ca-text" data-ca="0xacceaecde7dfde4778f231d966038465eefd7777">0xacceaecde7dfde4778f231d966038465eefd7777</code>
   <div class="fsoc"><a class="xbtn" href="https://x.com/czassetsheep" target="_blank" rel="noopener"><svg><use href="#xi"/></svg> @czassetsheep</a></div>
   <div class="disc">Community meme coin. Not affiliated with or endorsed by CZ or Binance.</div>
 </footer>
 <div id="toast">CA copied</div>
 
 <script>
-var CA = "TBA";
+var CA = "0xacceaecde7dfde4778f231d966038465eefd7777";
 (function(){
   var ok = CA && CA !== "TBA" && /^0x[a-fA-F0-9]{40}$/.test(CA);
   document.querySelectorAll(".ca-text").forEach(function(e){e.textContent=CA;e.setAttribute("data-ca",CA)});

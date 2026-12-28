@@ -7,7 +7,7 @@
   "base_template": "",
   "char_style": "framed",
   "domain": "czassetsheep.lol",
-  "ca": "TBA",
+  "ca": "0xacceaecde7dfde4778f231d966038465eefd7777",
   "chain": "bsc",
   "theme_mode": "auto",
   "theme_preset": "",
@@ -40,8 +40,8 @@
       "url": "https://x.com/czassetsheep"
     }
   ],
-  "buy_url": "",
-  "dexs_url": "",
+  "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xacceaecde7dfde4778f231d966038465eefd7777",
+  "dexs_url": "https://dexscreener.com/bsc/0xacceaecde7dfde4778f231d966038465eefd7777",
   "supply": "",
   "tax": "",
   "lp": "",
@@ -61,8 +61,8 @@
     "dex_name": "PancakeSwap",
     "dex_logo": "",
     "buy_url_source": "dex",
-    "buy_url": "https://pancakeswap.finance/swap?chain=bsc",
-    "chart_page": "https://dexscreener.com/bsc",
+    "buy_url": "https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0xacceaecde7dfde4778f231d966038465eefd7777",
+    "chart_page": "https://dexscreener.com/bsc/0xacceaecde7dfde4778f231d966038465eefd7777",
     "chart_embed": "https://dexscreener.com/bsc?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15",
     "chain_name": "BNB Chain"
   },
