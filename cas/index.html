@@ -8,10 +8,10 @@
 <meta name="description" content="CZ Asset Sheep ($CAs). With the rise of meme coins, hackers are targeting social media accounts to post CAs. $CAs on BNB Chain, PancakeSwap.">
 <meta property="og:title" content="CZ Asset Sheep ($CAs)">
 <meta property="og:description" content="With the rise of meme coins, hackers are targeting social media accounts to post CAs.">
-<meta property="og:image" content="assets/banner.webp">
+<meta property="og:image" content="assets/banner.webp?v=efdfc1f4">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/favicon.png">
-<link rel="preload" as="image" href="assets/logo.png" fetchpriority="high">
+<link rel="icon" href="assets/favicon.png?v=cf1854af">
+<link rel="preload" as="image" href="assets/logo.png?v=98d9d541" fetchpriority="high">
 <style>
 :root{--y:#f7b500;--y2:#ffc928;--y3:#ffe07a;--ink:#111111;--ink2:#1c1c1c;--red:#e0201b;--gold:#e8a800;--paper:#fff8e1}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -44,6 +44,7 @@ nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-con
 nav .btn{padding:9px 16px;font-size:13px;border-color:var(--y2);box-shadow:3px 3px 0 var(--y2)}
 
 section{position:relative}
+section[id]{scroll-margin-top:70px}
 
 /* hero: yellow studio, text left, sheep right */
 .hero{min-height:calc(100svh - 66px);display:grid;place-items:center;padding:clamp(30px,5vw,60px) clamp(16px,5vw,64px) clamp(40px,6vw,70px);overflow:hidden;perspective:1200px;background:radial-gradient(circle at 70% 40%,#ffd24d 0%,var(--y) 45%,#eda600 100%)}
@@ -118,6 +119,8 @@ h1 span{display:block}
 .tweet-fallback .lk svg{width:14px;height:14px;fill:currentColor}
 .tweet-slot{width:100%;max-width:550px;display:flex;justify-content:center}
 .post.loaded .tweet-fallback{display:none}
+.tweet-fallback .tx{color:var(--ink)}
+.post:not(.loaded) .tweet-slot{display:none}
 
 /* contract: gold coin card */
 .contract{padding:clamp(64px,8vw,110px) clamp(16px,5vw,64px);background:radial-gradient(circle at 50% 0%,#ffd24d,var(--y) 60%,#eda600);text-align:center;overflow:hidden}
@@ -151,21 +154,111 @@ footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Aria
   .angle-sec .wrap{text-align:center}
 }
 @media (max-width:640px){
+  .ca{flex-wrap:wrap;justify-content:center}
+  .ca code{white-space:normal;word-break:break-all;max-width:100%;font-size:12.5px;text-align:center;flex:1 1 100%;order:3;padding-top:4px}
   .links>a:not(.btn):not(.xnav){display:none}
   .brand{font-size:17px}
   .brand small{display:none}
   h1{font-size:clamp(46px,14vw,70px)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.tick svg path{stroke-dashoffset:0}}
+
+/* ===== polished update ===== */
+.prog{position:fixed;left:0;top:0;height:4px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;z-index:40;pointer-events:none}
+h2.big{font-size:clamp(34px,5vw,64px);letter-spacing:-.03em;line-height:1}
+.lead{font-family:Georgia,serif;font-size:clamp(17px,1.8vw,21px);line-height:1.5;max-width:520px}
+
+/* story: bio + banner on wool-dot yellow */
+.angle-sec{background-color:var(--y);background-image:radial-gradient(rgba(17,17,17,.09) 1.6px,transparent 1.8px),radial-gradient(circle at 85% 20%,#ffd24d,transparent 55%);background-size:22px 22px,100% 100%}
+.story-note{font-family:Georgia,serif;font-style:italic;font-size:clamp(17px,1.7vw,21px);line-height:1.45;max-width:520px;padding-left:16px;border-left:5px solid var(--ink)}
+.banner{position:relative}
+.banner:after{content:"";position:absolute;inset:12px;border-radius:8px;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.45) 50%,transparent 60%);background-size:250% 100%;animation:bsweep 6s ease-in-out infinite}
+@keyframes bsweep{0%,55%{background-position:120% 0}90%,100%{background-position:-120% 0}}
+
+/* watch: dark vault, phone feed + cut-out sheep guard */
+.watch{padding:clamp(64px,8vw,110px) clamp(16px,5vw,64px);background:#0e0e0e url(assets/bg-vault.webp?v=3ffb397e) center/cover no-repeat;color:#fff;overflow:hidden}
+.watch:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.88),rgba(10,10,10,.55) 55%,rgba(10,10,10,.35));pointer-events:none}
+.watch .wrap{position:relative;max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,64px);align-items:center}
+.watch h2{margin:18px 0 18px;color:var(--y2)}
+.watch .lead{color:#eee}
+.checks{list-style:none;margin-top:26px;display:grid;gap:12px}
+.checks li{display:flex;align-items:center;gap:14px;font-size:clamp(15px,1.5vw,18px);opacity:0;transform:translateX(-22px);transition:opacity .4s ease,transform .4s ease}
+.checks.on li{opacity:1;transform:none}
+.checks.on li:nth-child(2){transition-delay:.1s}.checks.on li:nth-child(3){transition-delay:.2s}
+.checks i{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-style:normal;background:var(--y2);color:var(--ink);font-size:14px;border:2px solid #000;box-shadow:3px 3px 0 var(--red)}
+.scene{position:relative;height:clamp(460px,52vw,620px);perspective:1200px}
+.phone{position:absolute;left:4%;top:2%;width:min(300px,62%);height:92%;border-radius:38px;background:#161616;border:5px solid #2c2c2c;box-shadow:0 0 0 3px var(--y2),0 30px 60px rgba(0,0,0,.6);overflow:hidden;transform:rotate(-4deg) rotateY(14deg)}
+.phone .notch{position:absolute;top:10px;left:50%;width:34%;height:16px;border-radius:10px;background:#2c2c2c;transform:translateX(-50%);z-index:3}
+.phone .hd{position:absolute;top:34px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:.2em;color:var(--y2);z-index:3}
+.feed{position:absolute;left:12px;right:12px;top:64px;bottom:0;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent)}
+.feed .track{display:flex;flex-direction:column;gap:12px;animation:feed 16s linear infinite;will-change:transform}
+@keyframes feed{to{transform:translate3d(0,-50%,0)}}
+.fp{background:#fff;color:#111;border-radius:14px;padding:12px;font-family:Arial,sans-serif;border:3px solid transparent}
+.fp .u{display:flex;align-items:center;gap:8px;font-weight:800;font-size:12px}
+.fp .u b{width:22px;height:22px;border-radius:50%;background:#ddd;display:inline-block}
+.fp .l{height:7px;border-radius:4px;background:#e3e3e3;margin-top:8px}
+.fp .l.s{width:60%}
+.fp .tag{display:inline-block;margin-top:9px;font-size:11px;font-weight:900;letter-spacing:.08em;padding:3px 8px;border-radius:6px}
+.fp.bad .tag{background:#ffe1e0;color:#b3120e}
+.fp.bad{border-color:#f1b3b1}
+.fp.ok{border-color:var(--y2);background:#fff8dc}
+.fp.ok .tag{background:var(--ink);color:var(--y2)}
+.guard{position:absolute;right:-2%;bottom:0;height:96%;width:auto;z-index:4;filter:drop-shadow(0 24px 26px rgba(0,0,0,.55));animation:guardbob 5.5s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes guardbob{0%,100%{transform:translate3d(0,0,0) rotate(-1.5deg)}50%{transform:translate3d(-10px,-14px,0) rotate(1.5deg)}}
+.scan{position:absolute;left:6%;width:min(290px,60%);height:3px;top:20%;z-index:2;background:linear-gradient(90deg,transparent,var(--red),transparent);box-shadow:0 0 14px var(--red);animation:scan 4.2s ease-in-out infinite;opacity:.9}
+@keyframes scan{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,330px,0)}}
+.lens{position:absolute;right:30%;top:6%;width:74px;height:74px;border-radius:50%;border:6px solid var(--y2);z-index:5;box-shadow:0 8px 18px rgba(0,0,0,.5);animation:lens 6s ease-in-out infinite}
+.lens:after{content:"";position:absolute;right:-22px;bottom:-16px;width:30px;height:8px;border-radius:4px;background:var(--y2);transform:rotate(42deg)}
+@keyframes lens{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(-26px,30px,0) rotate(-12deg)}}
+
+/* sheep files: three tilted photo cards */
+.files{padding:clamp(64px,8vw,110px) clamp(16px,5vw,64px);background:radial-gradient(circle at 20% 0%,#ffd24d,var(--y) 55%,#eda600);overflow:hidden;text-align:center}
+.files h2{margin:16px 0 10px}
+.files .lead{margin:0 auto;font-style:italic}
+.deck{max-width:1160px;margin:48px auto 0;display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:clamp(18px,3vw,40px);align-items:center}
+.pc{background:#fff;padding:12px 12px 16px;border:4px solid var(--ink);border-radius:16px;box-shadow:10px 10px 0 var(--ink);transition:transform .45s ease,opacity .45s ease;opacity:0}
+.pc img{display:block;width:100%;height:auto;border-radius:8px;aspect-ratio:4/3.4;object-fit:cover}
+.pc figcaption{margin-top:12px;font-size:clamp(14px,1.4vw,17px);letter-spacing:.02em}
+.pc figcaption b{color:var(--red)}
+.pc.a{transform:rotate(-5deg) translateY(40px)}.pc.b{transform:translateY(50px) scale(.96);box-shadow:10px 10px 0 var(--red)}.pc.c{transform:rotate(5deg) translateY(40px)}
+.deck.on .pc.a{opacity:1;transform:rotate(-4deg)}.deck.on .pc.b{opacity:1;transform:none}.deck.on .pc.c{opacity:1;transform:rotate(4deg)}
+.deck.on .pc.a{transition-delay:.05s}.deck.on .pc.c{transition-delay:.2s}.deck.on .pc.b{transition-delay:.12s}
+.pc:hover{transform:rotate(0) translateY(-8px)!important}
+
+/* contract: 3D coin */
+.contract{background-color:var(--y);background-image:radial-gradient(rgba(17,17,17,.08) 1.6px,transparent 1.8px),radial-gradient(circle at 50% 0%,#ffd24d,transparent 60%);background-size:22px 22px,100% 100%}
+.c3wrap{position:relative;width:clamp(120px,14vw,170px);aspect-ratio:1;margin:34px auto -46px;perspective:800px;z-index:3}
+.c3{position:absolute;inset:0;transform-style:preserve-3d;animation:cspin 7s linear infinite}
+@keyframes cspin{0%,100%{transform:rotateY(-32deg) rotateX(6deg)}50%{transform:rotateY(32deg) rotateX(-6deg)}}
+.c3 .f{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;font-size:clamp(30px,3.6vw,44px);color:var(--ink);background:radial-gradient(circle at 35% 30%,#fff1b0,#f5b800 55%,#d89400);border:5px solid #b87d00;box-shadow:inset 0 0 0 7px rgba(255,240,170,.6);backface-visibility:hidden}
+.c3 .f.bk{transform:rotateY(180deg)}
+.c3 .f{box-shadow:inset 0 0 0 7px rgba(255,240,170,.6),inset 0 -8px 14px rgba(150,90,0,.35),inset 0 8px 12px rgba(255,255,255,.45)}
+.c3 .e{position:absolute;inset:0;border-radius:50%;background:#c98a00}
+.coin-card{margin-top:0;padding-top:clamp(60px,7vw,80px)}
+
+@media (max-width:880px){
+  .watch .wrap{grid-template-columns:1fr}
+  .watch .txt{text-align:center}
+  .checks li{justify-content:center;text-align:left}
+  .scene{height:480px;max-width:460px;margin:0 auto;width:100%}
+  .deck{grid-template-columns:1fr;max-width:420px;gap:26px}
+  .deck.on .pc.a,.deck.on .pc.c{transform:none}
+}
+@media (max-width:640px){
+  .links>a[href="#watch"]{display:none}
+}
 </style>
 </head>
 <body>
+<div class="prog" aria-hidden="true"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="xi" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol></svg>
 
 <nav>
-  <a class="brand" href="#top"><img src="assets/logo.png" alt="CZ Asset Sheep logo" width="42" height="42"><span>CZ Asset Sheep</span><small>$CAs</small></a>
+  <a class="brand" href="#top"><img src="assets/logo.png?v=98d9d541" alt="CZ Asset Sheep logo" width="42" height="42"><span>CZ Asset Sheep</span><small>$CAs</small></a>
   <div class="links">
-    <a href="#angle">The Angle</a>
+    <a href="#angle">The Story</a>
+    <a href="#watch">Watch</a>
+    <a href="#sheep">Sheep</a>
     <a href="#post">Post</a>
     <a href="#contract">Contract</a>
     <a class="xnav xbtn" href="https://x.com/czassetsheep" target="_blank" rel="noopener" aria-label="CZ Asset Sheep on X"><svg><use href="#xi"/></svg></a>
@@ -199,8 +292,8 @@ footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Aria
     </div>
     <div class="portrait">
       <div class="plate2"></div><div class="plate"></div>
-      <img src="assets/logo.png" alt="CZ Asset Sheep holding a CAs coin" width="512" height="512" fetchpriority="high">
-      <div class="stamp">THE<br>ANGLE</div>
+      <img src="assets/logo.png?v=98d9d541" alt="CZ Asset Sheep holding a CAs coin" width="512" height="512" fetchpriority="high">
+      <div class="stamp">SHEEP<br>ON<br>WATCH</div>
     </div>
   </div>
 </section>
@@ -213,12 +306,48 @@ footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Aria
 <section class="angle-sec" id="angle">
   <div class="wrap">
     <div class="txt rv">
-      <span class="kicker">The Angle</span>
+      <span class="kicker">The Story</span>
       <blockquote class="quote">“With the rise of meme coins, hackers are targeting social media accounts to post <em>CAs</em>.”</blockquote>
-      <div class="zh" lang="zh">这个是CZ给的角度 最顶尖的</div>
-      <div class="src">— @digua1992_ on X</div>
+      <p class="story-note">CZ Asset Sheep, the sheep in glasses and a black shirt, holds up the gold $CAs coin and keeps watch.</p>
     </div>
-    <div class="banner rv"><img src="assets/banner.webp" alt="CZ Asset Sheep $CAs banner" width="1500" height="500" loading="lazy"></div>
+    <div class="banner rv"><img src="assets/banner.webp?v=efdfc1f4" alt="CZ Asset Sheep $CAs banner" width="1500" height="500" loading="lazy"></div>
+  </div>
+</section>
+
+
+<section class="watch" id="watch">
+  <div class="wrap">
+    <div class="txt rv">
+      <span class="kicker">Sheep on Watch</span>
+      <h2 class="big">Check the account<br>before the CA</h2>
+      <p class="lead">Hackers go after social media accounts to post CAs. The sheep in glasses keeps watch over the feed and holds up the $CAs coin, so you always know which CA to look for.</p>
+      <ul class="checks rv">
+        <li><i>01</i><span>Look at who posted the CA.</span></li>
+        <li><i>02</i><span>Social media accounts can be hacked.</span></li>
+        <li><i>03</i><span>Match it with the $CAs contract below.</span></li>
+      </ul>
+    </div>
+    <div class="scene rv" aria-hidden="true">
+      <div class="phone">
+        <div class="notch"></div><div class="hd">FEED</div>
+        <div class="feed"><div class="track" id="feedTrack"></div></div>
+      </div>
+      <div class="scan"></div>
+      <img class="guard" src="assets/sheep-cut.webp?v=14f18bd8" alt="" width="406" height="760" loading="lazy" decoding="async">
+      <div class="lens"></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="files" id="sheep">
+  <span class="kicker rv">The Sheep Files</span>
+  <h2 class="big rv">Glasses on. Coin up.</h2>
+  <p class="lead rv">Three looks from the sheep that keeps an eye on every CA.</p>
+  <div class="deck rv">
+    <figure class="pc a"><img src="assets/sheep-guard.webp?v=08cce298" alt="CZ Asset Sheep checking a phone with a magnifying glass" width="820" height="797" loading="lazy" decoding="async"><figcaption><b>01</b> · Checks every post</figcaption></figure>
+    <figure class="pc b"><img src="assets/sheep-present.webp?v=35b18aa2" alt="CZ Asset Sheep holding up the CAs coin" width="760" height="1013" loading="lazy" decoding="async"><figcaption><b>02</b> · Holds up the $CAs coin</figcaption></figure>
+    <figure class="pc c"><img src="assets/sheep-skeptic.webp?v=3954788e" alt="CZ Asset Sheep adjusting its glasses beside a CAs coin" width="900" height="675" loading="lazy" decoding="async"><figcaption><b>03</b> · Looks twice</figcaption></figure>
   </div>
 </section>
 
@@ -231,7 +360,7 @@ footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Aria
       <div class="cz">CZ wrote: “With the rise of meme coins, hackers are targeting social media accounts (as they usually have lower security measures) to post <b>CAs</b>. Beware that official accounts do not endorse any specific memes.”</div>
     </div>
     <div class="post rv" id="postEmbed">
-      <div class="tweet-slot" id="tweetSlot"><blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-align="center"><a href="https://x.com/cz_binance/status/1980127297698160924">With the rise of meme coins, hackers are targeting social media accounts (as they usually have lower security measures) to post CAs. Beware that official accounts do not endorse any specific memes. — CZ (@cz_binance)</a></blockquote></div>
+      <div class="tweet-slot" id="tweetSlot"><blockquote class="twitter-tweet" data-theme="light" data-dnt="true" data-align="center"><a href="https://x.com/cz_binance/status/1980127297698160924">With the rise of meme coins, hackers are targeting social media accounts (as they usually have lower security measures) to post CAs. Beware that official accounts do not endorse any specific memes. — CZ (@cz_binance)</a></blockquote></div>
       <div class="tweet-fallback">
         <div class="who"><div class="av">CZ</div><div><div class="nm">CZ 🔶 BNB</div><div class="hd">@cz_binance</div></div></div>
         <p class="tx" style="font-family:Georgia,serif;font-weight:400;font-size:19px">With the rise of meme coins, hackers are targeting social media accounts (as they usually have lower security measures) to post CAs. Beware that official accounts do not endorse any specific memes.</p>
@@ -244,6 +373,7 @@ footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Aria
 <section class="contract" id="contract">
   <span class="kicker rv">BNB Smart Chain</span>
   <h2 class="rv">Contract</h2>
+  <div class="c3wrap rv" aria-hidden="true"><div class="c3"><div class="e" style="transform:translateZ(-9px)"></div><div class="e" style="transform:translateZ(-6px)"></div><div class="e" style="transform:translateZ(-3px)"></div><div class="f bk" style="transform:rotateY(180deg) translateZ(0px)">CAs</div><div class="f" style="transform:translateZ(1px)">CAs</div></div></div>
   <div class="coin-card rv">
     <div class="chain">CZ Asset Sheep · $CAs · PancakeSwap</div>
     <div class="ca"><span class="lbl">CA</span> <code class="ca-text" data-ca="0xacceaecde7dfde4778f231d966038465eefd7777">0xacceaecde7dfde4778f231d966038465eefd7777</code> <button type="button" class="copy">Copy</button></div>
@@ -255,7 +385,7 @@ footer{padding:38px clamp(16px,5vw,64px) 44px;text-align:center;font-family:Aria
 </section>
 
 <footer>
-  <img class="flogo" src="assets/logo.png" alt="CZ Asset Sheep" width="66" height="66" loading="lazy"><br>
+  <img class="flogo" src="assets/logo.png?v=98d9d541" alt="CZ Asset Sheep" width="66" height="66" loading="lazy"><br>
   CZ Asset Sheep · $CAs · CA: <code class="ca-text" data-ca="0xacceaecde7dfde4778f231d966038465eefd7777">0xacceaecde7dfde4778f231d966038465eefd7777</code>
   <div class="fsoc"><a class="xbtn" href="https://x.com/czassetsheep" target="_blank" rel="noopener"><svg><use href="#xi"/></svg> @czassetsheep</a></div>
   <div class="disc">Community meme coin. Not affiliated with or endorsed by CZ or Binance.</div>
@@ -280,13 +410,24 @@ var CA = "0xacceaecde7dfde4778f231d966038465eefd7777";
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}})},{threshold:.15});
   document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
 
+  var ft=document.getElementById("feedTrack");
+  if(ft){
+    var items=[["bad","CA ?"],["bad","new CA"],["ok","$CAs"],["bad","CA ?"],["ok","$CAs"],["bad","new CA"]];
+    var html=items.map(function(it){return '<div class="fp '+it[0]+'"><div class="u"><b></b>'+(it[0]==="ok"?"CZ Asset Sheep":"social account")+'</div><div class="l"></div><div class="l s"></div><span class="tag">'+it[1]+'</span></div>'}).join("");
+    ft.innerHTML=html+html;
+  }
+  var pb=document.querySelector(".prog"),tick=false;
+  function upd(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;pb.style.transform="scaleX("+(m>0?h.scrollTop/m:0)+")";tick=false}
+  window.addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
+
+
   var post=document.getElementById("postEmbed"), slot=document.getElementById("tweetSlot"), started=false;
   function render(){
     if(!window.twttr || !twttr.widgets) return;
     twttr.widgets.load(slot);
     var tries=0, iv=setInterval(function(){
       tries++;
-      if(slot.querySelector("iframe")){ clearInterval(iv); setTimeout(function(){ post.classList.add("loaded"); }, 400); }
+      var ifr=slot.querySelector("iframe"); if(ifr && ifr.getBoundingClientRect().height>120 && getComputedStyle(ifr).visibility!=="hidden"){ clearInterval(iv); setTimeout(function(){ var f=slot.querySelector("iframe"); if(f && f.getBoundingClientRect().height>120 && getComputedStyle(f).visibility!=="hidden") post.classList.add("loaded"); }, 600); }
       else if(tries>40){ clearInterval(iv); }
     }, 250);
   }

@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-28T08:50:00Z",
+  "posts": [
+    {
+      "id": "cas-01-official-ca",
+      "archetype": "official-ca",
+      "pinned": true,
+      "text": "CZ Asset Sheep ($CAs) 🐑\n\nOfficial contract on BNB Chain:\n0xacceaecde7dfde4778f231d966038465eefd7777\n\nWith the rise of meme coins, hackers are targeting social media accounts to post CAs. Always check the CA here.\n\n#CAs #BNB #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/banner.webp"
+        }
+      ],
+      "alt": "CZ Asset Sheep banner with the glasses-wearing sheep holding a gold CAs coin on yellow"
+    },
+    {
+      "id": "cas-02-watch",
+      "archetype": "lore-one-liner",
+      "text": "Glasses on. Coin up. 🐑\n\nHackers target social media accounts to post CAs. The sheep keeps watch over the feed.\n\n#CAs #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/sheep-guard.webp"
+        }
+      ],
+      "alt": "CZ Asset Sheep checking a phone with a magnifying glass"
+    },
+    {
+      "id": "cas-03-check",
+      "archetype": "meme-reaction",
+      "text": "Sees a CA in the feed. Adjusts glasses. Looks twice. 🐑\n\n$CAs on BNB Chain, PancakeSwap.\n\n#CAs #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/sheep-skeptic.webp"
+        }
+      ],
+      "alt": "CZ Asset Sheep adjusting its glasses beside a gold CAs coin"
+    },
+    {
+      "id": "cas-04-coin",
+      "archetype": "mascot-coin",
+      "text": "The sheep holds up the $CAs coin. 🐑\n\nFollow the flock: https://x.com/czassetsheep\n\n#CAs #BNB #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/sheep-present.webp"
+        }
+      ],
+      "alt": "CZ Asset Sheep holding up the gold CAs coin"
+    }
+  ]
+}
