@@ -38,7 +38,11 @@
   "banner": "assets/banner.webp",
   "images": [
     "assets/hero.webp",
-    "assets/dinner.webp"
+    "assets/dinner.webp",
+    "assets/yacht.webp",
+    "assets/gifts.webp",
+    "assets/banner.webp",
+    "assets/fireworks.webp"
   ],
   "characters": [],
   "backgrounds": [],
