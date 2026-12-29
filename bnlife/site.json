@@ -40,13 +40,13 @@
   "vercel_a": "",
   "vercel_cname": "",
   "logo": "assets/logo.png",
-  "banner": "assets/banner.webp",
+  "banner": "assets/banner2.webp",
   "images": [
     "assets/hero.webp",
     "assets/dinner.webp",
     "assets/yacht.webp",
     "assets/gifts.webp",
-    "assets/banner.webp",
+    "assets/banner2.webp",
     "assets/fireworks.webp"
   ],
   "characters": [],
