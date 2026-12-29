@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-12-29T08:20:03Z",
+  "posts": [
+    {
+      "id": "bnlife-01-official-ca",
+      "archetype": "official-ca",
+      "text": "买币安生活，享币安人生 ✨\n\n币安生活 · Binance Life\nContract address:\nbsc:TBA\n\nCommunity meme coin. Not affiliated with CZ, He Yi or Binance.\n\n#币安生活 #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "xposts/banner.webp"
+        }
+      ],
+      "alt": "Black and gold 币安生活 banner with CZ and He Yi",
+      "pinned": true
+    },
+    {
+      "id": "bnlife-02-lore-one-liner",
+      "archetype": "lore-one-liner",
+      "text": "The golden doors are open. ✨\n\nGood company, slow evenings, and a little luxury. Welcome to $币安生活.\n\n#币安生活 #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/hero.webp"
+        }
+      ],
+      "alt": "CZ and He Yi at a golden palace entrance"
+    },
+    {
+      "id": "bnlife-03-gm",
+      "archetype": "gm",
+      "text": "今天也要好好吃饭。✨\n\nSave me a seat at the golden table.\n\n#币安生活 #BSC #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/dinner.webp"
+        }
+      ],
+      "alt": "CZ and He Yi toasting over dinner"
+    },
+    {
+      "id": "bnlife-04-meme-reaction",
+      "archetype": "meme-reaction",
+      "text": "Out of office. Permanently in golden hour. ✨\n\n$币安生活 on BNB Chain.\n\n#币安生活 #BSC #BNB #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/yacht.webp"
+        }
+      ],
+      "alt": "CZ and He Yi relaxing on a yacht"
+    },
+    {
+      "id": "bnlife-05-community",
+      "archetype": "community",
+      "text": "夜色再深，快乐照常 ✨\n\nWhich part of the good life is your favorite?\n\n#币安生活 #BNBChain #memecoin",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/fireworks.webp"
+        }
+      ],
+      "alt": "CZ and He Yi celebrating beneath golden fireworks"
+    }
+  ]
+}
