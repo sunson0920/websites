@@ -18,10 +18,15 @@
   "dns_records": [],
   "tagline": "买币安生活，享币安人生",
   "about": "买币安生活，享币安人生. Buy Binance Life, enjoy the Binance life.",
-  "x_url": "",
+  "x_url": "https://x.com/binancelifememe",
   "tg_url": "",
   "ref_x_url": "",
-  "socials": [],
+  "socials": [
+    {
+      "type": "x",
+      "url": "https://x.com/binancelifememe"
+    }
+  ],
   "buy_url": "https://pancakeswap.finance/swap?chain=bsc",
   "dexs_url": "",
   "supply": "",
